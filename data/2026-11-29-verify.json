@@ -1,0 +1,170 @@
+{
+ "date": "2026-11-29",
+ "passed": false,
+ "checks": [
+  {
+   "name": "1. 資料與分析是今天的",
+   "passed": true,
+   "details": [
+    "原始資料與分析皆為 2026-11-29"
+   ]
+  },
+  {
+   "name": "2. AI 寫的數字都能對回原始 JSON",
+   "passed": false,
+   "details": [
+    "`today_take` 的數字 **126,320** 在原始資料找不到來源（上下文：「…款進口限制，給予土耳其 126,320輛 配額，值得關注車…」）",
+    "`summary` 的數字 **126,320** 在原始資料找不到來源（上下文：「…的進口限制，土耳其獲得 126,320輛 配額。此外，中小…」）",
+    "`key_events[1].summary` 的數字 **126,320** 在原始資料找不到來源（上下文：「…口限制，其中給予土耳其 126,320 輛配額。…」）",
+    "`key_events[2].summary` 的數字 **29** 在原始資料找不到來源（上下文：「…措施，將年延期利息率由 29% 降至 18%，並…」）",
+    "`key_events[2].summary` 的數字 **18** 在原始資料找不到來源（上下文：「…利息率由 29% 降至 18%，並提供長達 72…」）",
+    "`trade_implications[1].body` 的數字 **126,320** 在原始資料找不到來源（上下文：「…輛進口限制並給予土耳其 126,320 輛配額，可能重新形…」）"
+   ]
+  },
+  {
+   "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
+   "passed": true,
+   "details": [
+    "共 8 則事件，連結皆可對回原始新聞"
+   ]
+  },
+  {
+   "name": "4. 沒有簡體字或大陸用語（OpenCC）",
+   "passed": true,
+   "details": [
+    "掃描整頁可見文字，沒有簡體字"
+   ]
+  },
+  {
+   "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
+   "passed": true,
+   "details": [
+    "token 皆已替換，數字已寫入"
+   ]
+  }
+ ],
+ "number_trace": [
+  {
+   "field": "today_take",
+   "token": "18",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Maliye'den vergi alacaklarının」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "today_take",
+   "token": "126,320",
+   "unit_mult": 1.0,
+   "matched": [],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "29",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Maliye'den vergi alacaklarının」（Bloomberg HT）",
+    "新聞「Spot piyasada doğal gaz fiyatl」（Sözcü Ekonomi）",
+    "新聞「TPAO’nun Edirne petrol arama s」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "18",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Maliye'den vergi alacaklarının」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "126,320",
+   "unit_mult": 1.0,
+   "matched": [],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "30",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「KOSGEB’in yeşil sanayi çağrısı」（Yeşil Haber）",
+    "新聞「KOSGEB’in yeşil sanayi çağrısı」（Yeşil Haber）",
+    "新聞「UBP'den Türkiye ekonomisine il」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "126,320",
+   "unit_mult": 1.0,
+   "matched": [],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "29",
+   "unit_mult": 1.0,
+   "matched": [],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "18",
+   "unit_mult": 1.0,
+   "matched": [],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "30",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「KOSGEB’in yeşil sanayi çağrısı」（Yeşil Haber）",
+    "新聞「KOSGEB’in yeşil sanayi çağrısı」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].body",
+   "token": "90",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Depremden etkilenen 11 ilde or」（Yeşil Haber）",
+    "payload.brent_oil.usd_per_barrel"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "18",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Maliye'den vergi alacaklarının」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "126,320",
+   "unit_mult": 1.0,
+   "matched": [],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "30",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「KOSGEB’in yeşil sanayi çağrısı」（Yeşil Haber）",
+    "新聞「KOSGEB’in yeşil sanayi çağrısı」（Yeşil Haber）",
+    "新聞「UBP'den Türkiye ekonomisine il」（Bloomberg HT）"
+   ],
+   "note": ""
+  }
+ ]
+}
