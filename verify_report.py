@@ -110,6 +110,8 @@ def norm_url(u: str) -> str:
     return u.rstrip("/").lower()
 
 
+TR_THOUSANDS_RE = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+)(?:,(\d+))?(?![\d.])")
+
 COMPOUND_RE = re.compile(
     r"(\d+(?:[.,]\d+)?)\s*(milyar|billion|bn)\s+(\d+(?:[.,]\d+)?)\s*(milyon|million|mn)\b"
     r"|(\d+(?:[.,]\d+)?)\s*(milyon|million|mn)\s+(\d+(?:[.,]\d+)?)\s*(bin|thousand)\b", re.I)
@@ -126,6 +128,11 @@ def numbers_in_text(text: str):
         small = {"milyon": 1e6, "million": 1e6, "mn": 1e6, "bin": 1e3, "thousand": 1e3}
         fa, fb = float(a.replace(",", ".")), float(b.replace(",", "."))
         out.append(fa * big[ua.lower()] + fb * small[ub.lower()])
+    # 土耳其千分位用點：126.320 = 126320、1.234.567 = 1234567、1.234,5 = 1234.5
+    # （另外加一種讀法，原本「126.32」的讀法照樣保留）
+    for tm in TR_THOUSANDS_RE.finditer(text):
+        ip, dp = tm.group(1).replace(".", ""), tm.group(2)
+        out.append(float(f"{ip}.{dp}") if dp else float(ip))
     for m in NUM_RE.finditer(text):
         raw_int, frac = m.group(1), m.group(2) or ""
         readings = []
