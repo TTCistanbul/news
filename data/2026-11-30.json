@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T21:08:57.381192+03:00",
-  "generated_at_label": "2026-11-30 21:08 TRT",
+  "generated_at": "2026-11-30T21:24:42.438918+03:00",
+  "generated_at_label": "2026-11-30 21:24 TRT",
   "fx": {
     "date": "2026-11-30",
     "date_raw": "30.11.2026",
@@ -895,6 +895,29 @@
       "matched": [
         "ihracat*",
         "kimya*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "MÜSİAD/Özdemir: Uluslararası yatırımcıların ilgisi üç sektöre yoğunlaşıyor",
+      "url": "https://www.ekonomim.com/ekonomi/musiadozdemir-uluslararasi-yatirimcilarin-ilgisi-uc-sektore-yogunlasiyor-haberi-934396",
+      "published": "2026-11-30T18:18:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "MÜSİAD Genel Başkanı Burhan Özdemir, Londra&amp;#039;da 40&amp;#039;a yakın Türk şirketini 27 büyük yatırım fonuyla buluşturduklarını belirterek, uluslararası yatırımcıların üç sektöre yoğun ilgi gösterdiğini söyledi.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "yatirim*",
+        "yatirimci*"
       ],
       "tw_sectors": []
     },
@@ -2687,6 +2710,25 @@
       "tw_sectors": []
     },
     {
+      "source": "Anadolu Ajansı (EN)",
+      "title": "European stocks close mixed ahead of eurozone inflation data",
+      "url": "https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225",
+      "published": "2026-11-30T18:26:04+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Germany’s DAX leads losses among major indexes as German inflation eases and ECB chief Lagarde warns price risks remain tilted to upside",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "inflation"
+      ],
+      "tw_sectors": []
+    },
+    {
       "source": "Dünya",
       "title": "Avrupa Merkez Bankası Başkanı’ndan çifte uyarı: Enflasyon hızlanabilir, büyüme yavaşlayabilir",
       "url": "https://www.dunya.com/ekonomi/avrupa-merkez-bankasi-baskanindan-cifte-uyari-enflasyon-hizlanabilir-buyume-yavaslayabilir-haberi-849404",
@@ -3616,15 +3658,15 @@
   "news_diagnostics": {
     "Anadolu Ajansı (EN)": {
       "total": 30,
-      "recent": 17,
-      "kept": 12,
-      "domestic": 5,
+      "recent": 18,
+      "kept": 1,
+      "domestic": 0,
       "window_hours": 24,
-      "newest": "2026-11-30T16:32:55+00:00",
-      "oldest": "2026-11-27T13:49:15+00:00",
+      "newest": "2026-11-30T18:26:04+00:00",
+      "oldest": "2026-11-27T14:18:25+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 12,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Türkiye’s BIST 100 index closes lower Monday",
         "Global aviation body IATA probes ex-chief Willie Walsh over staff relationship: Report",
@@ -3637,14 +3679,14 @@
     "Daily Sabah": {
       "total": 45,
       "recent": 45,
-      "kept": 13,
-      "domestic": 4,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-11-30T17:22:00+00:00",
       "oldest": "2026-11-30T07:14:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 13,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Over half of EU immigrants, descendants face racism: Report",
         "Ex-US counterterrorism chief urges Trump to sack security team",
@@ -3657,13 +3699,13 @@
     "Hürriyet Daily News": {
       "total": 100,
       "recent": 10,
-      "kept": 9,
-      "domestic": 6,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-11-30T11:37:20+00:00",
       "oldest": "2026-07-22T09:17:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 9,
       "tw_sector": 0,
       "no_topic_samples": [
         "Coca-Cola HBC expands in Africa with $2.6 billion deal"
@@ -3673,14 +3715,14 @@
     "Dünya": {
       "total": 25,
       "recent": 25,
-      "kept": 13,
-      "domestic": 7,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-11-30T17:43:00+00:00",
       "oldest": "2026-11-30T11:55:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 13,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Beşiktaş-Galatasaray derbisinde ilk 11’ler belli oldu",
         "Cafer Mahiroğlu soruşturmasında üçüncü dalga: 6 şüpheliye tutuklama talebi",
@@ -3693,14 +3735,14 @@
     "Ekonomim": {
       "total": 25,
       "recent": 25,
-      "kept": 11,
-      "domestic": 5,
+      "kept": 1,
+      "domestic": 1,
       "window_hours": 24,
-      "newest": "2026-11-30T18:05:00+00:00",
-      "oldest": "2026-11-30T14:37:00+00:00",
+      "newest": "2026-11-30T18:18:00+00:00",
+      "oldest": "2026-11-30T14:49:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 3,
+      "dedup_skipped": 11,
+      "tw_sector": 0,
       "no_topic_samples": [
         "YÖK'ten İmamoğlu'nun başvurusuna yanıt: Belçika'daki üniversite için ne dedi?",
         "Ece Üner'in ifadesi ortaya çıktı: Aylık maaşını açıkladı",
@@ -3713,33 +3755,33 @@
     "Bloomberg HT": {
       "total": 48,
       "recent": 48,
-      "kept": 25,
-      "domestic": 10,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": null,
       "oldest": null,
       "no_date": 48,
-      "dedup_skipped": 7,
-      "tw_sector": 1,
+      "dedup_skipped": 30,
+      "tw_sector": 0,
       "no_topic_samples": [
+        "İran: Saldırılar bitmeden müzakerelerden sonuç çıkmaz",
+        "Apple, Siri için haber yayıncılarıyla işbirliği yaptı",
         "SpaceX, Starlink'in İran ordusu tarafından kullanıldığı iddiasını reddetti",
         "Koç Holding'te CEO değişikliği",
-        "İsveç'te Kristersson yeniden başbakan seçildi",
-        "Hazine 1,46 trilyon liralık iç borçlanmaya gidecek",
-        "Süper Lig yayın ihalesinde en yüksek teklifi Bein verdi"
+        "İsveç'te Kristersson yeniden başbakan seçildi"
       ],
       "error": null
     },
     "Hürriyet Ekonomi": {
       "total": 100,
       "recent": 4,
-      "kept": 1,
+      "kept": 0,
       "domestic": 0,
       "window_hours": 120,
       "newest": "2026-11-30T15:34:10+00:00",
       "oldest": "2024-10-03T10:06:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 1,
+      "dedup_skipped": 2,
       "tw_sector": 0,
       "no_topic_samples": [
         "Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur",
@@ -3750,14 +3792,14 @@
     "Sözcü Ekonomi": {
       "total": 50,
       "recent": 38,
-      "kept": 24,
-      "domestic": 12,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-11-30T12:40:47+00:00",
       "oldest": "2026-11-29T06:48:57+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 24,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Asgari ücret maratonu başlıyor: TÜRK-İŞ yine masada olmayacak mı?",
         "New York Times'tan dikkat çeken araştırma: Altın yükseldi, ölümcül hastalıklar arttı",
@@ -3770,13 +3812,13 @@
     "Webrazzi": {
       "total": 20,
       "recent": 10,
-      "kept": 9,
-      "domestic": 4,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-11-30T14:30:00+00:00",
       "oldest": "2026-11-27T08:00:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 9,
       "tw_sector": 0,
       "no_topic_samples": [
         "OpenAI, Apple'a karşı dava açtı: Ticari sır hırsızlığı ve tedarikçilere baskı suçlaması"
@@ -3786,13 +3828,13 @@
     "ST Endüstri": {
       "total": 40,
       "recent": 4,
-      "kept": 1,
-      "domestic": 1,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-11-30T14:30:00+00:00",
       "oldest": "2020-06-22T15:02:15+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 1,
       "tw_sector": 0,
       "no_topic_samples": [
         "2027 Hedefi: Akıllı ve Yüksek Verimli Depolama Çözümleri",
@@ -3802,18 +3844,18 @@
       "error": null
     },
     "MİB（機械製造商協會）": {
-      "total": 0,
-      "recent": 0,
+      "total": 10,
+      "recent": 1,
       "kept": 0,
       "domestic": 0,
       "window_hours": 336,
-      "newest": null,
-      "oldest": null,
+      "newest": "2026-11-18T19:42:21+00:00",
+      "oldest": "2026-10-14T20:38:13+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 1,
       "tw_sector": 0,
       "no_topic_samples": [],
-      "error": "HTTPSConnectionPool(host='mib.org.tr', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='mib.org.t"
+      "error": null
     },
     "plastonline": {
       "total": 10,
@@ -3832,34 +3874,34 @@
     "Yeşil Haber": {
       "total": 40,
       "recent": 40,
-      "kept": 26,
-      "domestic": 26,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
-      "newest": "2026-11-30T17:06:37+00:00",
-      "oldest": "2026-11-29T20:37:56+00:00",
+      "newest": "2026-11-30T18:21:20+00:00",
+      "oldest": "2026-11-29T20:57:10+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 8,
+      "dedup_skipped": 26,
+      "tw_sector": 0,
       "no_topic_samples": [
+        "Koç Holding’de CEO değişimi: Özgür Burak Akkol görevi devralacak",
         "Telefon alırken sunulan ek sigorta onarımı mı, değişimi mi karşılıyor?",
         "Ebebek Yeniden, 8 ilde 152 mağazada kullanılmış ürün kabul ediyor",
         "Kıyı kentlerinde taşkın riski: Yağmur ve deniz seviyesi birleşince",
-        "Türkiye’de satılan hibrit otomobiller: Hangisi ne zaman elektrikle gider?",
-        "Hataylı çiftçiler agroekoloji deneyimlerini komşularına aktarmaya hazırlanıyor"
+        "Türkiye’de satılan hibrit otomobiller: Hangisi ne zaman elektrikle gider?"
       ],
       "error": null
     },
     "Sözcü Otomotiv": {
       "total": 50,
       "recent": 5,
-      "kept": 2,
+      "kept": 0,
       "domestic": 0,
       "window_hours": 24,
       "newest": "2026-11-30T12:40:47+00:00",
       "oldest": "2026-11-16T12:42:19+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 2,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Japon devi 66 puanla en dayanıklı otomobil markası seçildi",
         "Otomobilde yakıt tüketimini artıran yaygın hata: Herkes yapıyor",
