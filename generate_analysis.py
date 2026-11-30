@@ -350,9 +350,63 @@ def snap_source_urls(analysis: dict, payload: dict) -> list[str]:
     return fixes
 
 
+REVISABLE_CHECKS = ("2.", "3.", "4.")  # 數字、來源連結、簡體字：這三類可以請模型改寫修正
+
+
+def revise_from_verify(payload: dict, resolved_date: str, user_content: str, api_key: str) -> None:
+    """發布檢查沒過時呼叫：把 verify_report.py 找到的具體問題交給模型，
+    只改有問題的句子（刪掉找不到來源的數字、換成原始資料有的連結、改正簡體字），
+    其他內容保持不變，覆寫當天的 analysis.json。"""
+    analysis_path = DATA_DIR / f"{resolved_date}-analysis.json"
+    verify_path = DATA_DIR / f"{resolved_date}-verify.json"
+    if not analysis_path.exists() or not verify_path.exists():
+        raise SystemExit(f"找不到 {analysis_path.name} 或 {verify_path.name}，無法修正")
+    verify = json.loads(verify_path.read_text(encoding="utf-8"))
+    problems = [d for c in verify.get("checks", [])
+                if not c.get("passed") and c.get("name", "").startswith(REVISABLE_CHECKS)
+                for d in c.get("details", [])]
+    if not problems:
+        print("-> 沒有可由模型修正的問題（可能是資料缺漏或頁面問題），不重寫")
+        return
+    old = json.loads(analysis_path.read_text(encoding="utf-8"))
+    meta = {k: v for k, v in old.items() if k.startswith("_")}
+    body = {k: v for k, v in old.items() if not k.startswith("_")}
+    prompt = (
+        user_content
+        + "\n\n以上是今天的原始資料。下面是你先前根據這些資料產生的 JSON：\n"
+        + json.dumps(body, ensure_ascii=False, indent=1)
+        + "\n\n自動發布檢查發現以下問題：\n"
+        + "\n".join(f"- {p}" for p in problems)
+        + "\n\n請輸出修正後的完整 JSON（欄位結構不變），規則：\n"
+        "1. 只修改有問題的句子，其他內容一字不改。\n"
+        "2. 「在原始資料找不到來源」的數字：上面原始資料裡沒有這個數字，就把它刪掉，"
+        "改用不含數字的描述，或改用原始資料裡真的出現的數字。絕對不可以自己補數字或推算。\n"
+        "3. 「連結不在今天的原始新聞裡」：換成原始資料中那則新聞的正確網址；找不到對應新聞就刪掉整則事件。\n"
+        "4. 簡體字或大陸用語：改成台灣繁體正確寫法。\n"
+        "5. 一律使用台灣繁體中文。"
+    )
+    print(f"-> 依發布檢查結果請 Gemini 修正 {len(problems)} 個問題")
+    fixed, used_model = call_gemini(prompt, api_key)
+    required = ["today_take", "summary", "key_events", "industry_items", "trade_implications"]
+    missing = [k for k in required if k not in fixed]
+    if missing:
+        raise SystemExit(f"修正後的 JSON 缺少欄位：{missing}，保留原本內容")
+    fixed = to_traditional(fixed)
+    snap_source_urls(fixed, payload)
+    fixed.update(meta)
+    fixed["_model"] = used_model
+    fixed["_revised_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
+    fixed["_revision_count"] = int(meta.get("_revision_count", 0)) + 1
+    fixed["_revision_problems"] = list(meta.get("_revision_problems", [])) + problems
+    analysis_path.write_text(json.dumps(fixed, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"-> 已修正並寫回 {analysis_path}（第 {fixed['_revision_count']} 次修正）")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", help="YYYY-MM-DD，預設用 data/ 裡最新的檔案")
+    ap.add_argument("--revise", action="store_true",
+                    help="不重新產生，而是依 data/DATE-verify.json 的檢查結果修正既有分析")
     args = ap.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -361,6 +415,10 @@ def main():
 
     payload, resolved_date = load_payload(args.date)
     user_content = build_user_content(payload)
+
+    if args.revise:
+        revise_from_verify(payload, resolved_date, user_content, api_key)
+        return
 
     print(f"-> 呼叫 Gemini，候選模型：{GEMINI_MODELS}")
     analysis, used_model = call_gemini(user_content, api_key)
