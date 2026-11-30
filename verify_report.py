@@ -402,6 +402,13 @@ def check_links(res, analysis, payload):
             if group == "industry_items" and n.get("published") and e.get("date"):
                 if str(e["date"])[:10] != str(n["published"])[:10]:
                     probs.append(f"{tag} 日期 {e['date']} 與新聞發布日 {str(n['published'])[:10]} 不一致")
+    # 標題必須是中文：模型偶爾直接照抄土耳其文／英文原標題
+    for group in ("key_events", "industry_items"):
+        for i, e in enumerate(analysis.get(group) or []):
+            h = (e.get("headline") or "").strip()
+            cjk = sum(1 for ch in h if "\u4e00" <= ch <= "\u9fff")
+            if h and cjk < 4:
+                probs.append(f"{group}[{i}] 的標題沒有翻成中文：「{h}」")
     res.add("3. 每個事件都有來源連結（且連結、日期對得上原始新聞）", probs,
             f"共 {n_items} 則事件，連結皆可對回原始新聞")
 

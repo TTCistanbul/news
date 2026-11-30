@@ -65,7 +65,11 @@ SYSTEM_PROMPT = """\
    保守、明確寫出不確定性，也不要選一個聽起來比較篤定的說法。
 5. 全部輸出「台灣用語的繁體中文」，絕對不可以出現任何簡體字或中國大陸用語
    （例如寫「軟體」不寫「软件」、「資料」不寫「数据」、「品質」不寫「质量」）。
-   地名、機構名可保留原文，如 TCMB、TÜİK。
+   地名、機構名可保留原文，如 TCMB、TÜİK。所有 headline 一律翻成中文標題，
+   不可以直接照抄土耳其文或英文的新聞原標題。
+5b. 同一件事在 summary、today_take、key_events、industry_items、trade_implications
+   出現多次時，日期、數字、生效時間、主體必須完全一致；不確定時以原新聞為準，
+   寧可省略也不要各段寫法不同（例如不可一段寫「12 月 1 日起」、另一段寫「1 月起」）。
 6. 輸出必須是合法 JSON：字串值裡不可以出現未跳脫的雙引號。HTML 標籤的屬性一律
    用單引號（例如 <span class='data'>），中文引述請用「」，不要用半形雙引號。
 7. 只處理輸入新聞裡有的內容，新聞不夠寫滿的欄位就回傳較短的陣列，不要
@@ -457,6 +461,34 @@ def main():
             print(f"!  重寫失敗，沿用原本內容：{e}")
 
     analysis = to_traditional(analysis)
+
+    # 前後一致性自我檢查：同一事件在不同段落的日期／數字／生效時間不可互相矛盾。
+    # 這類錯誤規則比對抓不到，所以請模型再讀一次自己的輸出；有矛盾就依原始新聞改正。
+    # 這一步失敗（額度、503）不影響發布，只是少一層保護。
+    try:
+        check_prompt = (
+            user_content
+            + "\n\n以上是原始資料。下面是根據它產生的簡報 JSON：\n"
+            + json.dumps(analysis, ensure_ascii=False, indent=1)
+            + "\n\n請逐一檢查：同一件事在不同欄位（summary、today_take、key_events、industry_items、"
+              "trade_implications）裡的日期、生效時間、數字、主體是否互相矛盾，或與原始資料不符；"
+              "以及 headline 是否還有未翻成中文的土耳其文或英文標題。\n"
+              "回傳 JSON：{\"issues\": [\"問題描述\", ...], \"fixed\": <修正後的完整簡報 JSON，沒有問題時為 null>}。"
+              "修正時只改有問題的句子，以原始資料為準，其他內容一字不改，不可新增原始資料沒有的數字。"
+        )
+        chk, _ = call_gemini(check_prompt, api_key)
+        issues = chk.get("issues") or []
+        fixed = chk.get("fixed")
+        if issues and isinstance(fixed, dict) and all(k in fixed for k in required):
+            print("!  一致性檢查發現並修正：")
+            for i in issues:
+                print(f"   - {i}")
+            analysis = to_traditional(fixed)
+            analysis["_consistency_fixes"] = issues
+        else:
+            print("-> 一致性檢查：沒有發現前後矛盾")
+    except BaseException as e:  # call_gemini 全部失敗時會 SystemExit
+        print(f"!  一致性檢查略過（{e}）")
 
     url_fixes = snap_source_urls(analysis, payload)
     if url_fixes:
