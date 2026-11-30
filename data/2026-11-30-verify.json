@@ -1,0 +1,393 @@
+{
+ "date": "2026-11-30",
+ "passed": true,
+ "checks": [
+  {
+   "name": "1. 資料與分析是今天的",
+   "passed": true,
+   "details": [
+    "原始資料與分析皆為 2026-11-30"
+   ]
+  },
+  {
+   "name": "2. AI 寫的數字都能對回原始 JSON",
+   "passed": true,
+   "details": [
+    "共檢查 34 個數字，全部找得到來源"
+   ]
+  },
+  {
+   "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
+   "passed": true,
+   "details": [
+    "共 10 則事件，連結皆可對回原始新聞"
+   ]
+  },
+  {
+   "name": "4. 沒有簡體字或大陸用語（OpenCC）",
+   "passed": true,
+   "details": [
+    "掃描整頁可見文字，沒有簡體字"
+   ]
+  },
+  {
+   "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
+   "passed": true,
+   "details": [
+    "token 皆已替換，數字已寫入"
+   ]
+  }
+ ],
+ "number_trace": [
+  {
+   "field": "today_take",
+   "token": "11.4",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye's trade deficit narrow」（Daily Sabah）",
+    "新聞「Türkiye's trade deficit narrow」（Daily Sabah）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "today_take",
+   "token": "67.1",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Dış ticaret açığı ekimde daral」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "today_take",
+   "token": "1000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "259",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "payload.macro.trade_exports[4].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "8",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Manşet işsizlik geriledi, geni」（Bloomberg HT）",
+    "新聞「Manşet işsizlik geriledi, geni」（Bloomberg HT）",
+    "新聞「Türkiye, 8 other countries sig」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "326",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "3.4",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Dış ticaret açığı ekimde daral」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "67.1",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Dış ticaret açığı ekimde daral」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "1000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "1.35",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’nin yerli petrol kayna」（Sözcü Ekonomi）",
+    "新聞「Türkiye’nin yerli petrol kayna」（Sözcü Ekonomi）",
+    "新聞「Türkiye’nin yerli petrol kayna」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "3,320",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "87",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）",
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "2.5",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Kimyada 250 milyon euroluk ihr」（Bloomberg HT）",
+    "新聞「Kimyada 250 milyon euroluk ihr」（Bloomberg HT）",
+    "新聞「Dalında 30 lira, kurutulunca 1」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "8",
+   "unit_mult": 1.0,
+   "matched": [
+    "payload.fx.rates.CNY.forex_buying",
+    "payload.fx.rates.CNY.forex_selling",
+    "payload.fx.rates.CNY.per_unit_buying"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "11.4",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "67.1",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "259",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "payload.macro.trade_exports[4].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "326",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "11.4",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "67.1",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].headline",
+   "token": "1000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "1000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].headline",
+   "token": "2.5",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Turkish exporters warn over EU」（Hürriyet Daily News）",
+    "新聞「Turkish exporters warn over EU」（Hürriyet Daily News）",
+    "payload.macro.gdp_growth_sa[10].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "2.5",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Turkish exporters warn over EU」（Hürriyet Daily News）",
+    "新聞「Turkish exporters warn over EU」（Hürriyet Daily News）",
+    "payload.macro.gdp_growth_sa[10].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "1.35",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "payload.macro.cpi[11].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].headline",
+   "token": "3,320",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].headline",
+   "token": "87",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）",
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "6",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）",
+    "payload.macro.funding_cost:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "3,320",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "87",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）",
+    "新聞「Çelik ihracatı 8,7 milyar dola」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].body",
+   "token": "898,750",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Beta Enerji Almanya’daki batar」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "67.1",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s trade deficit shrink」（Anadolu Ajansı (EN)）",
+    "新聞「Dış ticaret açığı ekimde daral」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "1000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）",
+    "新聞「100 milyar euro sermayeli savu」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[2].body",
+   "token": "2.5",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Kimyada 250 milyon euroluk ihr」（Bloomberg HT）",
+    "新聞「Kimyada 250 milyon euroluk ihr」（Bloomberg HT）",
+    "新聞「Dalında 30 lira, kurutulunca 1」（Dünya）"
+   ],
+   "note": ""
+  }
+ ]
+}
