@@ -1,10 +1,8 @@
 name: Generate Period Report
 
 on:
-  # 每週一 09:00 UTC（= 12:00 TRT）自動產生週報。
-  # 排在日報（07:30 UTC，約 3-4 分鐘跑完）之後，確保拿到最新一天的資料。
-  schedule:
-    - cron: '0 9 * * 1'
+  # 每週一 12:05 TRT 由 Cloudflare 排程器（ttc-scheduler）觸發（period=week）。
+  # GitHub 自己的排程常延遲好幾小時，已改由 Cloudflare 準時觸發。
   # 手動觸發仍然保留，可選 week / month / quarter / year
   workflow_dispatch:
     inputs:
