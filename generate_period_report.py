@@ -141,6 +141,91 @@ except Exception as _e:  # pragma: no cover
     check_unit_conversion = None
 
 
+# ───────────────────────── 發布前檢查（跟日報同一套） ─────────────────────────
+# 日報的 verify_report.py 規則：數字要對得回輸入資料、來源連結不能編、標題要中文、
+# 不能有簡體字或大陸用語。週報沒過就請 Gemini 只修有問題的句子（最多 2 次），
+# 還是沒過就不發布（workflow 失敗，GitHub 會寄信通知）。
+try:
+    import verify_report as _vr
+except Exception as _e:  # pragma: no cover
+    print(f"!  無法載入 verify_report，週報檢查會失敗：{_e}", file=sys.stderr)
+    _vr = None
+
+MAX_FIX_ROUNDS = 2
+
+
+def _period_text_fields(a: dict):
+    def clean(x):
+        return _vr.html_to_text(x) if isinstance(x, str) else ""
+    yield "period_take", clean(a.get("period_take"))
+    yield "period_summary", clean(a.get("period_summary"))
+    for i, e in enumerate(a.get("key_developments") or []):
+        for k in ("headline", "summary", "business_impact"):
+            yield f"key_developments[{i}].{k}", clean(e.get(k))
+    for i, e in enumerate(a.get("industry_trends") or []):
+        for k in ("sector", "headline", "body", "business_interpretation"):
+            yield f"industry_trends[{i}].{k}", clean(e.get(k))
+    for i, e in enumerate(a.get("trade_implications") or []):
+        for k in ("title", "body"):
+            yield f"trade_implications[{i}].{k}", clean(e.get(k))
+
+
+def period_checks(prompt: str, analysis: dict) -> list[str]:
+    """回傳問題清單；空清單代表通過。"""
+    if _vr is None:
+        return ["缺少 verify_report.py，無法檢查"]
+    probs = []
+    # 1. 數字要對得回 Gemini 看到的輸入（期間匯率統計＋各日已驗證過的分析）
+    truth = [(abs(v), "輸入資料") for v in _vr.numbers_in_text(prompt)]
+    for path, text in _period_text_fields(analysis):
+        for tok in _vr.ai_tokens(text):
+            if not _vr.match_token(tok, truth):
+                probs.append(f"`{path}` 的數字 **{tok['raw']}** 在原始資料找不到來源（上下文：「…{tok['ctx']}…」）")
+    # 2. 來源連結必須逐字出自輸入
+    urls = {_vr.norm_url(u) for u in re.findall(r"來源URL：(\S+)", prompt) if u.startswith("http")}
+    for i, e in enumerate(analysis.get("key_developments") or []):
+        for u in e.get("sources") or []:
+            if _vr.norm_url(u) not in urls:
+                probs.append(f"key_developments[{i}] 的連結不在本期原始資料裡（可能是模型編的）：{u}")
+    # 3. 標題要是中文
+    for group, key in (("key_developments", "headline"), ("industry_trends", "headline"), ("trade_implications", "title")):
+        for i, e in enumerate(analysis.get(group) or []):
+            h = (e.get(key) or "").strip()
+            if h and sum(1 for ch in h if "\u4e00" <= ch <= "\u9fff") < 4:
+                probs.append(f"{group}[{i}] 的標題沒有翻成中文：「{h}」")
+    # 4. 簡體字、大陸用語
+    visible = "\n".join(t for _, t in _period_text_fields(analysis))
+    res = _vr.Result()
+    _vr.check_simplified(res, visible, set(_vr.DEFAULT_WHITELIST))
+    for _, ok, lines in res.checks:
+        if not ok:
+            probs += lines
+    # 5. 金額單位換算（milyar／milyon）
+    if check_unit_conversion is not None:
+        probs += [f"金額單位換算：{p}" for p in check_unit_conversion(prompt, analysis)]
+    return probs
+
+
+def consistency_pass(prompt: str, analysis: dict, api_key: str) -> dict:
+    """請模型重讀自己的週報：同一件事在不同段落的日期、數字、主體是否互相矛盾。失敗不影響流程。"""
+    try:
+        chk, _ = call_gemini(
+            prompt + "\n\n以上是原始資料。下面是根據它寫的期間報告 JSON：\n"
+            + json.dumps(analysis, ensure_ascii=False, indent=1)
+            + "\n\n請檢查：同一件事在 period_take、period_summary、key_developments、industry_trends、"
+              "trade_implications 中的日期、數字、主體是否互相矛盾或與原始資料不符；標題是否有未翻成中文的。"
+              "回傳 JSON：{\"issues\": [\"問題\"], \"fixed\": <修正後完整 JSON，沒問題時為 null>}。"
+              "只改有問題的句子，以原始資料為準，不可新增原始資料沒有的數字。", api_key)
+        fixed = chk.get("fixed")
+        if chk.get("issues") and isinstance(fixed, dict) and "key_developments" in fixed:
+            print("!  一致性檢查發現並修正：" + "；".join(map(str, chk["issues"])), file=sys.stderr)
+            return fixed
+        print("-> 一致性檢查：沒有發現前後矛盾", file=sys.stderr)
+    except BaseException as e:
+        print(f"!  一致性檢查略過（{e}）", file=sys.stderr)
+    return analysis
+
+
 def load_daily_files(start: dt.date, end: dt.date) -> list[dict]:
     """讀取 [start, end]（含頭尾）區間內所有存在的 data/YYYY-MM-DD.json，
     連同同一天的 -analysis.json 一起打包回傳，依日期由舊到新排序。"""
@@ -492,30 +577,37 @@ def main():
     analysis, used_model = call_gemini(prompt, api_key)
     print(f"-> Gemini 完成（{used_model}）", file=sys.stderr)
 
-    # 金額單位換算檢查（milyar/billion 對「億」、milyon/million 對「萬」）。
-    # 抓到疑似照抄沒換算時，帶著具體錯誤請模型重寫一次；重寫後仍有問題就
-    # 照樣輸出報告，但把警告印在 log 裡。
-    unit_problems = []
-    if check_unit_conversion is not None:
-        unit_problems = check_unit_conversion(prompt, analysis)
-        if unit_problems:
-            print("!  偵測到疑似金額單位換算錯誤：", file=sys.stderr)
-            for p in unit_problems:
-                print(f"   - {p}", file=sys.stderr)
-            print("   請模型重寫一次...", file=sys.stderr)
-            fix_prompt = (
-                prompt
-                + "\n\n以上是原始資料。你剛才產生的內容有金額單位換算錯誤：\n"
-                + "\n".join(f"- {p}" for p in unit_problems)
-                + "\n\n請重新產生完整 JSON，其他內容維持一樣的判斷，只把金額換算改正確。"
-            )
-            try:
-                analysis, used_model = call_gemini(fix_prompt, api_key)
-                unit_problems = check_unit_conversion(prompt, analysis)
-                print("   重寫後已無單位問題" if not unit_problems
-                      else "   重寫後仍有單位問題，保留內容但請人工覆核", file=sys.stderr)
-            except Exception as e:
-                print(f"!  重寫失敗，沿用原本內容：{e}", file=sys.stderr)
+    analysis = consistency_pass(prompt, analysis, api_key)
+
+    # 發布前檢查＋自動修正：沒過就把具體問題交給模型，只修那幾句，最多 MAX_FIX_ROUNDS 次
+    problems = period_checks(prompt, analysis)
+    rnd = 0
+    while problems and rnd < MAX_FIX_ROUNDS:
+        rnd += 1
+        print(f"!  第 {rnd} 次檢查沒過（{len(problems)} 個問題），請 Gemini 修正：", file=sys.stderr)
+        for pr in problems:
+            print(f"   - {pr}", file=sys.stderr)
+        fix_prompt = (
+            prompt
+            + "\n\n以上是原始資料。下面是你先前產生的期間報告 JSON：\n"
+            + json.dumps(analysis, ensure_ascii=False, indent=1)
+            + "\n\n自動發布檢查發現以下問題：\n" + "\n".join(f"- {pr}" for pr in problems)
+            + "\n\n請輸出修正後的完整 JSON（欄位結構不變）：只修改有問題的句子，其他一字不改；"
+              "找不到來源的數字就刪掉或改用原始資料裡真的有的數字，絕對不可自己補數字或推算；"
+              "連結必須逐字取自原始資料，找不到就把該連結拿掉；一律使用台灣繁體中文。"
+        )
+        try:
+            analysis, used_model = call_gemini(fix_prompt, api_key)
+        except Exception as e:
+            print(f"!  修正失敗：{e}", file=sys.stderr)
+            break
+        problems = period_checks(prompt, analysis)
+    if problems:
+        print("✗ 週報發布前檢查沒有通過，這次不發布。剩下的問題：", file=sys.stderr)
+        for pr in problems:
+            print(f"   - {pr}", file=sys.stderr)
+        raise SystemExit(1)
+    print(f"✓ 週報發布前檢查通過{'（修正 ' + str(rnd) + ' 次後）' if rnd else ''}", file=sys.stderr)
 
     if not TEMPLATE_PATH.exists():
         raise SystemExit(
