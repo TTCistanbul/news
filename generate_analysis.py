@@ -218,6 +218,17 @@ def build_user_content(payload: dict) -> str:
     return "\n".join(lines)
 
 
+# OpenCC s2twp 會改壞的台灣用語：(原文寫法, 保護後輸出)。長詞放前面。
+TW_PROTECT = [
+    ("零組件", "零組件"), ("零组件", "零組件"),
+    ("設備", "設備"), ("设备", "設備"),
+]
+# 轉換後仍殘留的錯誤用語 -> 台灣用語（零元件不是台灣用法，一律改回）
+TW_POST_FIX = [
+    ("零元件", "零組件"),
+]
+
+
 def to_traditional(obj):
     """Gemini 偶爾會混出簡體字，prompt 擋不住 100%。這裡用 OpenCC s2twp
     （簡體 -> 台灣繁體，含台灣慣用詞）對所有文字欄位做一次轉換，
@@ -228,9 +239,22 @@ def to_traditional(obj):
         raise SystemExit("缺少 opencc 套件：pip install opencc-python-reimplemented")
     cc = OpenCC("s2twp")
 
+    def convert(text: str) -> str:
+        # s2twp 的詞彙轉換會把台灣正確用語改錯（零組件→零元件、設備→裝置），
+        # 連原本就是繁體的字也會改（2026-12-01 審稿發現）。轉換前先把這些詞
+        # 換成佔位符保護起來，轉完再換回台灣用語；最後把殘留的錯誤詞修正。
+        for i, (src, _) in enumerate(TW_PROTECT):
+            text = text.replace(src, f"\uE000{i}\uE001")
+        text = cc.convert(text)
+        for i, (_, dst) in enumerate(TW_PROTECT):
+            text = text.replace(f"\uE000{i}\uE001", dst)
+        for wrong, right in TW_POST_FIX:
+            text = text.replace(wrong, right)
+        return text
+
     def walk(x, key=""):
         if isinstance(x, str):
-            return x if key.endswith("url") else cc.convert(x)
+            return x if key.endswith("url") else convert(x)
         if isinstance(x, list):
             return [walk(i, key) for i in x]
         if isinstance(x, dict):

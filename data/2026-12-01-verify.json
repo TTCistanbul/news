@@ -13,7 +13,7 @@
    "name": "2. AI 寫的數字都能對回原始 JSON",
    "passed": true,
    "details": [
-    "共檢查 22 個數字，全部找得到來源"
+    "共檢查 24 個數字，全部找得到來源"
    ]
   },
   {
@@ -102,6 +102,15 @@
   },
   {
    "field": "summary",
+   "token": "39.99",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye altın ithalatında kası」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
    "token": "50",
    "unit_mult": 1.0,
    "matched": [
@@ -172,6 +181,15 @@
   {
    "field": "key_events[2].summary",
    "token": "189.66",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye altın ithalatında kası」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "39.99",
    "unit_mult": 1.0,
    "matched": [
     "新聞「Türkiye altın ithalatında kası」（Ekonomim）"
