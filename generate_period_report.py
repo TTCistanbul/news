@@ -140,6 +140,28 @@ except Exception as _e:  # pragma: no cover
           file=sys.stderr)
     check_unit_conversion = None
 
+# 固定的台灣用語替換（零元件→零組件、擴充套件→擴展、宣佈→宣布、佈局→布局）。
+# 這些詞在 verify_report.py 會被擋，但它們是固定替換，不必勞動 Gemini 重寫，
+# 直接在發布前檢查之前換掉（清單沿用 generate_analysis.TW_POST_FIX，只維護一份）。
+try:
+    from generate_analysis import TW_POST_FIX
+except Exception:  # pragma: no cover
+    TW_POST_FIX = [("零元件", "零組件"), ("擴充套件", "擴展"), ("宣佈", "宣布"), ("佈局", "布局")]
+
+
+def fix_tw_terms(x, key=""):
+    if isinstance(x, str):
+        if key.endswith("url") or key == "sources":
+            return x
+        for wrong, right in TW_POST_FIX:
+            x = x.replace(wrong, right)
+        return x
+    if isinstance(x, list):
+        return [fix_tw_terms(i, key) for i in x]
+    if isinstance(x, dict):
+        return {k: fix_tw_terms(v, k) for k, v in x.items()}
+    return x
+
 
 # ───────────────────────── 發布前檢查（跟日報同一套） ─────────────────────────
 # 日報的 verify_report.py 規則：數字要對得回輸入資料、來源連結不能編、標題要中文、
@@ -577,7 +599,7 @@ def main():
     analysis, used_model = call_gemini(prompt, api_key)
     print(f"-> Gemini 完成（{used_model}）", file=sys.stderr)
 
-    analysis = consistency_pass(prompt, analysis, api_key)
+    analysis = fix_tw_terms(consistency_pass(prompt, analysis, api_key))
 
     # 發布前檢查＋自動修正：沒過就把具體問題交給模型，只修那幾句，最多 MAX_FIX_ROUNDS 次
     problems = period_checks(prompt, analysis)
@@ -601,6 +623,7 @@ def main():
         except Exception as e:
             print(f"!  修正失敗：{e}", file=sys.stderr)
             break
+        analysis = fix_tw_terms(analysis)
         problems = period_checks(prompt, analysis)
     if problems:
         print("✗ 週報發布前檢查沒有通過，這次不發布。剩下的問題：", file=sys.stderr)
