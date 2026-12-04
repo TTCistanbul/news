@@ -13,14 +13,14 @@
    "name": "2. AI 寫的數字都能對回原始 JSON",
    "passed": true,
    "details": [
-    "共檢查 36 個數字，全部找得到來源"
+    "共檢查 33 個數字，全部找得到來源"
    ]
   },
   {
    "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
    "passed": true,
    "details": [
-    "共 9 則事件，連結皆可對回原始新聞"
+    "共 10 則事件，連結皆可對回原始新聞"
    ]
   },
   {
@@ -45,11 +45,7 @@
    ]
   }
  ],
- "warnings": {
-  "2. AI 寫的數字都能對回原始 JSON": [
-   "`key_events[0].summary` 的數字 **27.92** 不在引用的那則新聞裡，但在今天另一則新聞找到：新聞「Türkiye’s annual inflation tic」（Anadolu Ajansı (EN)）；建議把事件連結補成兩則或改寫"
-  ]
- },
+ "warnings": {},
  "number_trace": [
   {
    "field": "today_take",
@@ -68,7 +64,8 @@
    "unit_mult": 1.0,
    "matched": [
     "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
-    "新聞「Türkiye’s annual inflation tic」（Anadolu Ajansı (EN)）"
+    "新聞「Türkiye’s annual inflation tic」（Anadolu Ajansı (EN)）",
+    "payload.macro.cpi:相鄰漲跌幅%"
    ],
    "note": ""
   },
@@ -95,10 +92,30 @@
   },
   {
    "field": "summary",
+   "token": "2.6",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Grafiklerle Kasım enflasyonu」（Bloomberg HT）",
+    "payload.macro.cpi:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
    "token": "1.11",
    "unit_mult": 1.0,
    "matched": [
     "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
+    "新聞「Türkiye’s annual inflation tic」（Anadolu Ajansı (EN)）",
+    "payload.macro.cpi:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "27.92",
+   "unit_mult": 1.0,
+   "matched": [
     "新聞「Türkiye’s annual inflation tic」（Anadolu Ajansı (EN)）"
    ],
    "note": ""
@@ -115,22 +132,44 @@
   },
   {
    "field": "summary",
-   "token": "2614",
-   "unit_mult": 100000000.0,
+   "token": "9",
+   "unit_mult": 1.0,
    "matched": [
+    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）",
     "新聞「Türkiye’s exports jump 9% to h」（Anadolu Ajansı (EN)）",
+    "新聞「Webrazzi Fintech 2026'nın konf」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "25",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Gündelik hayatın kimyası, Turk」（Ekonomim）",
+    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）",
     "新聞「Türkiye’s exports jump 9% to h」（Anadolu Ajansı (EN)）"
    ],
    "note": ""
   },
   {
    "field": "summary",
-   "token": "1367",
+   "token": "93",
    "unit_mult": 100000000.0,
    "matched": [
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）",
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）",
-    "新聞「Merkez Bankası rezervleri 136,」（Sözcü Ekonomi）"
+    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "35",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Togg’da pay devri tamamlandı: 」（Yeşil Haber）",
+    "新聞「Togg’da pay devri tamamlandı: 」（Yeşil Haber）",
+    "新聞「Enerji üretici fiyatları kasım」（Yeşil Haber）"
    ],
    "note": ""
   },
@@ -140,7 +179,18 @@
    "unit_mult": 1.0,
    "matched": [
     "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
-    "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）"
+    "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
+    "payload.macro.cpi:對12期前%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "1.11",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
+    "payload.macro.cpi:相鄰漲跌幅%"
    ],
    "note": ""
   },
@@ -150,7 +200,17 @@
    "unit_mult": 1.0,
    "matched": [
     "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
-    "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）"
+    "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
+    "payload.macro.cpi:對12期前%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "2.6",
+   "unit_mult": 1.0,
+   "matched": [
+    "payload.macro.cpi:相鄰漲跌幅%"
    ],
    "note": ""
   },
@@ -159,21 +219,13 @@
    "token": "1.11",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）"
+    "新聞「Türkiye’s annual inflation at 」（Hürriyet Daily News）",
+    "payload.macro.cpi:相鄰漲跌幅%"
    ],
    "note": ""
   },
   {
-   "field": "key_events[0].summary",
-   "token": "27.92",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Türkiye’s annual inflation tic」（Anadolu Ajansı (EN)）"
-   ],
-   "note": "來自另一則新聞（非該事件引用的連結）"
-  },
-  {
-   "field": "key_events[1].headline",
+   "field": "key_events[2].headline",
    "token": "245.6",
    "unit_mult": 100000000.0,
    "matched": [
@@ -183,7 +235,7 @@
    "note": ""
   },
   {
-   "field": "key_events[1].summary",
+   "field": "key_events[2].summary",
    "token": "9",
    "unit_mult": 1.0,
    "matched": [
@@ -192,7 +244,7 @@
    "note": ""
   },
   {
-   "field": "key_events[1].summary",
+   "field": "key_events[2].summary",
    "token": "245.6",
    "unit_mult": 100000000.0,
    "matched": [
@@ -202,18 +254,8 @@
    "note": ""
   },
   {
-   "field": "key_events[1].summary",
-   "token": "2614",
-   "unit_mult": 100000000.0,
-   "matched": [
-    "新聞「Türkiye’s exports jump 9% to h」（Anadolu Ajansı (EN)）",
-    "新聞「Türkiye’s exports jump 9% to h」（Anadolu Ajansı (EN)）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[1].summary",
-   "token": "2877",
+   "field": "key_events[2].summary",
+   "token": "2,614",
    "unit_mult": 100000000.0,
    "matched": [
     "新聞「Türkiye’s exports jump 9% to h」（Anadolu Ajansı (EN)）",
@@ -226,7 +268,9 @@
    "token": "12",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Togg'da yeni dönem: Türkiye Va」（Dünya）"
+    "新聞「Togg hisselerinin TVF'ye devir」（Bloomberg HT）",
+    "payload.macro.trade_exports:相鄰漲跌幅%",
+    "payload.macro.trade_imports:相鄰漲跌幅%"
    ],
    "note": ""
   },
@@ -235,72 +279,23 @@
    "token": "23",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Togg'da yeni dönem: Türkiye Va」（Dünya）"
+    "新聞「Togg hisselerinin TVF'ye devir」（Bloomberg HT）"
    ],
    "note": ""
   },
   {
    "field": "key_events[4].headline",
-   "token": "1,367",
-   "unit_mult": 100000000.0,
-   "matched": [
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）",
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[4].summary",
-   "token": "1,367",
-   "unit_mult": 100000000.0,
-   "matched": [
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）",
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[4].summary",
-   "token": "6.96",
-   "unit_mult": 1000000000000.0,
-   "matched": [
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[0].headline",
-   "token": "300",
-   "unit_mult": 100000000.0,
-   "matched": [
-    "新聞「Çimentoda net sıfır için 30 mi」（Dünya）",
-    "新聞「Çimentoda net sıfır için 30 mi」（Dünya）",
-    "新聞「Çimentoda net sıfır için 30 mi」（Dünya）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[0].body",
-   "token": "300",
-   "unit_mult": 100000000.0,
-   "matched": [
-    "新聞「Çimentoda net sıfır için 30 mi」（Dünya）",
-    "新聞「Çimentoda net sıfır için 30 mi」（Dünya）",
-    "新聞「Çimentoda net sıfır için 30 mi」（Dünya）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[1].headline",
    "token": "25",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）"
+    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）",
+    "payload.macro.trade_imports:相鄰漲跌幅%",
+    "payload.macro.gdp_growth_sa:相鄰漲跌幅%"
    ],
    "note": ""
   },
   {
-   "field": "industry_items[1].headline",
+   "field": "key_events[4].headline",
    "token": "93",
    "unit_mult": 100000000.0,
    "matched": [
@@ -310,7 +305,18 @@
    "note": ""
   },
   {
-   "field": "industry_items[1].body",
+   "field": "key_events[4].summary",
+   "token": "25",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）",
+    "payload.macro.trade_imports:相鄰漲跌幅%",
+    "payload.macro.gdp_growth_sa:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
    "token": "93",
    "unit_mult": 100000000.0,
    "matched": [
@@ -320,16 +326,7 @@
    "note": ""
   },
   {
-   "field": "industry_items[1].body",
-   "token": "25",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[1].body",
+   "field": "key_events[4].summary",
    "token": "66",
    "unit_mult": 1.0,
    "matched": [
@@ -340,7 +337,7 @@
    "note": ""
   },
   {
-   "field": "industry_items[1].body",
+   "field": "key_events[4].summary",
    "token": "12.4",
    "unit_mult": 100000000.0,
    "matched": [
@@ -350,64 +347,45 @@
    "note": ""
   },
   {
-   "field": "industry_items[2].headline",
-   "token": "2,440",
-   "unit_mult": 10000.0,
+   "field": "industry_items[2].body",
+   "token": "100",
+   "unit_mult": 1.0,
    "matched": [
-    "新聞「Şa Ra Enerji Almanya için 24,4」（Yeşil Haber）",
-    "新聞「Şa Ra Enerji Almanya için 24,4」（Yeşil Haber）"
+    "新聞「Türkiye'nin altın üretiminde y」（Ekonomim）",
+    "新聞「Türkiye'nin altın üretiminde y」（Ekonomim）",
+    "payload.fx.rates.JPY.unit"
    ],
    "note": ""
   },
   {
    "field": "industry_items[2].body",
-   "token": "2,440",
-   "unit_mult": 10000.0,
-   "matched": [
-    "新聞「Şa Ra Enerji Almanya için 24,4」（Yeşil Haber）",
-    "新聞「Şa Ra Enerji Almanya için 24,4」（Yeşil Haber）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "trade_implications[0].body",
-   "token": "1,367",
+   "token": "16",
    "unit_mult": 100000000.0,
    "matched": [
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）",
-    "新聞「CBRT reserves at 2.5-year low 」（Daily Sabah）",
-    "新聞「Merkez Bankası rezervleri 136,」（Sözcü Ekonomi）"
+    "新聞「Türkiye'nin altın üretiminde y」（Ekonomim）",
+    "payload.macro.cpi:相鄰差"
    ],
    "note": ""
   },
   {
-   "field": "trade_implications[1].body",
-   "token": "25",
+   "field": "industry_items[4].headline",
+   "token": "28",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Gündelik hayatın kimyası, Turk」（Ekonomim）",
-    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）",
-    "新聞「Türkiye’s exports jump 9% to h」（Anadolu Ajansı (EN)）"
+    "新聞「Benzin, motorin ve LPG için ye」（Dünya）",
+    "新聞「Benzin, motorin ve LPG için ye」（Dünya）",
+    "payload.brent_oil.changes.week.pct"
    ],
    "note": ""
   },
   {
-   "field": "trade_implications[1].body",
-   "token": "93",
-   "unit_mult": 100000000.0,
+   "field": "industry_items[4].body",
+   "token": "28",
+   "unit_mult": 1.0,
    "matched": [
-    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）",
-    "新聞「Türkiye’s defense, aerospace e」（Anadolu Ajansı (EN)）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "trade_implications[1].body",
-   "token": "2,440",
-   "unit_mult": 10000.0,
-   "matched": [
-    "新聞「Şa Ra Enerji Almanya için 24,4」（Yeşil Haber）",
-    "新聞「Şa Ra Enerji Almanya için 24,4」（Yeşil Haber）"
+    "新聞「Benzin, motorin ve LPG için ye」（Dünya）",
+    "新聞「Benzin, motorin ve LPG için ye」（Dünya）",
+    "payload.brent_oil.changes.week.pct"
    ],
    "note": ""
   }
