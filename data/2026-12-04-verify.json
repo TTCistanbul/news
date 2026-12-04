@@ -36,8 +36,20 @@
    "details": [
     "token 皆已替換，數字已寫入"
    ]
+  },
+  {
+   "name": "6. 表 02 人工數字（只提醒，不擋發布）",
+   "passed": true,
+   "details": [
+    "人工指標與新聞內文一致、沒有落後"
+   ]
   }
  ],
+ "warnings": {
+  "2. AI 寫的數字都能對回原始 JSON": [
+   "`key_events[0].summary` 的數字 **27.92** 不在引用的那則新聞裡，但在今天另一則新聞找到：新聞「Türkiye’s annual inflation tic」（Anadolu Ajansı (EN)）；建議把事件連結補成兩則或改寫"
+  ]
+ },
  "number_trace": [
   {
    "field": "today_take",

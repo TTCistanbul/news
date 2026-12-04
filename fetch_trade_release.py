@@ -89,6 +89,14 @@ def pub_date_ok(text: str, year: int, month: int) -> bool:
     names = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
              "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
     pat = rf"\b(0?[1-9]|1[0-2])\s+{names[nm-1]}\s+{ny}\b"
+    # 2026-12-04 審稿發現：貿易部同一個網址（…-kasim-ayi-dis-ticaret-verilerini-acikladi）
+    # 每年沿用，12/01 抓到的其實是 2025 年 11 月的舊稿，但頁面上（可能是側欄等處）
+    # 剛好有「1 Aralık 2026」字樣而通過檢查。去年同一發布窗的日期若出現在頁面上，
+    # 就當成舊稿擋掉，等新稿上線再抓。
+    old_pat = rf"\b(0?[1-9]|1[0-2])\s+{names[nm-1]}\s+{ny - 1}\b"
+    if re.search(old_pat, text, re.I):
+        print(f"   頁面出現 {ny - 1} 年同期發布日期，判定為去年舊稿，略過")
+        return False
     return re.search(pat, text, re.I) is not None
 
 

@@ -69,7 +69,10 @@ NUM_RE = re.compile(r"(?<![A-Za-z0-9_.])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?")
 MAINLAND_TERMS = ["軟件", "硬件", "視頻", "網絡", "默認", "激光", "打印機", "鼠標", "U盤",
                   "這里", "那里", "哪里", "里面",
                   # OpenCC s2twp 轉出來的非台灣用語（台灣用「零組件」）
-                  "零元件"]
+                  "零元件",
+                  # 2026-12-04 審稿發現：導入→匯入、折合→摺合、文件→檔案
+                  "匯入人工", "匯入AI", "匯入 AI", "匯入大數據", "匯入大資料",
+                  "摺合", "報關檔案", "出口檔案", "進口檔案", "通關檔案", "貿易檔案"]
 
 # OpenCC 字元層級會把這幾個「繁體裡本來就合法」的字當成簡體（台灣、里拉、占比、污染）。
 # 預設放行；真正的簡體誤用（這里、里面）由上面的詞組清單另外抓。
@@ -473,6 +476,49 @@ def check_integrity(res, html, payload):
     res.add("5. 頁面完整（無殘留 token、匯率與融資成本已寫入）", probs, "token 皆已替換，數字已寫入")
 
 
+def check_manual_tables(res, analysis, today):
+    """表 02 的人工數字（data/indicators-manual.json、turkey-trade-manual.json）
+    跟 AI 文字／日期對不上時提醒。2026-12-04 審稿發現：表 02 寫 11 月出口
+    227.0 億美元（抓到去年舊稿），新聞段落卻是 245.6 億；CPI 停在 9 月。
+    這類錯在人工檔，不是 AI 能修的，擋發布只會讓整頁停在昨天，所以只列提醒
+    （寫進 *-verify.json 的 warnings，審稿時會看）。"""
+    warns = []
+    # (a) 人工 CPI 落後：每月 3 日左右公布上月，過了 5 日還沒有上個月就提醒
+    try:
+        ind = load_json(DATA_DIR / "indicators-manual.json")
+        exp_y, exp_m = (today.year, today.month - 1) if today.month > 1 else (today.year - 1, 12)
+        if today.day <= 5:   # 還在公布週，容許再晚一個月
+            exp_y, exp_m = (exp_y, exp_m - 1) if exp_m > 1 else (exp_y - 1, 12)
+        need = f"{exp_y}-{exp_m:02d}"
+        for key, label in (("headline_cpi", "CPI 年增率"), ("core_cpi", "核心通膨 B")):
+            months = [m["month"] for m in (ind.get(key) or {}).get("months", [])]
+            last = max(months) if months else None
+            if not last or last < need:
+                warns.append(f"indicators-manual.json 的 {label} 最新只到 {last}，應已有 {need}")
+    except Exception as e:
+        warns.append(f"讀不到 indicators-manual.json：{e}")
+    # (b) 表 02 的當月出口 vs AI 文字裡同月份的出口金額（億美元）
+    try:
+        tr = load_json(DATA_DIR / "turkey-trade-manual.json")
+        latest = max(tr.get("months", []), key=lambda m: m["month"])
+        mnum = int(latest["month"][5:7])
+        table = latest["exports"] / 100          # 百萬美元 -> 億美元
+        pat = re.compile(rf"(?<!\d){mnum}\s*月(?:份)?(?:單月)?\s*出口(?:額|金額)?[^。；，]{{0,12}}?([\d,]+(?:\.\d+)?)\s*億美元")
+        if analysis:
+            for path, text in ai_text_fields(analysis):
+                for mm in pat.finditer(text):
+                    v = float(mm.group(1).replace(",", ""))
+                    if v < table * 0.5:      # 產業別出口（如國防 12.4 億）不是全國總額，略過
+                        continue
+                    if abs(v - table) / table > 0.03:
+                        warns.append(f"表 02 {latest['month']} 出口 {table:.1f} 億美元，但 {path} 寫 {v:g} 億美元"
+                                     f"（差 {abs(v - table) / table:.0%}）——請核對 turkey-trade-manual.json")
+                        break
+    except Exception as e:
+        warns.append(f"讀不到 turkey-trade-manual.json：{e}")
+    res.add("6. 表 02 人工數字（只提醒，不擋發布）", [], "人工指標與新聞內文一致、沒有落後", warnings=warns)
+
+
 # ───────────────────────── 輸出 ─────────────────────────
 def render_report(res, date):
     lines = [f"# 發布檢查 {'通過 ✅' if res.ok else '未通過 ❌ —— 今天的網頁沒有更新'}（{date}）", ""]
@@ -539,6 +585,7 @@ def main():
 
     check_simplified(res, html_to_text(html), wl)
     check_integrity(res, html, payload)
+    check_manual_tables(res, analysis, dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date())
 
     report = render_report(res, date)
     out = Path(args.report)
@@ -548,6 +595,7 @@ def main():
     (DATA_DIR / f"{date}-verify.json").write_text(json.dumps(
         {"date": date, "passed": res.ok,
          "checks": [{"name": n, "passed": p, "details": d} for n, p, d in res.checks],
+         "warnings": {n: w for n, w in res.warnings.items() if w},
          "number_trace": trace}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(report)
     if not res.ok and args.alert:

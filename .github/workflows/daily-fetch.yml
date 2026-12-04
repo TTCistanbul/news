@@ -65,7 +65,13 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
 
       - name: Install dependencies
-        run: pip install requests feedparser borsapy opencc-python-reimplemented matplotlib
+        run: |
+          # borsapy 0.10+ 依賴的 tradingview-screener 已從 PyPI 下架（2026-12），
+          # 直接裝會退回沒有 EVDS 的舊版，所以 borsapy 用 --no-deps 裝、相依套件另外列
+          pip install requests feedparser opencc-python-reimplemented matplotlib \
+            beautifulsoup4 httpx lxml openai openpyxl pandas pydantic pymupdf4llm rich typer urllib3 websocket-client
+          pip install --no-deps "borsapy>=0.10.2"
+          python -c "import fetch_daily, sys; bp = fetch_daily.bp; print('borsapy', getattr(bp, '__version__', None)); sys.exit(0 if bp and hasattr(bp, 'set_evds_key') else 1)"
 
       - name: Run fetch_daily.py
         env:

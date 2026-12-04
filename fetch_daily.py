@@ -41,6 +41,20 @@ try:
 except ImportError:
     feedparser = None
 
+# 2026-12-04：borsapy 0.10+ 依賴的 tradingview-screener 已從 PyPI 下架，
+# 直接 pip install borsapy 會退回沒有 EVDS 功能的舊版（12/03 起 EVDS 全掛，
+# 錯誤是 module 'borsapy' has no attribute 'set_evds_key'）。workflow 改成
+# --no-deps 裝新版 borsapy；這裡在缺套件時塞一個空的 tradingview_screener
+# 讓 import 過得去（我們只用 FX 與 EVDS，用不到掃描器）。
+try:
+    import tradingview_screener  # noqa: F401
+except ImportError:
+    import types as _types
+    _tvs = _types.ModuleType("tradingview_screener")
+    _tvs.Query = object
+    _tvs.col = lambda *a, **k: None
+    sys.modules["tradingview_screener"] = _tvs
+
 try:
     import borsapy as bp
 except ImportError:
@@ -730,6 +744,10 @@ def fetch_evds(series_code: str, start: dt.date, end: dt.date,
     if bp is None:
         raise RuntimeError("未安裝 borsapy，請先 pip install borsapy")
 
+    if not hasattr(bp, "set_evds_key"):
+        raise RuntimeError(
+            f"borsapy {getattr(bp, '__version__', '?')} 沒有 EVDS 功能（需 0.10 以上），"
+            "請檢查 workflow 的 pip install 步驟")
     bp.set_evds_key(api_key)
     freq_str = _FREQUENCY_V2_TO_BORSAPY.get(frequency) if frequency else None
     kwargs = {"start": start.isoformat(), "end": end.isoformat()}
