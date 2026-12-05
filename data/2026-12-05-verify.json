@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-05",
+ "passed": true,
+ "checks": [
+  {
+   "name": "1. 資料與分析是今天的",
+   "passed": true,
+   "details": [
+    "原始資料與分析皆為 2026-12-05"
+   ]
+  },
+  {
+   "name": "2. AI 寫的數字都能對回原始 JSON",
+   "passed": true,
+   "details": [
+    "共檢查 24 個數字，全部找得到來源"
+   ]
+  },
+  {
+   "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
+   "passed": true,
+   "details": [
+    "共 10 則事件，連結皆可對回原始新聞"
+   ]
+  },
+  {
+   "name": "4. 沒有簡體字或大陸用語（OpenCC）",
+   "passed": true,
+   "details": [
+    "掃描整頁可見文字，沒有簡體字"
+   ]
+  },
+  {
+   "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
+   "passed": true,
+   "details": [
+    "token 皆已替換，數字已寫入"
+   ]
+  },
+  {
+   "name": "6. 表 02 人工數字（只提醒，不擋發布）",
+   "passed": true,
+   "details": [
+    "人工指標與新聞內文一致、沒有落後"
+   ]
+  }
+ ],
+ "warnings": {},
+ "number_trace": [
+  {
+   "field": "today_take",
+   "token": "300",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "300",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "35",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Wealth fund becomes Togg’s lar」（Hürriyet Daily News）",
+    "payload.brent_oil.change_pct"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "40.88",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）",
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "2.7",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「OECD küresel büyüme tahminini 」（Bloomberg HT）",
+    "新聞「Sustained disinflation to supp」（Anadolu Ajansı (EN)）",
+    "新聞「OECD raises global outlook, ho」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "300",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "300",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].headline",
+   "token": "35",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Wealth fund becomes Togg’s lar」（Hürriyet Daily News）",
+    "payload.brent_oil.change_pct"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "35",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Wealth fund becomes Togg’s lar」（Hürriyet Daily News）",
+    "payload.brent_oil.change_pct"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].headline",
+   "token": "40.88",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）",
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "40.88",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）",
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].headline",
+   "token": "2.7",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「OECD raises global outlook, ho」（Hürriyet Daily News）",
+    "payload.macro.core_cpi_b:相鄰差",
+    "payload.macro.core_cpi_b:相鄰差"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "3.2",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「OECD raises global outlook, ho」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "2.7",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「OECD raises global outlook, ho」（Hürriyet Daily News）",
+    "payload.macro.core_cpi_b:相鄰差",
+    "payload.macro.core_cpi_b:相鄰差"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].body",
+   "token": "300",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].headline",
+   "token": "35",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Wealth fund becomes Togg’s lar」（Hürriyet Daily News）",
+    "payload.brent_oil.change_pct"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "35",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Wealth fund becomes Togg’s lar」（Hürriyet Daily News）",
+    "payload.brent_oil.change_pct"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].headline",
+   "token": "40.88",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）",
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].body",
+   "token": "40.88",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）",
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].headline",
+   "token": "3,000",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’de kalıcı mıknatıs üre」（Yeşil Haber）",
+    "新聞「Türkiye’de kalıcı mıknatıs üre」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].body",
+   "token": "3,000",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’de kalıcı mıknatıs üre」（Yeşil Haber）",
+    "新聞「Türkiye’de kalıcı mıknatıs üre」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "300",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）",
+    "新聞「Türkiye plans over $30B chip, 」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "35",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Wealth fund becomes Togg’s lar」（Hürriyet Daily News）",
+    "payload.brent_oil.change_pct"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[2].body",
+   "token": "40.88",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）",
+    "新聞「ABD'den Türk kimya ürününe yüz」（Dünya）"
+   ],
+   "note": ""
+  }
+ ]
+}
