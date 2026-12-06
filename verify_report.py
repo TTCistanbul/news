@@ -403,6 +403,10 @@ def check_links(res, analysis, payload):
             if n is None:
                 probs.append(f"{tag} 的連結不在今天的原始新聞裡（可能是模型編的）：{url}")
                 continue
+            # 比對時忽略大小寫，但網址路徑通常分大小寫：模型改了大小寫會變成 404
+            _base = lambda u: re.sub(r"[?#].*$", "", u.strip()).rstrip("/")
+            if _base(url) != _base(n["url"]):
+                probs.append(f"{tag} 的連結大小寫與原始新聞不同（網址分大小寫，可能打不開），請照抄原始連結：{n['url']}")
             if not (e.get(name_key) or "").strip():
                 probs.append(f"{tag} 沒有來源名稱")
             if group == "industry_items" and n.get("published") and e.get("date"):
