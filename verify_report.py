@@ -122,6 +122,11 @@ COMPOUND_RE = re.compile(
     r"(\d+(?:[.,]\d+)?)\s*(milyar|billion|bn)\s+(\d+(?:[.,]\d+)?)\s*(milyon|million|mn)\b"
     r"|(\d+(?:[.,]\d+)?)\s*(milyon|million|mn)\s+(\d+(?:[.,]\d+)?)\s*(bin|thousand)\b", re.I)
 
+# 「36 bin 498 lira」= 36498、「3 milyon 250 bin 400」= 3250400（bin 後面直接接個位～百位，沒有單位）
+BIN_REST_RE = re.compile(
+    r"(?<![\d.,])(?:(\d{1,3})\s*milyon\s+)?(?<![\d.,])(\d{1,3})\s*bin\s+(\d{1,3})\b"
+    r"(?![.,]\d)(?!\s*(?:bin|milyon|milyar|trilyon)\b)", re.I)
+
 
 def numbers_in_text(text: str):
     """從一段文字抽出所有數字（含單位換算後的版本、逗號小數與千分位兩種讀法）。
@@ -134,6 +139,8 @@ def numbers_in_text(text: str):
         small = {"milyon": 1e6, "million": 1e6, "mn": 1e6, "bin": 1e3, "thousand": 1e3}
         fa, fb = float(a.replace(",", ".")), float(b.replace(",", "."))
         out.append(fa * big[ua.lower()] + fb * small[ub.lower()])
+    for bm in BIN_REST_RE.finditer(text):
+        out.append(float(int(bm.group(1) or 0) * 1_000_000 + int(bm.group(2)) * 1000 + int(bm.group(3))))
     # 土耳其千分位用點：126.320 = 126320、1.234.567 = 1234567、1.234,5 = 1234.5
     # （另外加一種讀法，原本「126.32」的讀法照樣保留）
     for tm in TR_THOUSANDS_RE.finditer(text):
