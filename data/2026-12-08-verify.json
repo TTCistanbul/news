@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-08",
+ "passed": true,
+ "checks": [
+  {
+   "name": "1. 資料與分析是今天的",
+   "passed": true,
+   "details": [
+    "原始資料與分析皆為 2026-12-08"
+   ]
+  },
+  {
+   "name": "2. AI 寫的數字都能對回原始 JSON",
+   "passed": true,
+   "details": [
+    "共檢查 7 個數字，全部找得到來源"
+   ]
+  },
+  {
+   "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
+   "passed": true,
+   "details": [
+    "共 6 則事件，連結皆可對回原始新聞"
+   ]
+  },
+  {
+   "name": "4. 沒有簡體字或大陸用語（OpenCC）",
+   "passed": true,
+   "details": [
+    "掃描整頁可見文字，沒有簡體字"
+   ]
+  },
+  {
+   "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
+   "passed": true,
+   "details": [
+    "token 皆已替換，數字已寫入"
+   ]
+  },
+  {
+   "name": "6. 表 02 人工數字（只提醒，不擋發布）",
+   "passed": true,
+   "details": [
+    "人工指標與新聞內文一致、沒有落後"
+   ]
+  }
+ ],
+ "warnings": {
+  "6. 表 02 人工數字（只提醒，不擋發布）": [
+   "indicators-manual.json 的 核心通膨 B 最新只到 2026-10，應已有 2026-11"
+  ]
+ },
+ "number_trace": [
+  {
+   "field": "summary",
+   "token": "40",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Dolar kaç TL oldu, Euro ne kad」（Dünya）",
+    "新聞「Türkiye liquidates troubled fu」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye liquidates troubled fu」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "4.2",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye eyes faster growth, lo」（Daily Sabah）",
+    "新聞「Yılmaz reaffirms 2027 targets 」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "21",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「BİM YENİ AKTÜEL KATALOĞU YAYIN」（Ekonomim）",
+    "新聞「BİM YENİ AKTÜEL KATALOĞU YAYIN」（Ekonomim）",
+    "新聞「BİM YENİ AKTÜEL KATALOĞU YAYIN」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "40",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye liquidates troubled fu」（Anadolu Ajansı (EN)）",
+    "新聞「Türkiye liquidates troubled fu」（Anadolu Ajansı (EN)）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "4.2",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye eyes faster growth, lo」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "21",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye eyes faster growth, lo」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "51.02",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Dolar 51 lira oldu」（Sözcü Ekonomi）",
+    "payload.fx.rates.USD.forex_selling",
+    "payload.fx.rates.USD.per_unit_selling"
+   ],
+   "note": ""
+  }
+ ]
+}
