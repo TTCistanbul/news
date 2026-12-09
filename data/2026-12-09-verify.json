@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-09",
+ "passed": true,
+ "checks": [
+  {
+   "name": "1. 資料與分析是今天的",
+   "passed": true,
+   "details": [
+    "原始資料與分析皆為 2026-12-09"
+   ]
+  },
+  {
+   "name": "2. AI 寫的數字都能對回原始 JSON",
+   "passed": true,
+   "details": [
+    "共檢查 34 個數字，全部找得到來源"
+   ]
+  },
+  {
+   "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
+   "passed": true,
+   "details": [
+    "共 10 則事件，連結皆可對回原始新聞"
+   ]
+  },
+  {
+   "name": "4. 沒有簡體字或大陸用語（OpenCC）",
+   "passed": true,
+   "details": [
+    "掃描整頁可見文字，沒有簡體字"
+   ]
+  },
+  {
+   "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
+   "passed": true,
+   "details": [
+    "token 皆已替換，數字已寫入"
+   ]
+  },
+  {
+   "name": "6. 表 02 人工數字（只提醒，不擋發布）",
+   "passed": true,
+   "details": [
+    "人工指標與新聞內文一致、沒有落後"
+   ]
+  }
+ ],
+ "warnings": {
+  "6. 表 02 人工數字（只提醒，不擋發布）": [
+   "indicators-manual.json 的 核心通膨 B 最新只到 2026-10，應已有 2026-11"
+  ]
+ },
+ "number_trace": [
+  {
+   "field": "summary",
+   "token": "52.3",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İSO export climate index eases」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "1,000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Yılan balığına 100 ton, tıbbi 」（Yeşil Haber）",
+    "新聞「Yılan balığına 100 ton, tıbbi 」（Yeşil Haber）",
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "75",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "150",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "4,200",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türk startup Hiccup 42 milyon 」（Bloomberg HT）",
+    "新聞「Türk startup Hiccup 42 milyon 」（Bloomberg HT）",
+    "新聞「Türk startup Hiccup 42 milyon 」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "160",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Bursa üretimi Berlingo satışta」（Sözcü Ekonomi）",
+    "新聞「Bursa üretimi Berlingo satışta」（Sözcü Ekonomi）",
+    "新聞「Bursa üretimi Berlingo satışta」（Sözcü Otomotiv）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].headline",
+   "token": "1,000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）",
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）",
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "1,000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）",
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）",
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "500",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）",
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].headline",
+   "token": "150",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "75",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
+   "token": "150",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].headline",
+   "token": "52.3",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İSO export climate index eases」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "52.3",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İSO export climate index eases」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "52.5",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İSO export climate index eases」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].headline",
+   "token": "10",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Otomotiv sanayi kur ve maliyet」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].body",
+   "token": "10",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Otomotiv sanayi kur ve maliyet」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].headline",
+   "token": "160",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Bursa üretimi Berlingo satışta」（Sözcü Otomotiv）",
+    "新聞「Bursa üretimi Berlingo satışta」（Sözcü Otomotiv）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].body",
+   "token": "160",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Bursa üretimi Berlingo satışta」（Sözcü Otomotiv）",
+    "新聞「Bursa üretimi Berlingo satışta」（Sözcü Otomotiv）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].headline",
+   "token": "4,200",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türk markalarının yurt dışına 」（Webrazzi）",
+    "新聞「Türk markalarının yurt dışına 」（Webrazzi）",
+    "新聞「Türk markalarının yurt dışına 」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "4,200",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türk markalarının yurt dışına 」（Webrazzi）",
+    "新聞「Türk markalarının yurt dışına 」（Webrazzi）",
+    "新聞「Türk markalarının yurt dışına 」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].headline",
+   "token": "99.90",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Amazon Prime Türkiye aboneliği」（Webrazzi）",
+    "新聞「Amazon Prime Türkiye aboneliği」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].headline",
+   "token": "43",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Amazon Prime Türkiye aboneliği」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].body",
+   "token": "69.90",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Amazon Prime Türkiye aboneliği」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].body",
+   "token": "99.90",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Amazon Prime Türkiye aboneliği」（Webrazzi）",
+    "新聞「Amazon Prime Türkiye aboneliği」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].body",
+   "token": "43",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Amazon Prime Türkiye aboneliği」（Webrazzi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].headline",
+   "token": "6.05",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türk tekstilcisi 9 ayda Mısır'」（Bloomberg HT）",
+    "新聞「Türk tekstilcisi 9 ayda Mısır'」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].body",
+   "token": "28.8",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türk tekstilcisi 9 ayda Mısır'」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].body",
+   "token": "200",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türk tekstilcisi 9 ayda Mısır'」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].body",
+   "token": "21",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türk tekstilcisi 9 ayda Mısır'」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[4].body",
+   "token": "6.05",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türk tekstilcisi 9 ayda Mısır'」（Bloomberg HT）",
+    "新聞「Türk tekstilcisi 9 ayda Mısır'」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "75",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "150",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）",
+    "新聞「Türkiye targets 1.5M tons in e」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[2].body",
+   "token": "1,000",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Yılan balığına 100 ton, tıbbi 」（Yeşil Haber）",
+    "新聞「Yılan balığına 100 ton, tıbbi 」（Yeşil Haber）",
+    "新聞「Türkiye targets $100 billion i」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  }
+ ]
+}
