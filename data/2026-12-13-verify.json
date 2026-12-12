@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-13",
+ "passed": true,
+ "checks": [
+  {
+   "name": "1. 資料與分析是今天的",
+   "passed": true,
+   "details": [
+    "原始資料與分析皆為 2026-12-13"
+   ]
+  },
+  {
+   "name": "2. AI 寫的數字都能對回原始 JSON",
+   "passed": true,
+   "details": [
+    "共檢查 31 個數字，全部找得到來源"
+   ]
+  },
+  {
+   "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
+   "passed": true,
+   "details": [
+    "共 10 則事件，連結皆可對回原始新聞"
+   ]
+  },
+  {
+   "name": "4. 沒有簡體字或大陸用語（OpenCC）",
+   "passed": true,
+   "details": [
+    "掃描整頁可見文字，沒有簡體字"
+   ]
+  },
+  {
+   "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
+   "passed": true,
+   "details": [
+    "token 皆已替換，數字已寫入"
+   ]
+  },
+  {
+   "name": "6. 表 02 人工數字（只提醒，不擋發布）",
+   "passed": true,
+   "details": [
+    "人工指標與新聞內文一致、沒有落後"
+   ]
+  }
+ ],
+ "warnings": {},
+ "number_trace": [
+  {
+   "field": "today_take",
+   "token": "17",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "today_take",
+   "token": "94",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "94",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "17",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Almanya veri merkezlerinde yen」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "100",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Bakan Şimşek açıkladı: 444 bin」（Dünya）",
+    "新聞「Spot piyasada doğal gaz fiyatl」（Sözcü Ekonomi）",
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "600",
+   "unit_mult": 1000000.0,
+   "matched": [
+    "新聞「Irak, Türkiye ile elektrik hat」（Bloomberg HT）",
+    "新聞「Trump’ın Özel Temsilcisi Barra」（Ekonomim）",
+    "payload.macro.gdp_growth_sa:相鄰差"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "7,800",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye ekonomisine Gabar'dan 」（Ekonomim）",
+    "新聞「Türkiye ekonomisine Gabar'dan 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "63",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye ekonomisine Gabar'dan 」（Ekonomim）",
+    "新聞「Türkiye ekonomisine Gabar'dan 」（Ekonomim）",
+    "新聞「Gabar oil production adds $6.3」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "80",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Geçen yıl don vurdu, bu yıl fi」（Dünya）",
+    "新聞「Geçen yıl don vurdu, bu yıl fi」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "17",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "94",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "94",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "17",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].headline",
+   "token": "63",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Gabar oil production adds $6.3」（Hürriyet Daily News）",
+    "新聞「Gabar oil production adds $6.3」（Hürriyet Daily News）",
+    "新聞「Gabar oil production adds $6.3」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "63",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Gabar oil production adds $6.3」（Hürriyet Daily News）",
+    "新聞「Gabar oil production adds $6.3」（Hürriyet Daily News）",
+    "新聞「Gabar oil production adds $6.3」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].headline",
+   "token": "600",
+   "unit_mult": 1000000.0,
+   "matched": [
+    "新聞「Irak, Türkiye ile elektrik hat」（Bloomberg HT）",
+    "payload.macro.gdp_growth_sa:相鄰差"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "600",
+   "unit_mult": 1000000.0,
+   "matched": [
+    "新聞「Irak, Türkiye ile elektrik hat」（Bloomberg HT）",
+    "payload.macro.gdp_growth_sa:相鄰差"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].headline",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "payload.fx.rates.JPY.unit"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "payload.fx.rates.JPY.unit"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].headline",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "payload.fx.rates.JPY.unit"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].body",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "payload.fx.rates.JPY.unit"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].headline",
+   "token": "100",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）",
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）",
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "100",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）",
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）",
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].headline",
+   "token": "80",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Geçen yıl don vurdu, bu yıl fi」（Dünya）",
+    "新聞「Geçen yıl don vurdu, bu yıl fi」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].body",
+   "token": "80",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Geçen yıl don vurdu, bu yıl fi」（Dünya）",
+    "新聞「Geçen yıl don vurdu, bu yıl fi」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "17",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "94",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye'ye doğrudan yatırım gi」（Bloomberg HT）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）",
+    "新聞「Türkiye'ye 10 ayda 9,4 milyar 」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Almanya veri merkezlerinde yen」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Togg set to turn a profit, tar」（Hürriyet Daily News）",
+    "新聞「Almanya veri merkezlerinde yen」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "100",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Bakan Şimşek açıkladı: 444 bin」（Dünya）",
+    "新聞「Spot piyasada doğal gaz fiyatl」（Sözcü Ekonomi）",
+    "新聞「Turkcell Superbox'ta 1 milyon 」（Dünya）"
+   ],
+   "note": ""
+  }
+ ]
+}
