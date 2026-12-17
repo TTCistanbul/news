@@ -1,9 +1,479 @@
 {
-  "generated_at": "2026-12-17T07:26:09.917956+03:00",
-  "generated_at_label": "2026-12-17 07:26 TRT",
-  "fx": null,
-  "macro": {},
+  "generated_at": "2026-12-17T08:55:53.401902+03:00",
+  "generated_at_label": "2026-12-17 08:55 TRT",
+  "fx": {
+    "date": "2026-12-16",
+    "date_raw": "16.12.2026",
+    "bulletin": "2026/237",
+    "rates": {
+      "USD": {
+        "unit": 1.0,
+        "forex_buying": 51.1883,
+        "forex_selling": 51.2805,
+        "banknote_selling": 51.3575,
+        "per_unit_buying": 51.1883,
+        "per_unit_selling": 51.2805
+      },
+      "EUR": {
+        "unit": 1.0,
+        "forex_buying": 54.885,
+        "forex_selling": 54.9839,
+        "banknote_selling": 55.0663,
+        "per_unit_buying": 54.885,
+        "per_unit_selling": 54.9839
+      },
+      "GBP": {
+        "unit": 1.0,
+        "forex_buying": 65.2933,
+        "forex_selling": 65.6337,
+        "banknote_selling": 65.7322,
+        "per_unit_buying": 65.2933,
+        "per_unit_selling": 65.6337
+      },
+      "JPY": {
+        "unit": 100.0,
+        "forex_buying": 31.5095,
+        "forex_selling": 31.7182,
+        "banknote_selling": 31.8387,
+        "per_unit_buying": 0.315095,
+        "per_unit_selling": 0.317182
+      },
+      "CNY": {
+        "unit": 1.0,
+        "forex_buying": 7.5844,
+        "forex_selling": 7.6836,
+        "banknote_selling": null,
+        "per_unit_buying": 7.5844,
+        "per_unit_selling": 7.6836
+      }
+    },
+    "age_days": 1,
+    "stale": false,
+    "twd_try_cross": {
+      "try_per_twd": 1.5497435166244788,
+      "usd_twd": 33.089669,
+      "usd_try_selling_used": 51.2805,
+      "source": "open.er-api.com（交叉匯率，非央行官方報價）",
+      "fetched_at_source": "Thu, 17 Dec 2026 00:02:32 +0000"
+    }
+  },
+  "macro": {
+    "funding_cost": [
+      {
+        "date": "2026-11-27 00:00:00",
+        "value": 38.23
+      },
+      {
+        "date": "2026-11-30 00:00:00",
+        "value": 38.69
+      },
+      {
+        "date": "2026-12-01 00:00:00",
+        "value": 38.86
+      },
+      {
+        "date": "2026-12-02 00:00:00",
+        "value": 38.93
+      },
+      {
+        "date": "2026-12-03 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-04 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-07 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-09 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-10 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-11 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-14 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-15 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-16 00:00:00",
+        "value": 39.0
+      }
+    ],
+    "cpi": [
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 108.48
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 109.42
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 110.39
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 115.73
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 119.16
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 121.47
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 126.55
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 128.72
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 129.99
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 132.31
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 134.75
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 137.23
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 140.77
+      },
+      {
+        "date": "2026-11-01 00:00:00",
+        "value": 142.33
+      }
+    ],
+    "trade_exports": [
+      {
+        "date": "2025-09-01 00:00:00",
+        "value": 22126.0
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 23490.0
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 22146.0
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 25850.0
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 19769.0
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 20638.0
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 21707.0
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 24739.0
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 21811.0
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 24391.0
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 25150.0
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 23292.0
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 25736.0
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 25642.0
+      }
+    ],
+    "trade_imports": [
+      {
+        "date": "2025-09-01 00:00:00",
+        "value": 27480.0
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 29401.0
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 28509.0
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 33332.0
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 26660.0
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 28148.0
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 31190.0
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 31691.0
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 26309.0
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 33002.0
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 30819.0
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 27098.0
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 29400.0
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 30862.0
+      }
+    ],
+    "gdp_growth": [
+      {
+        "date": "2023-10-01 00:00:00",
+        "value": 617274297.88
+      },
+      {
+        "date": "2024-01-01 00:00:00",
+        "value": 525475817.31
+      },
+      {
+        "date": "2024-04-01 00:00:00",
+        "value": 552501309.35
+      },
+      {
+        "date": "2024-07-01 00:00:00",
+        "value": 624730298.07
+      },
+      {
+        "date": "2024-10-01 00:00:00",
+        "value": 637781908.62
+      },
+      {
+        "date": "2025-01-01 00:00:00",
+        "value": 539021478.12
+      },
+      {
+        "date": "2025-04-01 00:00:00",
+        "value": 579269266.57
+      },
+      {
+        "date": "2025-07-01 00:00:00",
+        "value": 649308679.54
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 660365686.68
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 553012661.19
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 592226175.65
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 668469654.71
+      }
+    ],
+    "gdp_growth_sa": [
+      {
+        "date": "2023-10-01 00:00:00",
+        "value": 227.36
+      },
+      {
+        "date": "2024-01-01 00:00:00",
+        "value": 229.68
+      },
+      {
+        "date": "2024-04-01 00:00:00",
+        "value": 229.21
+      },
+      {
+        "date": "2024-07-01 00:00:00",
+        "value": 230.5
+      },
+      {
+        "date": "2024-10-01 00:00:00",
+        "value": 234.18
+      },
+      {
+        "date": "2025-01-01 00:00:00",
+        "value": 236.35
+      },
+      {
+        "date": "2025-04-01 00:00:00",
+        "value": 239.07
+      },
+      {
+        "date": "2025-07-01 00:00:00",
+        "value": 241.08
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 241.72
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 242.32
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 244.86
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 246.35
+      }
+    ],
+    "core_cpi_b": [
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 108.53
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 109.9
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 110.76
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 115.44
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 117.93
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 119.65
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 123.74
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 127.29
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 129.41
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 131.56
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 133.99
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 136.67
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 139.41
+      },
+      {
+        "date": "2026-11-01 00:00:00",
+        "value": 140.86
+      }
+    ]
+  },
   "news": [
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "İstanbul'un yeni yatırım aracı ne ev ne altın: 35 bin liraya aldı, şimdi 2 milyon lira",
+      "url": "https://www.sozcu.com.tr/istanbul-un-yeni-yatirim-araci-ne-ev-ne-altin-35-bin-liraya-aldi-simdi-2-milyon-lira-p390296",
+      "published": "2026-12-17T05:17:05+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Büyükşehirlerde dükkan kiralarının yükselmesiyle birlikte semt pazarlarındaki tezgah  kiralama ve devir fiyatları gayrim...",
+      "scope": "domestic",
+      "tr_markers": [
+        "istanbul",
+        "lira"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "yatirim*"
+      ],
+      "tw_sectors": [
+        "工具機與金屬加工"
+      ]
+    },
     {
       "source": "Sözcü Ekonomi",
       "title": "Market poşeti 1 Ocaktan itibaren 1 lira 30 kuruş olacak",
@@ -206,6 +676,90 @@
       ],
       "tw_sectors": [
         "綠能、儲能與回收"
+      ]
+    },
+    {
+      "source": "MİB（機械製造商協會）",
+      "title": "Makine Sanayii Göstergeleri: Aralık 2026 Bülteni Yayımlandı",
+      "url": "https://mib.org.tr/makine-sanayii-gostergeleri-aralik-2026-bulteni-yayimlandi/",
+      "published": "2026-12-16T05:00:00+00:00",
+      "no_date": false,
+      "late": true,
+      "summary": "Makina İmalatçıları Birliği olarak Türkiye makine sanayiinin üretim, talep, dış ticaret, fiyat, maliyet ve beklenti göstergelerini tek çatı altında topladığımız Makine Sanayii Göstergeleri&#8217;ni yayımlıyoruz. 16 Aralık 2026 tarihli Aylık Bültenimizde&#8230;\nMakine Sanayii Göstergeleri: Aralık 2026 Bülteni Yayımlandı yazısı ilk önce Makina İmalatçıları Birliği üzerinde ortaya çıktı.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade",
+        "industry"
+      ],
+      "matched": [
+        "dis ticaret*",
+        "makine*",
+        "sanayi*",
+        "uretim*"
+      ],
+      "tw_sectors": [
+        "工具機與金屬加工"
+      ]
+    },
+    {
+      "source": "MİB（機械製造商協會）",
+      "title": "MİB, MAKİNE SANAYİİNİN EKONOMİK NABZINI TUTUYOR",
+      "url": "https://mib.org.tr/mib-makine-sanayiinin-ekonomik-nabzini-tutuyor/",
+      "published": "2026-12-15T12:01:45+00:00",
+      "no_date": false,
+      "late": true,
+      "summary": "&#8220;Türkiye Makine Sanayii Göstergeleri ve Ekonomik Konjonktür&#8221; MİB&#8217;in internet sitesinde yayında. Makina İmalatçıları Birliği (MİB), yalnızca makine sanayiine odaklanan veri aracı &#8220;Türkiye Makine Sanayii Göstergeleri ve Ekonomik Konjonktür&#8221;ü internet sitesinde&#8230;\nMİB, MAKİNE SANAYİİNİN EKONOMİK NABZINI TUTUYOR yazısı ilk önce Makina İmalatçıları Birliği üzerinde ort",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "ekonomi*",
+        "makine*",
+        "sanayi*"
+      ],
+      "tw_sectors": [
+        "工具機與金屬加工"
+      ]
+    },
+    {
+      "source": "MİB（機械製造商協會）",
+      "title": "TEKNOLOJİ HAMLESİ PROGRAMI’NDA MAKİNE SANAYİİNE YÖNELİK YENİ ÇAĞRI",
+      "url": "https://mib.org.tr/teknoloji-hamlesi-programinda-makine-sanayiine-yonelik-yeni-cagri/",
+      "published": "2026-12-15T09:21:16+00:00",
+      "no_date": false,
+      "late": true,
+      "summary": "T.C. Sanayi ve Teknoloji Bakanlığı tarafından yürütülen Teknoloji Hamlesi Programı kapsamında Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı, 9 Aralık 2026 tarihi itibarıyla başvuruya açıldı. Türkiye’nin yüksek katma değerli ve&#8230;\nTEKNOLOJİ HAMLESİ PROGRAMI’NDA MAKİNE SANAYİİNE YÖNELİK YENİ ÇAĞRI yazısı ilk önce Makina İmalatçıları Birliği üzerinde ortaya çıktı.",
+      "scope": "domestic",
+      "tr_markers": [
+        "bakanligi",
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "elektronik*",
+        "makine*",
+        "sanayi*",
+        "teknoloji*",
+        "yapay zeka"
+      ],
+      "tw_sectors": [
+        "工具機與金屬加工"
       ]
     },
     {
@@ -440,6 +994,161 @@
       "matched": [
         "girisim*",
         "yatirim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Kardelen, siklamen ve salep ihracatına düzenleme: Doğadan toplamak yasak, kota getirildi",
+      "url": "https://www.dunya.com/ekonomi/kardelen-siklamen-ve-salep-ihracatina-duzenleme-dogadan-toplamak-yasak-kota-getirildi-haberi-851289",
+      "published": "2026-12-17T05:33:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Tarım ve Orman Bakanlığı, doğal çiçek soğanlarının 2027 yılı ihracat kurallarını belirledi. Resmî Gazete&amp;#039;de yayımlanan tebliğe göre kardelen, siklamen, çiğdem, ters lale ve zambak gibi çok sayıda türün doğadan toplanarak ihracatı yasaklandı. Bazı türlere üretim ve doğadan toplama kotası getirilirken, safran ve akzambak gibi belirli türlerin üretim yoluyla ihracatına izin verildi. Kaçak to",
+      "scope": "domestic",
+      "tr_markers": [
+        "bakanligi"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade",
+        "industry"
+      ],
+      "matched": [
+        "ihracat*",
+        "kota",
+        "uretim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Emekli banka promosyonlarında rekor beklenti: 50 bin TL nakit, 120 bin TL toplam ödeme",
+      "url": "https://www.ekonomim.com/foto-galeri/ekonomi/emekli-banka-promosyonlarinda-rekor-beklenti-50-bin-tl-nakit-120-bin-tl-toplam-odeme-galeri-938062",
+      "published": "2026-12-17T05:32:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Emekli banka promosyonlarında ocak zammı ve SGK’nın bankalarla yapması beklenen yeni protokol için geri sayım başladı. 2026 Aralık ayında 32 bin TL’ye kadar çıkan promosyonların, yeni düzenlemeyle 50 bin TL’ye ulaşması, ek kampanyalarla toplam avantajın 120 bin TL’yi aşması bekleniyor. İşte bankaların güncel emekli promosyonları ve ocak ayında beklenen yeni ödeme tutarları...",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Kredi kartı aidatlarına 2027 zammı: Standart kartta 6 bin 300 lira, özel kartlarda 30 bin lira",
+      "url": "https://www.sozcu.com.tr/kredi-karti-aidatlarina-2027-zammi-standart-kartta-6-bin-300-lira-ozel-kartlarda-30-bin-lira-p390292",
+      "published": "2026-12-17T05:25:17+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yıl sonunun yaklaşmasıyla birlikte kredi kartı ekstrelerine yansıyan yüksek aidat tutarları vatandaşların tepkisini çeki...",
+      "scope": "domestic",
+      "tr_markers": [
+        "lira"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "kredi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Mevduat faizlerinde son durum: 300 bin TL'nin güncel getirisi ne kadar? İşte banka banka oranlar...",
+      "url": "https://www.ekonomim.com/foto-galeri/ekonomi/mevduat-faizlerinde-son-durum-300-bin-tlnin-guncel-getirisi-ne-kadar-iste-banka-banka-oranlar-galeri-938059",
+      "published": "2026-12-17T05:25:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Aralık 2026&amp;#039;da bankaların sunduğu mevduat faizleri ve katılım bankalarının kâr payı oranları tasarruf sahiplerinin yakın takibinde bulunuyor.Güncel verilere göre, 300 bin TL&amp;#039;nin 32 günlük vadede sağlayacağı kazanç bankaya ve hesap türüne göre farklılık gösteriyor. Peki, 300 bin TL yatıranlar 32 günün sonunda hangi bankadan ne kadar getiri elde edecek? İşte bankaların faiz oranlar",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*",
+        "faiz*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "S&P'nin 2027 Türkiye takvimi belli oldu: Gözler bu iki tarihte",
+      "url": "https://www.dunya.com/ekonomi/spnin-2027-turkiye-takvimi-belli-oldu-gozler-bu-iki-tarihte-haberi-851286",
+      "published": "2026-12-17T05:14:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Uluslararası kredi derecelendirme kuruluşu S&amp;amp;P Global Ratings, Türkiye&amp;#039;nin kredi notuna ilişkin 2027 yılı değerlendirme takvimini açıkladı. Kuruluşun gelecek yıl Türkiye&amp;#039;ye yönelik değerlendirme yayımlayabileceği iki tarih belli oldu.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "kredi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "2027’de ihracatı yasaklanan çiçek soğanları belli oldu",
+      "url": "https://www.ekonomim.com/ekonomi/2027de-ihracati-yasaklanan-cicek-soganlari-belli-oldu-haberi-938056",
+      "published": "2026-12-17T05:00:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Tarım ve Orman Bakanlığı, 2027 yılına yönelik doğal çiçek soğanlarının doğadan toplanması ve ihracatına ilişkin düzenlemeleri açıkladı. Yayımlanan listede, salepgillerin de aralarında bulunduğu pek çok bitki türünün doğadan toplanması ve ihracatı yasaklanırken, bazı türler için belirli miktarlarda ihracat kotası belirlendi.",
+      "scope": "domestic",
+      "tr_markers": [
+        "bakanligi"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade"
+      ],
+      "matched": [
+        "ihracat*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Akaryakıt fiyatlarında son durum: İşte 17 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "url": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-17-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938049",
+      "published": "2026-12-17T04:40:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiyatı kaç TL?”, “LPG fiyatları güncel ne kadar?” gibi sorulara yanıt aramasına neden oluyor. İşte 17 Aralık 2026 Perşembe günü itibarıyla güncel benzin, motorin ve LPG fiyatları…",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "doviz",
+        "doviz kur*",
+        "petrol*"
       ],
       "tw_sectors": []
     },
@@ -2257,6 +2966,307 @@
     },
     {
       "source": "Dünya",
+      "title": "Trump duyurdu: İki teknoloji devine 'süper zeka' izni",
+      "url": "https://www.dunya.com/dunya/trump-duyurdu-iki-teknoloji-devine-super-zeka-izni-haberi-851291",
+      "published": "2026-12-17T05:52:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "ABD Başkanı Donald Trump, eylül ayında altı teknoloji devinin katılımıyla imzalanan Beyaz Saray Süper Zeka Mutabakatı&amp;#039;nın kapsamını genişletme kararı aldığını açıkladı. Trump, Amazon ve Microsoft&amp;#039;un da mutabakata katılmasına izin verdiğini duyurdu.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "teknoloji*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Avrupa Merkez Bankası'nın yeni başkanı Pablo Hernández de Cos oldu",
+      "url": "https://www.ekonomim.com/dunya/avrupa-merkez-bankasinin-yeni-baskani-pablo-hernandez-de-cos-oldu-haberi-938061",
+      "published": "2026-12-17T05:35:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Avrupa Merkez Bankası&amp;#039;nın yeni başkanı, İspanya Merkez Bankası eski Başkanı Pablo Hernández de Cos oldu. Şubat ayında Christine Lagarde&amp;#039;dan görevi devralması beklenen De Cos&amp;#039;u, artan enerji fiyatları, enflasyon baskısı, ekonomik büyümedeki yavaşlama ve Fransa&amp;#039;nın borç krizi gibi önemli sorunlar bekliyor.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "banka*",
+        "ekonomi*",
+        "enerji*",
+        "enflasyon*",
+        "merkez bankasi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Hürmüz'de gerilim tırmandı: Petrol fiyatları hızla yükseldi",
+      "url": "https://www.sozcu.com.tr/hurmuzde-gerilim-tirmandi-petrol-fiyatlari-hizla-yukseldi-p390300",
+      "published": "2026-12-17T05:24:52+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Ortadoğu'da tankerlere yönelik saldırıların arz kesintisi endişelerini artırmasıyla Brent petrol 87,99 dolara, WTI 79,90...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "petrol*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "İşten çıkarılanların tazminatını yapay zeka ödeyecek",
+      "url": "https://www.sozcu.com.tr/isten-cikarilanlarin-tazminatini-yapay-zeka-odeyecek-p390299",
+      "published": "2026-12-17T05:24:31+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yapay zekanın milyonlarca insanın işini elinden alabileceği tartışılırken ChatGPT'nin geliştiricisi OpenAI'ın CEO'su Sam...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "yapay zeka"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Yapay zeka korkusu altına yarayabilir: Citi ve UBS'ten dikkat çeken tahminler",
+      "url": "https://www.dunya.com/finans/haberler/yapay-zeka-korkusu-altina-yarayabilir-citi-ve-ubsten-dikkat-ceken-tahminler-haberi-851288",
+      "published": "2026-12-17T05:15:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yapay zekanın finansal varlıkları koruyan şifreleme sistemlerini zayıflatabileceğine yönelik endişeler, altın piyasasında yeni bir talep dalgası yaratabilir. Citi, güvenlik kaygılarının bireysel yatırımcıları fiziki altına yönlendirebileceğini belirtirken UBS, teknolojinin ekonomik etkilerine bağlı olarak ons fiyatının 5 bin 500 dolara kadar çıkabileceğini öngörüyor.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "ekonomi*",
+        "finans*",
+        "piyasa*",
+        "teknoloji*",
+        "yapay zeka",
+        "yatirim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "ABD-Çin hattında yeni çip gerilimi: Beyaz Saray'dan Pekin'in iddialarına yanıt",
+      "url": "https://www.dunya.com/is-dunyasi/abd-cin-hattinda-yeni-cip-gerilimi-beyaz-saraydan-pekinin-iddialarina-yanit-haberi-851285",
+      "published": "2026-12-17T05:11:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Çin yönetiminin, ABD Başkanı Donald Trump&amp;#039;ın Pekin&amp;#039;e daha fazla çip ihraç etmeye hazır olduğunu söylediğini açıklamasının ardından Washington&amp;#039;dan karşı açıklama geldi. ABD&amp;#039;li yetkililer, yarı iletken ihracatı ve Tayvan konusundaki Amerikan politikalarında herhangi bir değişiklik olmadığını bildirdi.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "trade",
+      "topics": [
+        "trade"
+      ],
+      "matched": [
+        "ihracat*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Petrolde sert yükseliş: Hürmüz Boğazı'nda yeni saldırılar fiyatları ateşledi",
+      "url": "https://www.ekonomim.com/sektorler/enerji/petrolde-sert-yukselis-hurmuz-bogazinda-yeni-saldirilar-fiyatlari-atesledi-haberi-938057",
+      "published": "2026-12-17T05:08:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Ortadoğu&amp;#039;da petrol tankerlerini hedef alan saldırıların yeniden gündeme gelmesi, küresel petrol arzına ilişkin endişeleri artırdı. ABD ham petrol stoklarının beklentilerin aksine gerilemesi de fiyatlardaki yükselişi destekledi. Brent petrolün varil fiyatı 88 dolara, ABD tipi WTI ham petrol ise 80 dolara dayandı. Her iki gösterge de güçlü yükseliş kaydetti.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "petrol*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Trump'tan teknoloji devlerine süper zeka izni: İki dev daha imzalıyor",
+      "url": "https://www.ekonomim.com/dunya/trumptan-teknoloji-devlerine-super-zeka-izni-iki-dev-daha-imzaliyor-haberi-938055",
+      "published": "2026-12-17T05:00:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "ABD Başkanı Donald Trump, Amazon ve Microsoft&amp;#039;un &amp;quot;Beyaz Saray Süper Zeka Mutabakatı&amp;quot;nı imzalamalarına izin verdiğini duyurdu.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "teknoloji*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "AB'den Rusya'ya yeni yaptırım baskısı: Karadeniz için kritik çağrı",
+      "url": "https://www.dunya.com/gundem/abden-rusyaya-yeni-yaptirim-baskisi-karadeniz-icin-kritik-cagri-haberi-851283",
+      "published": "2026-12-17T04:56:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Avrupa Birliği liderleri, Rusya&amp;#039;nın enerji gelirlerini azaltmak ve gölge filosunun faaliyetlerini engellemek için ek yaptırımlar uygulanmasını istedi. Brüksel&amp;#039;den Moskova&amp;#039;ya enerji altyapısına yönelik saldırıların durdurulması ve Karadeniz&amp;#039;de sivil gemilerin güvenli geçişinin sağlanması çağrısı yapıldı.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "enerji*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Dolar endeksi 21 ayın zirvesinde: İşte Euro, sterlin ve yende son durum",
+      "url": "https://www.ekonomim.com/finans/haberler/dolar/dolar-endeksi-21-ayin-zirvesinde-iste-euro-sterlin-ve-yende-son-durum-haberi-938053",
+      "published": "2026-12-17T04:51:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Dolar endeksi, ABD Merkez Bankası&amp;#039;nın (Fed) 2027 yılında da faiz artırımlarına devam edebileceği beklentisi ve ABD ekonomisinden gelen güçlü verilerin desteğiyle 21 ayın en yüksek seviyesine çıktı. Dolar endeksi 106,65 seviyesini görürken euro ve sterlin dolar karşısında son 18 ayın dip seviyelerine yakın seyretti. Japon yeni ise dolar karşısında 162 seviyesini aştı. Küresel döviz piyasal",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*",
+        "doviz",
+        "ekonomi*",
+        "faiz*",
+        "merkez bankasi*",
+        "piyasa*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Bitcoin 45 bin doların altında sıkıştı: Piyasalar üç kritik karara kilitlendi",
+      "url": "https://www.dunya.com/finans/kripto-para/bitcoin-45-bin-dolarin-altinda-sikisti-piyasalar-uc-kritik-karara-kilitlendi-haberi-851282",
+      "published": "2026-12-17T04:48:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Küresel piyasalarda teknoloji ve yapay zeka hisselerinde görülen toparlanmaya ayak uyduramayan Bitcoin, 45 bin doların altında işlem görmeye devam ediyor. Üç büyük merkez bankasından beklenen faiz artışlarının yanı sıra yapay zeka ve kuantum teknolojilerine ilişkin güvenlik endişeleri de kripto para piyasasında baskı oluşturuyor.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "banka*",
+        "faiz*",
+        "merkez bankasi*",
+        "piyasa*",
+        "teknoloji*",
+        "yapay zeka"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Altın iki haftalık dipten döndü: Gözler Avrupa'nın faiz kararında",
+      "url": "https://www.ekonomim.com/finans/haberler/altin/altin-iki-haftalik-dipten-dondu-gozler-avrupanin-faiz-kararinda-haberi-938050",
+      "published": "2026-12-17T04:43:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Altın fiyatları, doların gerilemesi ve yatırımcıların son düşüşü alım fırsatı olarak değerlendirmesiyle toparlandı. Ons altın 3 bin 681 doların üzerine çıkarken, gümüş de yüzde 1,33 değer kazandı. Küresel piyasalar, Avrupa Merkez Bankası&amp;#039;nın (ECB) faiz kararına ve gelecek döneme ilişkin vereceği mesajlara odaklandı.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "banka*",
+        "faiz*",
+        "merkez bankasi*",
+        "piyasa*",
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Küresel borsalarda yön değişti: Gözler dört merkez bankasının faiz kararında",
+      "url": "https://www.dunya.com/finans/haberler/kuresel-borsalarda-yon-degisti-gozler-dort-merkez-bankasinin-faiz-kararinda-haberi-851281",
+      "published": "2026-12-17T04:36:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yapay zekâ yatırımlarına ilişkin endişelerle sarsılan küresel borsalarda teknoloji hisselerinin öncülüğünde toparlanma başladı. Asya piyasalarında yükselişler yüzde 3&amp;#039;ü aşarken, yatırımcıların gözü bugün ve yarın açıklanacak dört merkez bankasının faiz kararına çevrildi.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "banka*",
+        "borsa*",
+        "faiz*",
+        "merkez bankasi*",
+        "piyasa*",
+        "teknoloji*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Avrupa Merkez Bankası'nın yeni başkanı Pablo Hernandez de Cos oldu",
+      "url": "https://www.dunya.com/dunya/avrupa-merkez-bankasinin-yeni-baskani-pablo-hernandez-de-cos-oldu-haberi-851280",
+      "published": "2026-12-17T04:33:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Avrupa Birliği (AB) liderleri, Avrupa Merkez Bankası (ECB) Başkanlığına eski İspanya Merkez Bankası Başkanı Pablo Hernandez de Cos&amp;#039;u atadı. Christine Lagarde&amp;#039;ın 7 Şubat 2027&amp;#039;de görevinden ayrılmasının ardından başkanlığı devralacak Hernandez de Cos, ilk para politikası toplantısına 18 Mart&amp;#039;ta başkanlık edecek.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*",
+        "merkez bankasi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
       "title": "Petrol fiyatlarında sert dönüş: Hürmüz'de gerilim yeniden tırmanıyor",
       "url": "https://www.dunya.com/gundem/petrol-fiyatlarinda-sert-donus-hurmuzde-gerilim-yeniden-tirmaniyor-haberi-851278",
       "published": "2026-12-17T04:21:00+00:00",
@@ -3695,14 +4705,14 @@
     "Anadolu Ajansı (EN)": {
       "total": 28,
       "recent": 26,
-      "kept": 20,
-      "domestic": 4,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-12-16T20:33:54+00:00",
       "oldest": "2026-12-15T20:57:59+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 2,
+      "dedup_skipped": 20,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Canada strengthening its sovereignty amid global 'rupture': Premier Carney",
         "Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024",
@@ -3715,13 +4725,13 @@
     "Daily Sabah": {
       "total": 45,
       "recent": 45,
-      "kept": 14,
-      "domestic": 5,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-12-16T21:29:00+00:00",
       "oldest": "2026-12-16T08:38:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 14,
       "tw_sector": 0,
       "no_topic_samples": [
         "Türkiye condemns Israel's unlawful attack on UN post in Syria",
@@ -3735,13 +4745,13 @@
     "Hürriyet Daily News": {
       "total": 100,
       "recent": 16,
-      "kept": 10,
-      "domestic": 5,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-12-16T12:28:14+00:00",
       "oldest": "2026-08-12T07:03:43+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 10,
       "tw_sector": 0,
       "no_topic_samples": [
         "Australia’s hacking crisis a sign of AI future to come",
@@ -3755,52 +4765,53 @@
     "Dünya": {
       "total": 25,
       "recent": 25,
-      "kept": 21,
-      "domestic": 8,
+      "kept": 9,
+      "domestic": 2,
       "window_hours": 24,
-      "newest": "2026-12-17T04:25:00+00:00",
-      "oldest": "2026-12-16T21:00:00+00:00",
+      "newest": "2026-12-17T05:52:00+00:00",
+      "oldest": "2026-12-16T21:09:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 10,
+      "tw_sector": 0,
       "no_topic_samples": [
+        "Hemşirelerin nöbet ücretinde kritik karar: AYM hak ihlaline hükmetti",
+        "İstanbul'un yeni metro hattı yılbaşına kadar ücretsiz olacak",
+        "Meteoroloji uyardı: Kar, buzlanma ve kuvvetli rüzgar geliyor",
         "Kar tatili haberleri peş peşe geldi: 5 ilde eğitime ara verildi",
-        "17 ARALIK 2026 PERŞEMBE YAYIN AKIŞI: Bu akşam hangi diziler var?",
-        "Zelenskiy, Putin'in Moskova'da görüşme davetini reddetti",
-        "Türkiye'den İsrail'in Suriye'deki BM tesisine saldırısına tepki"
+        "17 ARALIK 2026 PERŞEMBE YAYIN AKIŞI: Bu akşam hangi diziler var?"
       ],
       "error": null
     },
     "Ekonomim": {
       "total": 25,
       "recent": 25,
-      "kept": 14,
-      "domestic": 9,
+      "kept": 9,
+      "domestic": 4,
       "window_hours": 24,
-      "newest": "2026-12-17T04:26:00+00:00",
-      "oldest": "2026-12-16T21:00:00+00:00",
+      "newest": "2026-12-17T05:45:00+00:00",
+      "oldest": "2026-12-16T22:33:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 5,
+      "tw_sector": 0,
       "no_topic_samples": [
-        "Manisa'da korkutan deprem! AFAD büyüklüğünü açıkladı",
-        "Abdullah Gül'den Gannuşi çağrısı: Sessiz kalamayız",
-        "Üç bakanlıktan personel alım ilanı: Başvuru şartları belli oldu",
-        "Resmi Gazete'de yayımlandı: 3 üniversite 80 akademik personel alacak",
-        "AYM'den sağlık çalışanlarının nöbet ücretlerine ilişkin emsal niteliğinde karar"
+        "İndirim reklamlarına sıkı denetim: 47 milyon TL'yi aşan ceza kesildi",
+        "Araba çalmaya çalışırken yakalandı, savunması şaşırttı: Hâlâ GTA oynuyorum sandım",
+        "Gözler Trump'ta: ABD'den Çin otomobillerine 2042'ye kadar yasak hamlesi",
+        "BM'de genel sekreter krizi: 65 yıl sonra ilk kez geçici lider atanabilir",
+        "Boğulma riski taşıyor: Bakanlık bir bebek ürününün satışını yasakladı"
       ],
       "error": null
     },
     "Bloomberg HT": {
       "total": 48,
       "recent": 48,
-      "kept": 34,
-      "domestic": 10,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": null,
       "oldest": null,
       "no_date": 48,
-      "dedup_skipped": 3,
+      "dedup_skipped": 37,
       "tw_sector": 0,
       "no_topic_samples": [
         "Resmi Gazete'de bugün (17.12.2026)",
@@ -3827,17 +4838,17 @@
     },
     "Sözcü Ekonomi": {
       "total": 50,
-      "recent": 41,
-      "kept": 29,
-      "domestic": 8,
+      "recent": 33,
+      "kept": 4,
+      "domestic": 2,
       "window_hours": 24,
-      "newest": "2026-12-17T04:32:53+00:00",
-      "oldest": "2026-12-15T23:44:22+00:00",
+      "newest": "2026-12-17T05:41:51+00:00",
+      "oldest": "2026-12-16T04:05:56+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 6,
+      "dedup_skipped": 19,
+      "tw_sector": 1,
       "no_topic_samples": [
-        "Altın dipten döndü",
+        "Alman devinden altın ve gümüşte ezber bozan tahmin: Gözler Türkiye'nin atacağı adımda",
         "Nvidia CEO’sunun serveti yedi haftada 78,4 milyar dolar eridi",
         "ABD Hazine Bakanı Bessent'ten çarpıcı dolar iddiası",
         "SGK uzmanı canlı yayında hesapladı! İşte asgari ücret ve emekli zammında senaryolar",
@@ -3848,14 +4859,14 @@
     "Webrazzi": {
       "total": 20,
       "recent": 11,
-      "kept": 10,
-      "domestic": 1,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-12-16T14:30:00+00:00",
       "oldest": "2026-12-15T10:00:00+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 1,
+      "dedup_skipped": 10,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Apple, App Store'da grup aboneliklerini kullanıma sundu"
       ],
@@ -3864,56 +4875,56 @@
     "ST Endüstri": {
       "total": 40,
       "recent": 1,
-      "kept": 1,
-      "domestic": 1,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-12-16T11:30:00+00:00",
       "oldest": "2020-06-22T15:02:15+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 1,
       "tw_sector": 0,
       "no_topic_samples": [],
       "error": null
     },
     "MİB（機械製造商協會）": {
-      "total": 0,
-      "recent": 0,
-      "kept": 0,
-      "domestic": 0,
+      "total": 10,
+      "recent": 6,
+      "kept": 3,
+      "domestic": 3,
       "window_hours": 336,
-      "newest": null,
-      "oldest": null,
+      "newest": "2026-12-16T05:00:00+00:00",
+      "oldest": "2026-11-18T19:42:21+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 0,
+      "dedup_skipped": 3,
+      "tw_sector": 3,
       "no_topic_samples": [],
-      "error": "HTTPSConnectionPool(host='mib.org.tr', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='mib.org.t"
+      "error": null
     },
     "plastonline": {
-      "total": 0,
-      "recent": 0,
+      "total": 10,
+      "recent": 1,
       "kept": 0,
       "domestic": 0,
       "window_hours": 168,
-      "newest": null,
-      "oldest": null,
+      "newest": "2026-12-10T12:37:00+00:00",
+      "oldest": "2026-11-12T10:20:35+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
+      "dedup_skipped": 1,
       "tw_sector": 0,
       "no_topic_samples": [],
-      "error": "HTTPSConnectionPool(host='plastonline.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='pla"
+      "error": null
     },
     "Yeşil Haber": {
       "total": 40,
-      "recent": 25,
-      "kept": 15,
-      "domestic": 15,
+      "recent": 24,
+      "kept": 0,
+      "domestic": 0,
       "window_hours": 24,
       "newest": "2026-12-17T04:04:02+00:00",
       "oldest": "2026-12-15T17:13:11+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 5,
+      "dedup_skipped": 14,
+      "tw_sector": 0,
       "no_topic_samples": [
         "Türkiye ile Gürcistan arasında net elektrik akışı tersine döndü",
         "ALJ Türkiye, kasım sonunda 1,35 milyon fidan bağışı bildirdi",
@@ -3925,18 +4936,17 @@
     },
     "Sözcü Otomotiv": {
       "total": 50,
-      "recent": 6,
-      "kept": 4,
+      "recent": 4,
+      "kept": 0,
       "domestic": 0,
       "window_hours": 24,
       "newest": "2026-12-16T14:04:23+00:00",
       "oldest": "2026-12-02T12:41:07+00:00",
       "no_date": 0,
-      "dedup_skipped": 0,
-      "tw_sector": 4,
+      "dedup_skipped": 3,
+      "tw_sector": 0,
       "no_topic_samples": [
-        "BMW, 2009'dan beri süren tasarım anlayışını 15 gün sonra değiştirecek",
-        "2 Volkswagen modeline sürpriz özellik geldi: Park edince oyun konsoluna dönüşecek"
+        "BMW, 2009'dan beri süren tasarım anlayışını 15 gün sonra değiştirecek"
       ],
       "error": null
     },
@@ -3969,16 +4979,7 @@
       "error": null
     }
   },
-  "errors": [
-    "tcmb_fx: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /kurlar/today.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.tcmb.gov.tr', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-    "evds:funding_cost: API Error: Failed to fetch EVDS categories: _ssl.c:994: The handshake operation timed out",
-    "evds:cpi: API Error: EVDS REST request failed: _ssl.c:994: The handshake operation timed out",
-    "evds:trade_exports: API Error: EVDS REST request failed: _ssl.c:994: The handshake operation timed out",
-    "evds:trade_imports: API Error: EVDS REST request failed: _ssl.c:994: The handshake operation timed out",
-    "evds:gdp_growth: API Error: EVDS REST request failed: _ssl.c:994: The handshake operation timed out",
-    "evds:gdp_growth_sa: API Error: EVDS REST request failed: _ssl.c:994: The handshake operation timed out",
-    "evds:core_cpi_b: API Error: EVDS REST request failed: _ssl.c:994: The handshake operation timed out"
-  ],
+  "errors": [],
   "brent_oil": {
     "date": "2026-12-16",
     "usd_per_barrel": 86.65,
