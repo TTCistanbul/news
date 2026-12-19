@@ -77,6 +77,9 @@ MAINLAND_TERMS = ["軟件", "硬件", "視頻", "網絡", "默認", "激光", "�
                   # 2026-12-16 審稿發現：OpenCC 把「循環」轉成「迴圈」
                   "緊縮迴圈", "寬鬆迴圈", "升息迴圈", "降息迴圈"]
 
+# 日文平假名／片假名（不含 ・ ー）
+KANA_RE = re.compile(r"[\u3041-\u3096\u30A1-\u30FA]+")
+
 # OpenCC 字元層級會把這幾個「繁體裡本來就合法」的字當成簡體（台灣、里拉、占比、污染）。
 # 預設放行；真正的簡體誤用（這里、里面）由上面的詞組清單另外抓。
 DEFAULT_WHITELIST = set("台里占污")
@@ -465,6 +468,12 @@ def check_simplified(res, visible_text, whitelist):
         if term in visible_text:
             i = visible_text.index(term)
             probs.append(f"大陸用語「{term}」，例如：…{visible_text[max(0, i-12): i+12]}…")
+    # 2026-12-19 審稿發現：AI 把「部位」寫成日文「ポジション」，OpenCC 抓不到日文假名。
+    # 只抓平假名／片假名本體，不含「・」(U+30FB)、「ー」(U+30FC) 這類偶爾當符號用的字。
+    kana = KANA_RE.findall(scan_text)
+    if kana:
+        i = scan_text.index(kana[0])
+        probs.append(f"日文假名「{kana[0]}」出現 {len(kana)} 處，例如：…{visible_text[max(0, i-12): i+12]}…")
     res.add("4. 沒有簡體字或大陸用語（OpenCC）", probs, "掃描整頁可見文字，沒有簡體字")
 
 
