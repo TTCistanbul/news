@@ -1,0 +1,50 @@
+name: 土耳其進口儀表板資料
+
+on:
+  schedule:
+    # 每月 1～10 日每天土耳其時間 10:17 檢查（貿易部約 2–4 日、TİM 約 1–4 日公布上個月）
+    - cron: "17 7 1-10 * *"
+    # 其他時間每週一檢查一次（聯合國資料不定期補進來）
+    - cron: "17 7 * * 1"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "聯合國資料全部重抓（約 30 分鐘）"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - fetch_import.py
+      - tim_parse.py
+      - .github/workflows/import-data.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests openpyxl
+      - run: python -u fetch_import.py
+        env:
+          FULL: ${{ inputs.full && '1' || '' }}
+      - name: 存回 repo
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add docs/import-data/ || true
+          git diff --cached --quiet && exit 0
+          git commit -m "土耳其進口儀表板資料 $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 10; done

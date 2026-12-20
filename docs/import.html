@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>土耳其進口：從哪裡買、買什麼</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root{--fg:#1f2328;--muted:#5d6670;--bg:#f6f7f9;--panel:#fff;--line:#e3e6ea;--accent:#0b5cad;--good:#c62828;--bad:#1a7f37;--hi:#fff6d6;--tw:#e07b39;
+  --c0:#2f6fb5;--c1:#e07b39;--c2:#3a9e74;--c3:#c94f6d;--c4:#7a5cc2;--c5:#c9a227;--muted-fill:#b8bec6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:15px;line-height:1.6}
+.wrap{max-width:1440px;margin:0 auto;padding:20px}
+h1{font-size:26px;margin:0}h2{font-size:18px;margin:0}h3{font-size:15px;margin:0 0 6px}
+.lede{margin:6px 0 0;font-size:16px;max-width:64em}
+.note{font-size:13px;color:var(--muted);margin:4px 0 0}
+.sub{font-size:13px;color:var(--muted);margin:2px 0 10px}
+.good{color:var(--good)}.bad{color:var(--bad)}
+.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:16px 0}
+.controls label{display:flex;gap:6px;align-items:center;color:var(--muted)}
+select,.btn{font:inherit;padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.btn{cursor:pointer;font-size:14px}.btn:hover{background:var(--hi)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpis .card{margin:0}.k-l{font-size:13px;color:var(--muted)}.k-v{font-size:26px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.k-s{font-size:13px;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}.two>.card{margin:0}
+.bars{list-style:none;margin:8px 0 0;padding:0;font-size:13.5px}
+.bars li{position:relative;display:grid;grid-template-columns:1.8em minmax(0,1fr) auto auto auto;gap:8px;align-items:center;padding:4px 6px;border-radius:4px;overflow:hidden}
+.bars li .bg{position:absolute;left:0;top:2px;bottom:2px;background:#e8f0fa;border-radius:3px;z-index:0}
+.bars li>*:not(.bg){position:relative;z-index:1}
+.bars li.click{cursor:pointer}.bars li.click:hover{background:var(--hi)}
+.bars li.tw{outline:2px solid var(--tw);background:#fff4e6}.bars li.tw .bg{background:#fde3cc}
+.rk{color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}.nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pc{font-weight:600;font-variant-numeric:tabular-nums}.vl{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:5em}.yy{font-variant-numeric:tabular-nums;text-align:right;min-width:4.2em;font-size:12.5px}
+.tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:4px;background:#eef1f5;color:var(--muted);margin-left:6px}
+.src{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:8px;vertical-align:middle;font-weight:400}
+table.t{width:100%;border-collapse:collapse;font-size:13px}table.t th,table.t td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.t th{color:var(--muted);font-weight:500;cursor:pointer;user-select:none;position:sticky;top:0;background:#fff}table.t th.on{color:var(--fg);font-weight:700}
+table.t .n{text-align:left;white-space:normal}table.t tr.click{cursor:pointer}table.t tr.click:hover td{background:var(--hi)}table.t tr.sel td{background:#fff3cd}
+.scroll{overflow:auto;max-height:520px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips button{font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}.chips button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.shows{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 0;font-size:13px}.shows span{border:1px solid #c9d7ef;background:#eef4ff;color:#1f4fbf;border-radius:999px;padding:1px 10px}
+.box{background:#f3f6fa;border-radius:8px;padding:10px 12px;font-size:13px;color:var(--muted);margin-top:12px}
+.chart{position:relative}.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:6px;padding:6px 10px;font-size:13px;white-space:nowrap;z-index:10}
+.brief{width:100%;min-height:260px;font:inherit;line-height:1.8;padding:10px 12px;border:1px solid var(--line);border-radius:8px;resize:vertical}
+.mock{background:#fff3cd;border:1px solid #f0d9a0;border-radius:8px;padding:8px 12px;margin-bottom:12px;font-size:14px}
+.empty{color:var(--muted);padding:20px;text-align:center}
+footer{font-size:13px;color:var(--muted)}footer p{margin:2px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>土耳其進口：從哪裡買、買什麼</h1>
+    <p class="lede" id="lede">資料載入中…</p>
+    <p class="note" id="dataNote"></p>
+    <p class="note"><a href="./">← 回 Türkiye 經濟情報簡報</a>　<span id="health"></span></p>
+  </header>
+
+  <div class="controls">
+    <label>月份 <select id="month"></select></label>
+    <label>看 <select id="span"><option value="m">當月</option><option value="ytd">今年累計</option></select></label>
+    <button class="btn" id="briefBtn" type="button">📝 產生商情段落</button>
+  </div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <section class="card">
+    <h2 id="trendTitle">每月進口：今年 vs 去年 <span class="src">貿易部</span></h2>
+    <p class="sub">藍色是今年、灰色是去年（億美元）。點柱子切換月份。數字跟 news 網站同一個來源（土耳其貿易部／TÜİK）。</p>
+    <div class="chart" id="trend"></div>
+  </section>
+
+  <div class="two" style="margin-bottom:18px">
+    <section class="card">
+      <h2>從哪些國家買 <span class="src">貿易部・前 20 名</span></h2>
+      <p class="sub" id="ctrySub"></p>
+      <div id="ctryList"></div>
+    </section>
+    <section class="card">
+      <h2>買什麼產品 <span class="src">貿易部・前 20 大 HS 章</span></h2>
+      <p class="sub">點產品，下方「各產品從哪些國家買」會跳到那一項。</p>
+      <div id="chapList"></div>
+      <h3 style="margin-top:14px">買的是原料、設備還是消費品</h3>
+      <div id="becList"></div>
+    </section>
+  </div>
+
+  <section class="card" id="twSec">
+    <h2>台灣在土耳其進口裡的位置 <span class="src">聯合國 Comtrade</span></h2>
+    <p class="sub" id="twSub"></p>
+    <div class="kpis" id="twKpis"></div>
+    <h3>各產品：土耳其買多少、台灣占多少（點表頭排序，點一列看從哪些國家買）</h3>
+    <div class="chips" id="oppChips"></div>
+    <div class="scroll"><table class="t" id="oppTable"></table></div>
+  </section>
+
+  <section class="card" id="chapDetail" hidden></section>
+
+  <section class="card">
+    <h2>哪個城市哪些產業強（找買主）<span class="src">TİM・貿易部</span></h2>
+    <p class="sub">左邊：各省出口排行（貿易部，依<b>實際生產地</b>）。右邊：點省看它的出口商集中在哪些產業（TİM，依<b>公司登記地</b>）；或選產業看哪些省最強。有產業聚落的城市，就是會買台灣機械、零組件、原料的工廠所在。</p>
+    <div class="two">
+      <div class="card" style="margin:0"><h3 id="provTitle">各省出口排行</h3><div id="provList"></div></div>
+      <div class="card" style="margin:0"><div class="chips" id="provMode"></div><div id="provDetail"></div></div>
+    </div>
+  </section>
+
+  <section class="card" id="briefBox" hidden></section>
+
+  <footer>
+    <p>資料來源：土耳其貿易部（Ticaret Bakanlığı）每月外貿統計表（數字同 TÜİK，與 news 網站一致）；聯合國 Comtrade（土耳其向聯合國申報的進口，可細到「國家 × 產品」，約晚 3–4 個月）；土耳其出口商協會 TİM（各省 × 產業）。</p>
+    <p>產品分類是 HS 稅則前兩碼（「章」），例如第 84 章機械、第 85 章電機電子、第 87 章車輛及零件。</p>
+    <p id="updNote"></p>
+  </footer>
+</div>
+<script>
+const HS={"1": "活動物", "2": "肉類", "3": "水產品", "4": "乳品、蛋、蜂蜜", "5": "其他動物產品", "6": "花卉植物", "7": "蔬菜", "8": "水果、堅果", "9": "咖啡、茶、香料", "10": "穀物", "11": "製粉產品", "12": "油籽", "13": "植物汁液", "14": "編結用植物", "15": "動植物油脂", "16": "肉魚調製品", "17": "糖", "18": "可可", "19": "穀類調製品", "20": "蔬果調製品", "21": "雜項調製食品", "22": "飲料、酒類", "23": "飼料", "24": "菸草", "25": "鹽、石料、水泥", "26": "礦砂", "27": "礦物燃料（石油、天然氣）", "28": "無機化學品", "29": "有機化學品", "30": "藥品", "31": "肥料", "32": "染料、塗料", "33": "精油、化妝品", "34": "肥皂、清潔劑", "35": "蛋白質、膠", "36": "炸藥", "37": "照相材料", "38": "雜項化學品", "39": "塑膠及其製品", "40": "橡膠及其製品", "41": "生皮、皮革", "42": "皮件、箱包", "43": "毛皮", "44": "木材", "45": "軟木", "46": "編結品", "47": "紙漿", "48": "紙及紙板", "49": "印刷品", "50": "蠶絲", "51": "羊毛", "52": "棉花", "53": "其他植物纖維", "54": "人造長纖維", "55": "人造短纖維", "56": "不織布、繩索", "57": "地毯", "58": "特殊織物", "59": "塗布織物", "60": "針織布", "61": "針織衣著", "62": "梭織衣著", "63": "其他紡織品", "64": "鞋類", "65": "帽類", "66": "傘", "67": "羽毛、人造花", "68": "石料製品", "69": "陶瓷", "70": "玻璃", "71": "珠寶、貴金屬（含黃金）", "72": "鋼鐵", "73": "鋼鐵製品", "74": "銅", "75": "鎳", "76": "鋁", "78": "鉛", "79": "鋅", "80": "錫", "81": "其他卑金屬", "82": "工具、刀具", "83": "雜項卑金屬製品", "84": "機械", "85": "電機電子", "86": "鐵道車輛", "87": "車輛及零件", "88": "航空器", "89": "船舶", "90": "光學、精密、醫療儀器", "91": "鐘錶", "92": "樂器", "93": "武器彈藥", "94": "家具、燈具", "95": "玩具、運動用品", "96": "雜項製品", "97": "藝術品"};
+{
+'use strict';
+const BASES=['import-data/'];
+const fmt=d3.format(',.1f');
+const amt=v=>Math.abs(v)>=99.95?fmt(v/100)+' 億':(Math.abs(v)>=0.005?d3.format(',.0f')(v*100)+' 萬':'0');
+const pct=(a,b)=>b>0?fmt(a/b*100)+'%':'—';
+const yoyTxt=(a,b)=>b>0?((a>=b?'+':'−')+fmt(Math.abs((a/b-1)*100))+'%'):'—';
+const yoyCls=(a,b)=>b>0?(a>=b?'good':'bad'):'';
+const $=id=>document.getElementById(id);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const ml=m=>m.slice(0,4)+' 年 '+(+m.slice(5))+' 月';
+const tc=t=>String(t).toLocaleLowerCase('tr').replace(/(^|[\s-])(\S)/g,(a,b,c)=>b+c.toLocaleUpperCase('tr'));
+const PZH={'İSTANBUL':'伊斯坦堡','KOCAELİ':'科賈埃利','İZMİR':'伊茲密爾','BURSA':'布爾薩','ANKARA':'安卡拉','TEKİRDAĞ':'泰基爾達','MERSİN':'梅爾辛','GAZİANTEP':'加濟安泰普','SAKARYA':'薩卡里亞','MANİSA':'馬尼薩','HATAY':'哈塔伊','DENİZLİ':'代尼茲利','ADANA':'阿達納','YALOVA':'亞洛瓦','ESKİŞEHİR':'埃斯基謝希爾','KONYA':'科尼亞','KAYSERİ':'開塞利','ÇORUM':'喬魯姆','DÜZCE':'迪茲傑','BALIKESİR':'巴勒克埃西爾','ANTALYA':'安塔利亞','KAHRAMANMARAŞ':'卡赫拉曼馬拉什','AKSARAY':'阿克薩賴','SAMSUN':'薩姆松','AYDIN':'艾登','MUĞLA':'穆拉','OSMANİYE':'奧斯曼尼耶','ÇANAKKALE':'恰納卡萊','ZONGULDAK':'宗古爾達克','KIRKLARELİ':'克爾克拉雷利','GİRESUN':'吉雷松','BİLECİK':'比萊吉克','TRABZON':'特拉布宗','ORDU':'奧爾杜','KARAMAN':'卡拉曼','UŞAK':'烏沙克','KÜTAHYA':'屈塔希亞','MALATYA':'馬拉蒂亞','ŞANLIURFA':'尚勒烏爾法','DİYARBAKIR':'迪亞巴克爾','MARDİN':'馬爾丁','ISPARTA':'伊斯帕爾塔','EDİRNE':'埃迪爾內','BOLU':'博盧','ELAZIĞ':'埃拉澤','SİVAS':'錫瓦斯','RİZE':'里澤','VAN':'凡城','ERZURUM':'艾斯倫','NİĞDE':'尼代','TOKAT':'托卡特','KARABÜK':'卡拉比克','AFYONKARAHİSAR':'阿菲永卡拉希薩爾'};
+const pzh=t=>PZH[String(t).toLocaleUpperCase('tr')]||tc(t);
+// HS 章 → 相關台灣專業展（參考）
+const CH_SHOWS={'84':['TIMTOS','COMPUTEX'],'85':['COMPUTEX','TAITRONICS','Energy Taiwan'],'87':['TAIPEI AMPA','Taipei Cycle'],'73':['Fastener Taiwan'],'72':['Fastener Taiwan'],'82':['Fastener Taiwan'],'83':['Fastener Taiwan'],'39':['TaipeiPLAS'],'40':['TaipeiPLAS','TAIPEI AMPA'],'29':['TaipeiPLAS'],'90':['Medical Taiwan','COMPUTEX'],'30':['Medical Taiwan'],'54':['TITAS'],'55':['TITAS'],'60':['TITAS'],'95':['TaiSPO','Taipei Cycle'],'88':['TADTE'],'93':['TADTE'],'89':['TIBS'],'94':['DG Taiwan'],'96':['DG Taiwan'],'21':['FOOD TAIPEI'],'19':['FOOD TAIPEI']};
+const SEC_SHOWS={'汽車及零件':['TAIPEI AMPA','Taipei Cycle'],'機械及零件':['TIMTOS'],'電機電子':['COMPUTEX','TAITRONICS'],'鋼鐵':['Fastener Taiwan'],'鐵及非鐵金屬':['Fastener Taiwan'],'化學品':['TaipeiPLAS','Medical Taiwan'],'紡織品及原料':['TITAS'],'成衣':['TITAS'],'國防航太':['TADTE'],'船舶遊艇':['TIBS'],'空調冷凍':['Energy Taiwan']};
+let MI,CT,PR,HL,month,span='m',oppSort='tw',oppFilter='all',selCh=null,provSel=null,provSector=null;
+
+Promise.all(['ministry.json','comtrade.json','tr_province.json','health.json'].map(f=>get(f))).then(([a,b,c,h])=>{ if(!a){ $('lede').textContent='還沒有資料：雲端正在第一次抓資料（約 20 分鐘），抓完重新整理這頁。'; return; } MI=a;CT=b;PR=c;HL=h;init();}).catch(e=>{$('lede').textContent='讀不到資料：'+e.message;});
+async function get(f){ for(const b of BASES){ try{ const r=await fetch(b+f,{cache:'no-store'}); if(r.ok) return r.json(); }catch(e){} } return null; }
+
+function init(){
+  const ms=Object.keys(MI.snaps).sort().reverse();
+  ms.forEach(m=>$('month').append(new Option(ml(m),m)));
+  month=ms[0];
+  $('month').onchange=()=>{month=$('month').value;render();};
+  $('span').onchange=()=>{span=$('span').value;render();};
+  $('briefBtn').onclick=brief;
+  $('dataNote').textContent='貿易部資料到 '+ml(MI.months[MI.months.length-1])+'；聯合國「國家 × 產品」資料到 '+ml(CT.months[CT.months.length-1])+'（聯合國比較慢，大約晚 3–4 個月）。';
+  $('updNote').textContent='雲端每月初自動檢查：貿易部約每月 2–4 日公布上個月，TİM 約 1–4 日，聯合國資料土耳其申報後陸續補進來。';
+  const run=HL&&HL.runs&&HL.runs[0];
+  if(run){ const d=new Date(run.t); $('health').textContent=(run.ok?'🩺 雲端上次更新：':'❌ 雲端上次更新失敗：')+d.toLocaleString('zh-TW',{hour12:false,timeZone:'Europe/Istanbul'})+'（'+run.note+(run.problems?'；'+run.problems.length+' 個小問題':'')+'）'; if(run.problems) $('health').title=run.problems.join('\n'); }
+  if(!CT){ $('twSec').hidden=true; }
+  render();
+}
+const key=x=>span==='m'?x.m:x.ytd, keyP=x=>span==='m'?x.mPrev:x.ytdPrev;
+const spanLabel=()=>span==='m'?ml(month):month.slice(0,4)+' 年 1'+(+month.slice(5)>1?'–'+(+month.slice(5)):'')+' 月累計';
+function idsOf(m){ const y=m.slice(0,4); return span==='m'?[MI.months.indexOf(m)]:MI.months.map((x,i)=>[x,i]).filter(([x])=>x.slice(0,4)===y&&x<=m).map(z=>z[1]); }
+const sumA=(a,ids)=>ids.reduce((s,i)=>s+(a[i]||0),0);
+
+function render(){
+  const S=MI.snaps[month], ids=idsOf(month), pids=ids.map(i=>i-12).filter(i=>i>=0);
+  const imp=sumA(MI.imp,ids), impP=sumA(MI.imp,pids), exp=sumA(MI.exp,ids), expP=sumA(MI.exp,pids);
+  // 摘要
+  const L=$('lede'); L.replaceChildren();
+  const topC=S.countries.slice().sort((a,b)=>key(b)-key(a))[0], topH=S.chapters.slice().sort((a,b)=>key(b)-key(a))[0];
+  L.append(el('b',null,spanLabel()),'土耳其進口 ',el('b',null,amt(imp)+'美元'),'，比去年同期',el('b',yoyCls(imp,impP),(imp>=impP?'多 ':'少 ')+fmt(Math.abs((imp/impP-1)*100))+'%'),'。買最多的國家是 ',el('b',null,topC.zh),'（占 '+pct(key(topC),imp)+'），買最多的產品是 ',el('b',null,HS[topH.code]),'（占 '+pct(key(topH),imp)+'）。');
+  const K=$('kpis'); K.replaceChildren();
+  const kpi=(l,v,s,c)=>{const d=el('div','card');d.append(el('div','k-l',l),el('div','k-v'+(c?' '+c:''),v),el('div','k-s',s));K.append(d);};
+  kpi('進口總額（億美元）',fmt(imp/100),'去年同期 '+fmt(impP/100)+' 億');
+  kpi('進口比去年同期',yoyTxt(imp,impP),'同樣月份互相比',yoyCls(imp,impP));
+  kpi('出口總額（億美元）',fmt(exp/100),'比去年同期 '+yoyTxt(exp,expP));
+  kpi('貿易逆差（億美元）',fmt((imp-exp)/100),'出口／進口 '+pct(exp,imp));
+  drawTrend();
+  // 國家
+  $('ctrySub').textContent=spanLabel()+'，右邊是比去年同期。台灣約排第 40 名，不在這張表裡，看下面「台灣的位置」。';
+  bars($('ctryList'), S.countries.map(c=>({name:c.zh,v:key(c),p:keyP(c)})).sort((a,b)=>b.v-a.v), imp);
+  bars($('chapList'), S.chapters.map(c=>({name:'第 '+c.code+' 章 '+HS[c.code],v:key(c),p:keyP(c),code:c.code})).sort((a,b)=>b.v-a.v), imp, d=>openChapter(d.code,true));
+  bars($('becList'), S.bec.map(c=>({name:c.zh,v:key(c),p:keyP(c)})), imp);
+  if(CT) drawTW(); drawProv();
+  if(selCh) openChapter(selCh,false);
+}
+function bars(box,rows,total,onClick,hl){
+  box.replaceChildren(); const ul=el('ul','bars'); const mx=d3.max(rows,d=>d.v)||1;
+  rows.forEach((d,i)=>{ const li=el('li',onClick?'click':null); if(hl&&hl(d)) li.classList.add('tw');
+    const bg=el('span','bg'); bg.style.width=(d.v/mx*100)+'%';
+    const y=el('span','yy '+(d.p!=null?yoyCls(d.v,d.p):''), d.p!=null?yoyTxt(d.v,d.p):'');
+    li.append(bg,el('span','rk',d.rank||String(i+1)),el('span','nm',d.name),el('span','pc',pct(d.v,total)),el('span','vl',amt(d.v)),y);
+    if(onClick) li.onclick=()=>onClick(d); ul.append(li); });
+  box.append(ul);
+}
+function tipFor(box){ const t=el('div','tip'); t.hidden=true; box.append(t);
+  return {show(ev,a,b){ t.replaceChildren(el('div',null,a),el('div','note',b)); t.hidden=false; const r=box.getBoundingClientRect(); let x=ev.clientX-r.left+12; if(x+t.offsetWidth>r.width) x=ev.clientX-r.left-t.offsetWidth-12; t.style.left=Math.max(0,x)+'px'; t.style.top=(ev.clientY-r.top+12)+'px'; }, hide(){t.hidden=true;}}; }
+function drawTrend(){
+  const box=$('trend'); box.replaceChildren(); const W=Math.max(300,box.clientWidth), H=250, L=40, axisY=200;
+  const Y=month.slice(0,4), LY=String(+Y-1), selM=+month.slice(5);
+  const get=(y,m)=>{const i=MI.months.indexOf(y+'-'+String(m).padStart(2,'0'));return i<0?null:MI.imp[i];};
+  const s=d3.range(1,13).map(m=>({m,cur:get(Y,m),prev:get(LY,m)}));
+  const x=d3.scaleBand().domain(d3.range(1,13)).range([L,W-6]).padding(.18), xi=d3.scaleBand().domain([0,1]).range([0,x.bandwidth()]).padding(.08);
+  const y=d3.scaleLinear().domain([0,d3.max(s,d=>Math.max(d.cur||0,d.prev||0))*1.15]).range([axisY,14]);
+  const svg=d3.select(box).append('svg').attr('width',W).attr('height',H);
+  const hl=span==='m'?[selM]:d3.range(1,selM+1);
+  svg.append('rect').attr('x',x(hl[0])-x.step()*.09).attr('y',4).attr('width',x.step()*hl.length).attr('height',H-8).attr('rx',8).style('fill','#ffe9a8').style('opacity',.6);
+  const tip=tipFor(box);
+  const g=svg.selectAll('g.m').data(s).join('g').attr('transform',d=>`translate(${x(d.m)},0)`).style('cursor',d=>MI.snaps[Y+'-'+String(d.m).padStart(2,'0')]?'pointer':'default')
+    .on('click',(e,d)=>{const k=Y+'-'+String(d.m).padStart(2,'0'); if(MI.snaps[k]){month=k;$('month').value=k;render();}})
+    .on('pointermove',(e,d)=>tip.show(e,d.m+' 月：'+Y+' 年 '+(d.cur!=null?amt(d.cur):'還沒有')+'，'+LY+' 年 '+(d.prev!=null?amt(d.prev):'—'),'比去年同月 '+(d.cur!=null&&d.prev?yoyTxt(d.cur,d.prev):'—'))).on('pointerleave',()=>tip.hide());
+  g.filter(d=>d.prev!=null).append('rect').attr('x',xi(0)).attr('width',xi.bandwidth()).attr('y',d=>y(d.prev)).attr('height',d=>axisY-y(d.prev)).attr('rx',2).style('fill','var(--muted-fill)');
+  g.filter(d=>d.cur!=null).append('rect').attr('x',xi(1)).attr('width',xi.bandwidth()).attr('y',d=>y(d.cur)).attr('height',d=>axisY-y(d.cur)).attr('rx',2).style('fill','var(--c0)');
+  g.filter(d=>d.cur!=null).append('text').attr('x',xi(1)+xi.bandwidth()/2).attr('y',d=>y(d.cur)-4).attr('text-anchor','middle').style('font-size','10px').text(d=>d3.format(',.0f')(d.cur/100));
+  g.append('text').attr('x',x.bandwidth()/2).attr('y',axisY+16).attr('text-anchor','middle').style('font-size','12px').style('fill','var(--muted)').text(d=>d.m+'月');
+  g.append('text').attr('x',x.bandwidth()/2).attr('y',axisY+36).attr('text-anchor','middle').style('font-size','11px').style('font-weight',600).style('fill',d=>d.cur!=null&&d.prev?(d.cur>=d.prev?'var(--good)':'var(--bad)'):'var(--muted)').text(d=>d.cur!=null&&d.prev?yoyTxt(d.cur,d.prev):'');
+  svg.append('line').attr('x1',L).attr('x2',W-6).attr('y1',axisY).attr('y2',axisY).style('stroke','var(--line)');
+}
+
+// ---------- 聯合國：台灣的位置、各產品供應國 ----------
+function ctIds(){ // 最近 12 個月（聯合國資料的最後一個月往前）及去年同期
+  const n=CT.months.length, ids=d3.range(Math.max(0,n-12),n), pids=ids.map(i=>i-12).filter(i=>i>=0);
+  return {ids,pids:pids.length===ids.length?pids:[]};
+}
+const ctv=(i,p,ch)=>{const r=CT.v[CT.months[i]]; return r&&r[p]? (ch==null? Object.values(r[p]).reduce((a,b)=>a+b,0) : (r[p][ch]||0)) : 0;};
+const ctSum=(ids,p,ch)=>ids.reduce((s,i)=>s+ctv(i,p,ch),0);
+function chapterTable(){
+  const {ids,pids}=ctIds(), parts=CT.partners.map(p=>p.code);
+  return CT.chapters.map(c=>{
+    const world=ctSum(ids,'0',c.code), tw=ctSum(ids,'490',c.code), twp=pids.length?ctSum(pids,'490',c.code):0, wp=pids.length?ctSum(pids,'0',c.code):0;
+    const sup=parts.map(p=>({p,v:ctSum(ids,p,c.code)})).sort((a,b)=>b.v-a.v);
+    const rank=sup.findIndex(s=>s.p==='490')+1;
+    return {code:c.code,name:HS[c.code]||c.zh,world,wp,tw,twp,share:world>0?tw/world:0,rank:tw>0?rank:null,top:sup.slice(0,3).map(s=>CT.partners.find(x=>x.code===s.p).zh)};
+  }).filter(r=>r.world>0);
+}
+function drawTW(){
+  const {ids,pids}=ctIds(); const a=CT.months[ids[0]], b=CT.months[ids[ids.length-1]];
+  $('twSub').textContent='最近 12 個月（'+ml(a)+'～'+ml(b)+'）合計，跟前一年同期比。這是土耳其自己申報的進口（TÜİK 的資料，聯合國整理），所以會比貿易部晚幾個月。';
+  const tw=ctSum(ids,'490'), twp=pids.length?ctSum(pids,'490'):0, w=ctSum(ids,'0'), allP=CT.partners.map(p=>({p:p.code,v:ctSum(ids,p.code)})).sort((x,y)=>y.v-x.v);
+  const K=$('twKpis'); K.replaceChildren();
+  const kpi=(l,v,s,c)=>{const d=el('div','card');d.append(el('div','k-l',l),el('div','k-v'+(c?' '+c:''),v),el('div','k-s',s));K.append(d);};
+  kpi('土耳其從台灣進口',amt(tw),'美元・比前一年 '+yoyTxt(tw,twp),'');
+  kpi('台灣占土耳其進口',(w>0?d3.format('.2f')(tw/w*100)+'%':'—'),'約每 '+Math.round(w/tw)+' 美元有 1 美元來自台灣');
+  kpi('台灣排第幾','第 '+(allP.findIndex(x=>x.p==='490')+1)+' 名','在所有 '+allP.filter(x=>x.v>0).length+' 個供應國裡');
+  const T=chapterTable().filter(r=>r.tw>0).sort((x,y)=>y.tw-x.tw);
+  kpi('台灣賣最多的產品',T[0]?T[0].name:'—',T[0]?'占台灣對土出口 '+pct(T[0].tw,tw):'');
+  // 篩選
+  const C=$('oppChips'); C.replaceChildren();
+  [['all','全部產品'],['tw','台灣有在賣的'],['opp','機會：土耳其買很多、台灣占比 < 1%'],['up','台灣在成長的']].forEach(([k,t])=>{const b=el('button',oppFilter===k?'on':null,t);b.onclick=()=>{oppFilter=k;drawTW();};C.append(b);});
+  let rows=chapterTable();
+  if(oppFilter==='tw') rows=rows.filter(r=>r.tw>0.5);
+  if(oppFilter==='opp') rows=rows.filter(r=>r.world>=5000*ids.length/12 && r.share<0.01 && !['27','71'].includes(r.code));
+  if(oppFilter==='up') rows=rows.filter(r=>r.twp>0.5 && r.tw>r.twp*1.1);
+  const cols=[['code','HS 章',r=>'第 '+r.code+' 章',1],['name','產品',r=>r.name,1],['world','土耳其進口',r=>amt(r.world)],['wy','土耳其年增',r=>yoyTxt(r.world,r.wp)],['tw','台灣',r=>r.tw>0?amt(r.tw):'—'],['share','台灣占比',r=>r.tw>0?fmt(r.share*100)+'%':'—'],['rank','台灣排名',r=>r.rank?'第 '+r.rank+' 名':'—'],['ty','台灣年增',r=>r.twp>0?yoyTxt(r.tw,r.twp):'—'],['top','前三大供應國',r=>r.top.join('、'),1]];
+  const sk={code:r=>-r.code,name:r=>0,world:r=>r.world,wy:r=>r.wp?r.world/r.wp:0,tw:r=>r.tw,share:r=>r.share,rank:r=>r.rank?-r.rank:-999,ty:r=>r.twp?r.tw/r.twp:0,top:r=>0};
+  rows.sort((a,b)=>(sk[oppSort]||sk.tw)(b)-(sk[oppSort]||sk.tw)(a));
+  const t=$('oppTable'); t.replaceChildren();
+  const hr=el('tr'); cols.forEach(([k,lab,,n])=>{const th=el('th',(n?'n ':'')+(oppSort===k?'on':''),lab+(oppSort===k?' ▼':''));th.onclick=()=>{oppSort=k;drawTW();};hr.append(th);}); t.append(hr);
+  if(!rows.length){ const tr=el('tr'); const td=el('td','n','沒有符合的產品'); td.colSpan=cols.length; tr.append(td); t.append(tr); }
+  rows.forEach(r=>{const tr=el('tr','click'+(selCh===r.code?' sel':''));cols.forEach(([k,,f,n])=>{const td=el('td',n?'n':null,f(r));if(k==='wy'&&r.wp)td.className=yoyCls(r.world,r.wp);if(k==='ty'&&r.twp)td.className=yoyCls(r.tw,r.twp);tr.append(td);});tr.onclick=()=>openChapter(r.code,true);t.append(tr);});
+}
+function openChapter(code,scroll){
+  selCh=code; const box=$('chapDetail'); box.hidden=false; box.replaceChildren();
+  const {ids,pids}=ctIds(); const w=ctSum(ids,'0',code), wp=pids.length?ctSum(pids,'0',code):0;
+  const close=el('button','btn','✕ 關閉'); close.style.float='right'; close.onclick=()=>{selCh=null;box.hidden=true;drawTW();};
+  box.append(close,el('h2',null,'第 '+code+' 章 '+(HS[code]||'')+'：土耳其從哪些國家買'));
+  box.append(el('p','note','最近 12 個月合計 '+amt(w)+'美元，比前一年 '+yoyTxt(w,wp)+'（聯合國 Comtrade）。橘框是台灣。'));
+  const sh=CH_SHOWS[code]; if(sh){ const d=el('div','shows'); d.append(el('b',null,'相關台灣專業展（參考）：')); sh.forEach(s=>d.append(el('span',null,s))); box.append(d); }
+  const two=el('div','two'); box.append(two);
+  const left=el('div'), right=el('div'); two.append(left,right);
+  const sup=CT.partners.map(p=>({name:p.zh,code:p.code,v:ctSum(ids,p.code,code),p:pids.length?ctSum(pids,p.code,code):null})).filter(d=>d.v>0).sort((a,b)=>b.v-a.v);
+  sup.forEach((d,i)=>d.rank=String(i+1));
+  let shown=sup.slice(0,15); const twr=sup.find(d=>d.code==='490'); if(twr&&!shown.includes(twr)) shown=shown.concat([twr]);
+  left.append(el('h3',null,'供應國排行'));
+  bars(left, shown, w, null, d=>d.code==='490');
+  const other=w-d3.sum(sup,d=>d.v); if(other>0) left.append(el('div','note','其他國家合計 '+amt(other)+'（'+pct(other,w)+'）'));
+  // 走勢：土耳其總進口 vs 台灣
+  right.append(el('h3',null,'近 24 個月：土耳其進口（藍）、從台灣進口（橘，右軸）'));
+  const c=el('div','chart'); right.append(c);
+  const n=CT.months.length, rng=d3.range(Math.max(0,n-24),n);
+  const s=rng.map(i=>({m:CT.months[i],w:ctv(i,'0',code),t:ctv(i,'490',code)}));
+  setTimeout(()=>line(c,s),0);
+  box.append(el('div','box','怎麼用：找台灣占比低、但土耳其買很多的產品，看主要供應國是誰（台灣廠商的競爭對手），再到下面「哪個城市哪些產業強」找這類產品的使用者（工廠聚落）邀請買主。'));
+  if(scroll) box.scrollIntoView({behavior:'smooth',block:'start'});
+  drawTW();
+}
+function line(box,s){
+  const W=Math.max(280,box.clientWidth),H=200,m={l:44,r:44,t:10,b:24};
+  const x=d3.scalePoint().domain(s.map(d=>d.m)).range([m.l,W-m.r]);
+  const y=d3.scaleLinear().domain([0,d3.max(s,d=>d.w)||1]).nice().range([H-m.b,m.t]);
+  const y2=d3.scaleLinear().domain([0,d3.max(s,d=>d.t)||1]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(box).append('svg').attr('width',W).attr('height',H);
+  svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(v=>fmt(v/100))).selectAll('text').style('font-size','10px');
+  svg.append('g').attr('transform',`translate(${W-m.r},0)`).call(d3.axisRight(y2).ticks(4).tickFormat(v=>d3.format(',.0f')(v*100))).selectAll('text').style('font-size','10px').style('fill','var(--tw)');
+  svg.append('g').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickValues(s.filter((d,i)=>i%6===0||i===s.length-1).map(d=>d.m)).tickFormat(v=>v.slice(2).replace('-','/'))).selectAll('text').style('font-size','10px');
+  svg.append('path').datum(s).attr('fill','none').attr('stroke','var(--c0)').attr('stroke-width',2).attr('d',d3.line().x(d=>x(d.m)).y(d=>y(d.w)));
+  svg.append('path').datum(s).attr('fill','none').attr('stroke','var(--tw)').attr('stroke-width',2).attr('d',d3.line().x(d=>x(d.m)).y(d=>y2(d.t)));
+  box.append(el('div','note','左軸：億美元；右軸（橘）：萬美元'));
+}
+
+// ---------- 城市 × 產業 ----------
+function drawProv(){
+  const pk=Object.keys(MI.prov).filter(k=>k<=month).sort().pop()||Object.keys(MI.prov).sort().pop(); const P=MI.prov[pk]||[]; const tot=d3.sum(P,d=>key(d));
+  $('provTitle').textContent='各省出口排行（'+(pk===month?spanLabel():ml(pk)+(span==='m'?'':' 累計'))+'，依實際生產地）';
+  bars($('provList'), P.map(d=>({name:pzh(d.tr),tr:d.tr,v:key(d),p:keyP(d)})).sort((a,b)=>b.v-a.v).slice(0,20), tot, d=>{provSel=d.tr;provSector=null;drawProvDetail();});
+  drawProvDetail();
+}
+function prIds(){ if(!PR) return []; const y=month.slice(0,4); return PR.months.map((m,i)=>[m,i]).filter(([m])=>span==='m'?m===month:(m.slice(0,4)===y&&m<=month)).map(z=>z[1]); }
+const pSum=(ids,k,si)=>ids.reduce((s,i)=>{const a=(PR.v[PR.months[i]]||{})[k]; return s+(a?(si==null?a.reduce((x,y)=>x+y,0):(a[si]||0)):0);},0);
+function drawProvDetail(){
+  const C=$('provMode'); C.replaceChildren();
+  const box=$('provDetail'); box.replaceChildren();
+  if(!PR){ $('provDetail').replaceChildren(el('div','empty','TİM 各省產業資料還沒抓到')); return; }
+  const ids=prIds(); const fold=t=>String(t).toLocaleUpperCase('tr').normalize('NFKD').replace(/[^A-Z]/g,'');
+  // 產業選單
+  const sel=el('select'); sel.append(new Option('選一個產業，看哪些省最強…',''));
+  PR.sectors.forEach((s,i)=>sel.append(new Option(s.zh+'（'+s.tr+'）',i)));
+  sel.value=provSector==null?'':provSector; sel.onchange=()=>{provSector=sel.value===''?null:+sel.value; provSel=null; drawProvDetail();};
+  C.append(sel);
+  if(provSector!=null){
+    const s=PR.sectors[provSector]; const rows=PR.provinces.map(p=>({name:pzh(p.tr),tr:p.tr,v:pSum(ids,p.key,provSector)})).filter(d=>d.v>0).sort((a,b)=>b.v-a.v);
+    box.append(el('h3',null,s.zh+'：哪些省的出口商最多'));
+    const sh=SEC_SHOWS[s.zh]; if(sh){const d=el('div','shows');d.append(el('b',null,'相關台灣展：'));sh.forEach(x=>d.append(el('span',null,x)));box.append(d);}
+    bars(box, rows.slice(0,12), d3.sum(rows,d=>d.v), d=>{provSel=d.tr;provSector=null;drawProvDetail();});
+    return;
+  }
+  if(!provSel){ box.append(el('div','empty','點左邊的省，或上面選一個產業。')); return; }
+  const p=PR.provinces.find(x=>fold(x.tr)===fold(provSel));
+  box.append(el('h3',null,pzh(provSel)+'（'+tc(provSel)+'）的出口商強在哪些產業'));
+  if(!p){ box.append(el('div','empty','TİM 沒有這個省的產業資料')); return; }
+  const tot=pSum(ids,p.key);
+  const rows=PR.sectors.map((s,i)=>({name:s.zh,tr:s.tr,v:pSum(ids,p.key,i),si:i})).filter(d=>d.v>0).sort((a,b)=>b.v-a.v);
+  bars(box, rows.slice(0,12), tot, d=>{provSector=d.si;provSel=null;drawProvDetail();});
+  const shows=[...new Set(rows.slice(0,5).flatMap(r=>SEC_SHOWS[r.name]||[]))];
+  if(shows.length){ const d=el('div','shows'); d.append(el('b',null,'可以推的台灣展：')); shows.forEach(x=>d.append(el('span',null,x))); box.append(d); }
+  box.append(el('div','box','TİM 依出口商「公司登記地」分省；總公司在伊斯坦堡的大企業會讓伊斯坦堡偏高。'));
+}
+
+// ---------- 商情段落 ----------
+function brief(){
+  const S=MI.snaps[month], ids=idsOf(month), pids=ids.map(i=>i-12);
+  const imp=sumA(MI.imp,ids), impP=sumA(MI.imp,pids), exp=sumA(MI.exp,ids);
+  const yo=(a,b)=>b>0?(a>=b?'成長 ':'衰退 ')+fmt(Math.abs((a/b-1)*100))+'%':'';
+  const L=[], lab=spanLabel();
+  L.push('【土耳其進口概況｜'+lab+'】');
+  L.push('依土耳其貿易部統計，'+lab+'土耳其進口 '+amt(imp)+'美元，較去年同期'+yo(imp,impP)+'；出口 '+amt(exp)+'美元，貿易逆差 '+amt(imp-exp)+'美元。');
+  const cs=S.countries.slice().sort((a,b)=>key(b)-key(a)).slice(0,5).map(c=>c.zh+' '+amt(key(c))+'美元（'+yo(key(c),keyP(c))+'）');
+  L.push('主要進口來源國依序為'+cs.join('、')+'。');
+  const hs=S.chapters.slice().sort((a,b)=>key(b)-key(a)).slice(0,5).map(c=>HS[c.code]+'（HS '+c.code+'）'+amt(key(c))+'美元（'+yo(key(c),keyP(c))+'）');
+  L.push('主要進口產品依序為'+hs.join('、')+'。');
+  const b=S.bec.map(c=>c.zh.replace(/（.*/,'')+'占 '+pct(key(c),imp)); L.push('依用途區分，'+b.join('、')+'。');
+  if(CT){ const {ids:ci}=ctIds(), tw=ctSum(ci,'490'), w=ctSum(ci,'0'); const T=chapterTable().filter(r=>r.tw>0).sort((a,b)=>b.tw-a.tw).slice(0,3);
+  L.push('另據聯合國 Comtrade 資料，'+ml(CT.months[ci[0]])+' 至 '+ml(CT.months[ci[ci.length-1]])+'土耳其自台灣進口 '+amt(tw)+'美元，占其總進口 '+pct(tw,w)+'，主要產品為'+T.map(r=>r.name+'（占該產品土耳其進口 '+fmt(r.share*100)+'%）').join('、')+'。'); }
+  const box=$('briefBox'); box.hidden=false; box.replaceChildren();
+  const close=el('button','btn','✕ 關閉'); close.style.float='right'; close.onclick=()=>box.hidden=true;
+  box.append(close,el('h2',null,'📝 商情段落：'+lab),el('p','note','依目前選的月份自動產生，可以直接改字再複製。'));
+  const ta=el('textarea','brief'); ta.value=L.join('\n\n'); box.append(ta);
+  const btn=el('button','btn','📋 複製'), st=el('span','note'); st.style.marginLeft='8px';
+  btn.onclick=async()=>{try{await navigator.clipboard.writeText(ta.value);st.textContent='已複製';}catch(e){ta.select();st.textContent='文字已全選，按 Ctrl+C 複製';}};
+  const w2=el('div'); w2.style.marginTop='8px'; w2.append(btn,st); box.append(w2);
+  box.scrollIntoView({behavior:'smooth',block:'start'});
+}
+let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>MI&&render(),200);});
+}
+</script>
+</body>
+</html>
