@@ -230,7 +230,7 @@ function chapterTable(){
 }
 function drawTW(){
   const {ids,pids}=ctIds(); const a=CT.months[ids[0]], b=CT.months[ids[ids.length-1]];
-  $('twSub').textContent='最近 12 個月（'+ml(a)+'～'+ml(b)+'）合計，跟前一年同期比。這是土耳其自己申報的進口（TÜİK 的資料，聯合國整理），所以會比貿易部晚幾個月。';
+  $('twSub').textContent='最近 '+ids.length+' 個月（'+ml(a)+'～'+ml(b)+'）合計'+(pids.length?'，跟前一年同期比':'（聯合國資料還在逐日補齊，補滿 24 個月後會顯示跟前一年比）')+'。這是土耳其自己申報的進口（TÜİK 的資料，聯合國整理），所以會比貿易部晚幾個月。';
   const tw=ctSum(ids,'490'), twp=pids.length?ctSum(pids,'490'):0, w=ctSum(ids,'0'), allP=CT.partners.map(p=>({p:p.code,v:ctSum(ids,p.code)})).sort((x,y)=>y.v-x.v);
   const K=$('twKpis'); K.replaceChildren();
   const kpi=(l,v,s,c)=>{const d=el('div','card');d.append(el('div','k-l',l),el('div','k-v'+(c?' '+c:''),v),el('div','k-s',s));K.append(d);};
@@ -259,7 +259,7 @@ function openChapter(code,scroll){
   const {ids,pids}=ctIds(); const w=ctSum(ids,'0',code), wp=pids.length?ctSum(pids,'0',code):0;
   const close=el('button','btn','✕ 關閉'); close.style.float='right'; close.onclick=()=>{selCh=null;box.hidden=true;drawTW();};
   box.append(close,el('h2',null,'第 '+code+' 章 '+(HS[code]||'')+'：土耳其從哪些國家買'));
-  box.append(el('p','note','最近 12 個月合計 '+amt(w)+'美元，比前一年 '+yoyTxt(w,wp)+'（聯合國 Comtrade）。橘框是台灣。'));
+  box.append(el('p','note','最近 '+ids.length+' 個月合計 '+amt(w)+'美元'+(wp?'，比前一年 '+yoyTxt(w,wp):'')+'（聯合國 Comtrade）。橘框是台灣。'));
   const sh=CH_SHOWS[code]; if(sh){ const d=el('div','shows'); d.append(el('b',null,'相關台灣專業展（參考）：')); sh.forEach(s=>d.append(el('span',null,s))); box.append(d); }
   const two=el('div','two'); box.append(two);
   const left=el('div'), right=el('div'); two.append(left,right);

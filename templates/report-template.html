@@ -1615,6 +1615,31 @@ td.col-date {
       <h2><span class="num">06</span>台灣—Türkiye 雙邊貿易</h2>
       <span class="card-sub">Taiwan–Türkiye Bilateral Trade</span>
     </div>
+    <!-- 台灣—Türkiye 經貿解析＋關稅：docs/twtr-analysis.js 讀 import-data/tw_market.json 自動產生（每次雲端檢查時更新），不在 TW_TR_TRADE 標記裡，不會被覆寫 -->
+    <style>
+      #twtr-analysis{margin:0 0 1.4rem}
+      #twtr-analysis .twtr-h{font-size:1.15rem;margin:.2rem 0 .6rem}
+      #twtr-analysis .twtr-h2{font-size:1rem;margin:1.2rem 0 .5rem;color:var(--text-secondary)}
+      #twtr-analysis .twtr-bar{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-bottom:.7rem;font-size:.9rem;color:var(--text-secondary)}
+      #twtr-analysis .twtr-seg{font:inherit;padding:.3rem .9rem;border:1px solid var(--border);border-radius:999px;background:#fff;cursor:pointer}
+      #twtr-analysis .twtr-seg.on{background:#1f4fbf;color:#fff;border-color:#1f4fbf}
+      #twtr-analysis .twtr-sel{font:inherit;padding:.25rem .5rem;border:1px solid var(--border);border-radius:8px;background:#fff}
+      #twtr-analysis .twtr-sum{background:#f6f9ff;border:1px solid #d6e2fb;border-radius:12px;padding:.8rem 1.1rem}
+      #twtr-analysis .twtr-sum ul{margin:.3rem 0 0;padding-left:1.3rem;line-height:1.9}
+      #twtr-analysis .twtr-k{font-size:1rem}
+      #twtr-analysis .twtr-note{font-size:.82rem;color:var(--text-secondary)}
+      #twtr-analysis .twtr-tbox{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:.6rem 1rem}
+      #twtr-analysis .twtr-row{display:flex;gap:.8rem;align-items:baseline;flex-wrap:wrap;padding:.25rem 0}
+      #twtr-analysis .twtr-row .tk{min-width:9.5em;color:var(--text-secondary);font-size:.88rem}
+      #twtr-analysis .twtr-row .tv{font-size:1.1rem}
+      #twtr-analysis .twtr-row.big2{border-top:1px dashed #e6c77a;margin-top:.3rem;padding-top:.5rem}
+      #twtr-analysis .twtr-t{border-collapse:collapse;margin:.4rem 0;width:100%}
+      #twtr-analysis .twtr-t td{padding:.15rem .5rem;border-bottom:1px solid #f1f1f1}
+      #twtr-analysis .twtr-t td.r{text-align:right;color:#b26a00;font-weight:600}
+      #twtr-analysis .twtr-t tr.has td:first-child{font-weight:700}
+    </style>
+    <div id="twtr-analysis"><p class="pending" style="font-size:0.88rem;">經貿解析載入中…</p></div>
+    <script src="/news/twtr-analysis.js" defer></script>
     <!-- TW_TR_TRADE:START 由 render_report.py 讀取 data/tw-tr-trade.json 產生，
          人工每月維護，不是每日自動抓取，也不是 AI 生成 -->
     <p class="pending" style="font-size:0.88rem;">尚未提供資料。</p>

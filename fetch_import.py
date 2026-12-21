@@ -45,6 +45,7 @@ TB_BASE = "https://ticaret.gov.tr/istatistikler/bakanlik-istatistikleri/dis-tica
 TB_PROV = TB_BASE + "faaliyet-illerine-gore-istatistikler"
 CT = "https://comtradeapi.un.org/public/v1"
 CT_MONTHS = 26            # 聯合國資料保留幾個月（近 12 個月＋前一年同期＋一點緩衝）
+CT_BUDGET = 40 * 60       # 聯合國每次最多花幾秒；沒抓完的下次接著抓（每抓完一個月就存檔）
 TIM_FILES = 24            # TİM 省別檔抓最近幾份（每份含今年、去年同月 → 約 3 年）
 fold = TIM.fold
 
@@ -263,7 +264,7 @@ def parse_group_table(blob, kind):
     return mkey(y, m), out
 
 
-BEC_ZH = [("ARA", "中間財（原料、零組件）"), ("YATIRIM", "資本財（機器設備）"), ("SERMAYE", "資本財（機器設備）"), ("TUKETIM", "消費財")]
+BEC_ZH = [("HAMMADDE", "中間財（原料、零組件）"), ("ARA", "中間財（原料、零組件）"), ("YATIRIM", "資本財（機器設備）"), ("SERMAYE", "資本財（機器設備）"), ("TUKETIM", "消費財")]
 
 
 def parse_prov(blob):
@@ -404,15 +405,23 @@ M49_ZH = {
 }
 
 
+class CtQuota(Exception):
+    pass
+
+
 def ct_get(path, params, tries=4):
     for i in range(tries):
         try:
             r = S.get(CT + path, params=params, timeout=120)
+            if r.status_code in (403, 429) and "quota" in r.text.lower():
+                raise CtQuota("聯合國今天的查詢額度用完了")
             if r.status_code == 429:
                 time.sleep(20 * (i + 1))
                 continue
             r.raise_for_status()
             return r.json()
+        except CtQuota:
+            raise
         except Exception as e:  # noqa: BLE001
             log(f"  聯合國第 {i + 1} 次失敗：{e}")
             time.sleep(6 * (i + 1))
@@ -470,34 +479,53 @@ def update_comtrade(problems, force_full=False):
     # 最新有資料的月份：從上個月往回找
     t = dt.date.today()
     cand = [madd(mkey(t.year, t.month), -k) for k in range(1, 10)]
-    latest = next((m for m in cand if ct_has(m)), None)
+    try:
+        latest = next((m for m in cand if ct_has(m)), None)
+    except CtQuota:
+        problems.append("聯合國今天的查詢額度用完了，明天排程會接著抓")
+        return False, max(old["months"]) if old.get("months") else None
     if not latest:
         problems.append("聯合國：最近 9 個月都查不到土耳其的資料")
         return False, old.get("months", [None])[-1] if old.get("months") else None
     want = [madd(latest, -k) for k in range(CT_MONTHS - 1, -1, -1)]
     need = [m for m in want if m not in v] + [m for m in want[-2:] if m in v]     # 缺的＋最近兩個月（會修正）
+    need = [m for m in want[::-1] if m in need]          # 新的月份先抓
     log(f"聯合國：最新 {latest}，要抓 {len(need)} 個月")
+    names = ct_names()
+    t0, changed, left = time.time(), False, []
+
+    def save():
+        vv = {m: v[m] for m in want if m in v}
+        codes = sorted({p for m in vv for p in vv[m] if p != WORLD}, key=lambda c: int(c) if c.isdigit() else 9999)
+        write_json("comtrade.json", {
+            "updated": now_iso(), "source": "UN Comtrade（土耳其申報，HS 兩位碼，CIF 美元）", "unit": "百萬美元",
+            "months": sorted(vv), "partners": [{"code": c, "zh": M49_ZH.get(c) or names.get(c) or c} for c in codes],
+            "chapters": [{"code": c.lstrip("0")} for c in CHAPTERS], "v": vv})
+
+    quota = False
     for m in need:
+        if quota or time.time() - t0 > CT_BUDGET:
+            left.append(m)
+            continue
         if m not in want[-2:] and not ct_has(m):
             continue
         try:
-            v[m] = ct_month(m)
-            log(f"  {m}：{len(v[m])} 個供應國")
+            nv = ct_month(m)
+            if v.get(m) != nv:
+                v[m] = nv
+                changed = True
+                save()                      # 每抓完一個月就存，中途被停也不會白抓
+            log(f"  {m}：{len(nv)} 個供應國（已用 {int(time.time() - t0)} 秒）")
+        except CtQuota:
+            quota = True
+            left.append(m)
         except Exception as e:  # noqa: BLE001
             problems.append(str(e))
-    v = {m: v[m] for m in want if m in v}
-    if not v:
+    if left:
+        problems.append(f"聯合國還有 {len(left)} 個月沒抓（{'今天的查詢額度用完了' if quota else f'每次最多抓 {CT_BUDGET // 60} 分鐘'}），下次排程會接著抓")
+    if not any(m in v for m in want):
         return False, None
-    names = ct_names()
-    codes = sorted({p for m in v for p in v[m] if p != WORLD}, key=lambda c: int(c) if c.isdigit() else 9999)
-    partners = [{"code": c, "zh": M49_ZH.get(c) or names.get(c) or c} for c in codes]
-    data = {"updated": now_iso(), "source": "UN Comtrade（土耳其申報，HS 兩位碼，CIF 美元）", "unit": "百萬美元",
-            "months": sorted(v), "partners": partners,
-            "chapters": [{"code": c.lstrip("0")} for c in CHAPTERS], "v": v}
-    changed = data["months"] != old.get("months") or v != old.get("v")
-    if changed:
-        write_json("comtrade.json", data)
-    return changed, data["months"][-1]
+    return changed, max(m for m in want if m in v)
 
 
 # ======================================================================
@@ -541,6 +569,58 @@ def update_tim(problems):
     return True, months[-1]
 
 
+
+# ======================================================================
+# 4. 台灣 ↔ 土耳其經貿解析（借用「台灣出口」儀表板雲端抓好的財政部、聯合國、IMF、匯率、WTO 關稅資料）
+# ======================================================================
+BOOTH = "https://raw.githubusercontent.com/taitraAAH09-sudo/booth/main/exportdata/"
+CONTINENTS = ["亞洲", "中東", "歐洲", "北美洲", "中美洲", "南美洲", "大洋洲", "非洲"]
+TR_TARIFF_BUILTIN = [34, 48.3, 9.5, 2.1, 6.2, 6.9, 22.6, 49.4, 18.6, 5.9, 6.6, 7.6, 9.9]
+
+
+def update_tw_market(problems):
+    ex = S.get(BOOTH + "export_data.json", timeout=180).json()
+    mk = {}
+    try:
+        mk = S.get(BOOTH + "markets.json", timeout=60).json()
+    except Exception as e:  # noqa: BLE001
+        problems.append(f"經貿解析：markets.json 讀不到（{e}）")
+    tar = {}
+    try:
+        tar = S.get(BOOTH + "tariffs.json", timeout=60).json()
+    except Exception:  # noqa: BLE001
+        pass
+    # 台灣各出口市場（跟原版一樣：洲別標題不算，「其他地區」算一個）
+    names = ex["countries"]["names"]
+    keep = []
+    for i, n in enumerate(names):
+        if i == 0 or n == "總計" or n in CONTINENTS:
+            continue
+        keep.append(i)
+    vals = ex["countries"]["values"]
+    c1 = ex["cross"]
+    xi = c1["countries"].index("土耳其")
+    out = {
+        "updated": ex.get("updated"), "months": ex["months"],
+        "total": [row[0] for row in ex["goods"]["values"]],
+        "markets": [names[i] for i in keep],
+        "mv": [[round(row[i] or 0, 2) for i in keep] for row in vals],
+        "goods": c1["goods"], "gv": c1["values"][xi],
+    }
+    if (mk.get("imports") or {}).get("values", {}).get("土耳其"):
+        out["imports"] = {"months": mk["imports"]["months"], "values": mk["imports"]["values"]["土耳其"]}
+    for k in ("comtrade", "macro", "fx"):
+        if (mk.get(k) or {}).get("土耳其"):
+            out[k] = mk[k]["土耳其"]
+    r = (tar.get("rates") or {}).get("TR")
+    out["tariff"] = {"rates": r if isinstance(r, list) and len(r) == 13 else TR_TARIFF_BUILTIN, "avg": 7.0,
+                     "checked": (tar.get("checked") or "")[:10] or None}
+    old = read_json("tw_market.json", {})
+    changed = {k: v for k, v in old.items()} != out
+    if changed:
+        write_json("tw_market.json", out)
+    return changed, out["months"][-1]
+
 # ======================================================================
 def now_iso():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
@@ -558,7 +638,7 @@ def health(note, ok=True, extra=None):
 def main():
     os.makedirs(OUT, exist_ok=True)
     problems, notes, last = [], [], {}
-    for name, fn in (("貿易部", update_ministry), ("聯合國", lambda p: update_comtrade(p, bool(os.environ.get("FULL")))), ("TİM", update_tim)):
+    for name, fn in (("貿易部", update_ministry), ("TİM", update_tim), ("台土經貿解析", update_tw_market), ("聯合國", lambda p: update_comtrade(p, bool(os.environ.get("FULL"))))):
         try:
             changed, latest = fn(problems)
             last[name] = latest
@@ -571,7 +651,7 @@ def main():
     meta.update({"updated": now_iso(), "ministry": last.get("貿易部") or meta.get("ministry"),
                  "comtrade": last.get("聯合國") or meta.get("comtrade"), "tim": last.get("TİM") or meta.get("tim")})
     write_json("meta.json", meta, pretty=True)
-    bad = sum("失敗" in n for n in notes)
+    bad = sum("失敗" in n for n in notes if not n.startswith("台土"))
     health("；".join(notes), ok=bad < 3, extra={"problems": problems[:30]} if problems else None)
     log("；".join(notes))
     for p in problems:
