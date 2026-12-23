@@ -148,7 +148,9 @@ function init(){
   $('dataNote').textContent='貿易部資料到 '+ml(MI.months[MI.months.length-1])+'；聯合國「國家 × 產品」資料到 '+ml(CT.months[CT.months.length-1])+'（聯合國比較慢，大約晚 3–4 個月）。';
   $('updNote').textContent='雲端每月初自動檢查：貿易部約每月 2–4 日公布上個月，TİM 約 1–4 日，聯合國資料土耳其申報後陸續補進來。';
   const run=HL&&HL.runs&&HL.runs[0];
-  if(run){ const d=new Date(run.t); $('health').textContent=(run.ok?'🩺 雲端上次更新：':'❌ 雲端上次更新失敗：')+d.toLocaleString('zh-TW',{hour12:false,timeZone:'Europe/Istanbul'})+'（'+run.note+(run.problems?'；'+run.problems.length+' 個小問題':'')+'）'; if(run.problems) $('health').title=run.problems.join('\n'); }
+  if(run){ const d=new Date(run.t); const probs=(run.problems||[]).filter(x=>!/額度|下次排程|明天/.test(x));
+    const note=run.note.split('；').map(x=>x.replace(/聯合國失敗.*|聯合國沒變（今天額度用完，明天再查）/,'聯合國沒變')).join('；');
+    $('health').textContent=(run.ok?'🩺 資料上次檢查：':'❌ 資料上次檢查失敗：')+d.toLocaleString('zh-TW',{hour12:false,timeZone:'Europe/Istanbul'})+'（'+note+(probs.length?'；'+probs.length+' 個要注意的地方':'')+'）'; if(probs.length) $('health').title=probs.join('\n'); }
   if(!CT){ $('twSec').hidden=true; }
   render();
 }
