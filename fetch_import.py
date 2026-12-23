@@ -643,6 +643,9 @@ def main():
             changed, latest = fn(problems)
             last[name] = latest
             notes.append(f"{name}{'更新' if changed else '沒變'}（到 {latest}）")
+        except CtQuota:
+            problems.append("聯合國今天的查詢額度用完了，明天排程會再查有沒有新月份")
+            notes.append("聯合國沒變（今天額度用完，明天再查）")
         except Exception as e:  # noqa: BLE001
             problems.append(f"{name}失敗：{e}")
             notes.append(f"{name}失敗")
