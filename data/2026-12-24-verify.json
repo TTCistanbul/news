@@ -13,7 +13,7 @@
    "name": "2. AI 寫的數字都能對回原始 JSON",
    "passed": true,
    "details": [
-    "共檢查 26 個數字，全部找得到來源"
+    "共檢查 31 個數字，全部找得到來源"
    ]
   },
   {
@@ -60,6 +60,26 @@
    "note": ""
   },
   {
+   "field": "today_take",
+   "token": "2,148.30",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "today_take",
+   "token": "35",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
    "field": "summary",
    "token": "5",
    "unit_mult": 1.0,
@@ -81,22 +101,12 @@
   },
   {
    "field": "summary",
-   "token": "35",
-   "unit_mult": 100000000.0,
+   "token": "10",
+   "unit_mult": 10000.0,
    "matched": [
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "summary",
-   "token": "12",
-   "unit_mult": 100000000.0,
-   "matched": [
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Ekonomi）",
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）",
+    "新聞「Kulombik verimlilik nedir? Bat」（Yeşil Haber）"
    ],
    "note": ""
   },
@@ -123,6 +133,27 @@
    "note": ""
   },
   {
+   "field": "summary",
+   "token": "35",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "12",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
    "field": "key_events[2].headline",
    "token": "5",
    "unit_mult": 1.0,
@@ -130,6 +161,16 @@
     "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
     "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
     "payload.macro.trade_imports:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].headline",
+   "token": "2,148",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
    ],
    "note": ""
   },
@@ -228,47 +269,43 @@
    "note": ""
   },
   {
-   "field": "industry_items[1].headline",
-   "token": "4.8",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[1].body",
-   "token": "3,630",
+   "field": "industry_items[0].headline",
+   "token": "10",
    "unit_mult": 10000.0,
    "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].body",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].headline",
+   "token": "50",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Elektrik üretiminde çifte ayar」（Sözcü Ekonomi）"
    ],
    "note": ""
   },
   {
    "field": "industry_items[1].body",
-   "token": "4.8",
+   "token": "50",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+    "新聞「Elektrik üretiminde çifte ayar」（Sözcü Ekonomi）"
    ],
    "note": ""
   },
   {
-   "field": "industry_items[3].headline",
-   "token": "51",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Türkiye’s Aksa agrees to acqui」（Anadolu Ajansı (EN)）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[3].body",
+   "field": "industry_items[4].headline",
    "token": "51",
    "unit_mult": 1.0,
    "matched": [
@@ -278,15 +315,26 @@
   },
   {
    "field": "industry_items[4].body",
-   "token": "198",
+   "token": "51",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Türkiye’s Aselsan to launch 1s」（Anadolu Ajansı (EN)）"
+    "新聞「Türkiye’s Aksa agrees to acqui」（Anadolu Ajansı (EN)）"
    ],
    "note": ""
   },
   {
    "field": "trade_implications[1].body",
+   "token": "10",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Ekonomi）",
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）",
+    "新聞「Kulombik verimlilik nedir? Bat」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[2].body",
    "token": "5",
    "unit_mult": 1.0,
    "matched": [
@@ -297,7 +345,7 @@
    "note": ""
   },
   {
-   "field": "trade_implications[1].body",
+   "field": "trade_implications[2].body",
    "token": "2,148.30",
    "unit_mult": 1.0,
    "matched": [
