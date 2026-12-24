@@ -13,7 +13,7 @@
    "name": "2. AI 寫的數字都能對回原始 JSON",
    "passed": true,
    "details": [
-    "共檢查 31 個數字，全部找得到來源"
+    "共檢查 23 個數字，全部找得到來源"
    ]
   },
   {
@@ -49,44 +49,13 @@
  "warnings": {},
  "number_trace": [
   {
-   "field": "today_take",
-   "token": "5",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Hanehalkı altından uzaklaştı」（Bloomberg HT）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "today_take",
-   "token": "2,148.30",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "today_take",
-   "token": "35",
-   "unit_mult": 100000000.0,
-   "matched": [
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
-   ],
-   "note": ""
-  },
-  {
    "field": "summary",
    "token": "5",
    "unit_mult": 1.0,
    "matched": [
+    "新聞「Hindistan’da çatı GES programı」（Yeşil Haber）",
     "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Hanehalkı altından uzaklaştı」（Bloomberg HT）"
+    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）"
    ],
    "note": ""
   },
@@ -96,28 +65,6 @@
    "unit_mult": 1.0,
    "matched": [
     "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "summary",
-   "token": "10",
-   "unit_mult": 10000.0,
-   "matched": [
-    "新聞「İlk arabasını alacaklara daha 」（Sözcü Ekonomi）",
-    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）",
-    "新聞「Kulombik verimlilik nedir? Bat」（Yeşil Haber）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "summary",
-   "token": "3,630",
-   "unit_mult": 10000.0,
-   "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
    ],
    "note": ""
   },
@@ -134,12 +81,12 @@
   },
   {
    "field": "summary",
-   "token": "35",
-   "unit_mult": 100000000.0,
+   "token": "3,630",
+   "unit_mult": 10000.0,
    "matched": [
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
    ],
    "note": ""
   },
@@ -154,48 +101,7 @@
    "note": ""
   },
   {
-   "field": "key_events[2].headline",
-   "token": "5",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
-    "payload.macro.trade_imports:相鄰漲跌幅%"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[2].headline",
-   "token": "2,148",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[2].summary",
-   "token": "5",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
-    "payload.macro.trade_imports:相鄰漲跌幅%"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[2].summary",
-   "token": "2,148.30",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[3].headline",
+   "field": "summary",
    "token": "35",
    "unit_mult": 100000000.0,
    "matched": [
@@ -206,7 +112,18 @@
    "note": ""
   },
   {
-   "field": "key_events[3].summary",
+   "field": "key_events[2].headline",
+   "token": "35",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[2].summary",
    "token": "12",
    "unit_mult": 100000000.0,
    "matched": [
@@ -216,7 +133,7 @@
    "note": ""
   },
   {
-   "field": "key_events[3].summary",
+   "field": "key_events[2].summary",
    "token": "35",
    "unit_mult": 100000000.0,
    "matched": [
@@ -227,6 +144,37 @@
    "note": ""
   },
   {
+   "field": "key_events[3].headline",
+   "token": "5",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
+    "payload.macro.trade_imports:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "5",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）",
+    "payload.macro.trade_imports:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "2,148.30",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
    "field": "key_events[4].headline",
    "token": "4.8",
    "unit_mult": 1.0,
@@ -249,17 +197,6 @@
   },
   {
    "field": "key_events[4].summary",
-   "token": "3,630",
-   "unit_mult": 10000.0,
-   "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "key_events[4].summary",
    "token": "4.8",
    "unit_mult": 1.0,
    "matched": [
@@ -269,11 +206,13 @@
    "note": ""
   },
   {
-   "field": "industry_items[0].headline",
-   "token": "10",
+   "field": "key_events[4].summary",
+   "token": "3,630",
    "unit_mult": 10000.0,
    "matched": [
-    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）"
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
    ],
    "note": ""
   },
@@ -288,64 +227,46 @@
   },
   {
    "field": "industry_items[1].headline",
-   "token": "50",
+   "token": "51",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Elektrik üretiminde çifte ayar」（Sözcü Ekonomi）"
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）"
    ],
    "note": ""
   },
   {
    "field": "industry_items[1].body",
-   "token": "50",
+   "token": "51",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Elektrik üretiminde çifte ayar」（Sözcü Ekonomi）"
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）"
    ],
    "note": ""
   },
   {
-   "field": "industry_items[4].headline",
-   "token": "51",
+   "field": "industry_items[2].body",
+   "token": "32.7",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Türkiye’s Aksa agrees to acqui」（Anadolu Ajansı (EN)）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[4].body",
-   "token": "51",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Türkiye’s Aksa agrees to acqui」（Anadolu Ajansı (EN)）"
+    "新聞「Kardemir Çelik’in Muş’taki 8 M」（Yeşil Haber）"
    ],
    "note": ""
   },
   {
    "field": "trade_implications[1].body",
-   "token": "10",
-   "unit_mult": 10000.0,
-   "matched": [
-    "新聞「İlk arabasını alacaklara daha 」（Sözcü Ekonomi）",
-    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）",
-    "新聞「Kulombik verimlilik nedir? Bat」（Yeşil Haber）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "trade_implications[2].body",
    "token": "5",
    "unit_mult": 1.0,
    "matched": [
+    "新聞「Hindistan’da çatı GES programı」（Yeşil Haber）",
     "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Hanehalkı altından uzaklaştı」（Bloomberg HT）"
+    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）"
    ],
    "note": ""
   },
   {
-   "field": "trade_implications[2].body",
+   "field": "trade_implications[1].body",
    "token": "2,148.30",
    "unit_mult": 1.0,
    "matched": [
