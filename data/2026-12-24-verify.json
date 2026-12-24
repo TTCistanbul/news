@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "passed": false,
+ "passed": true,
  "checks": [
   {
    "name": "1. 資料與分析是今天的",
@@ -13,7 +13,7 @@
    "name": "2. AI 寫的數字都能對回原始 JSON",
    "passed": true,
    "details": [
-    "共檢查 23 個數字，全部找得到來源"
+    "共檢查 40 個數字，全部找得到來源"
    ]
   },
   {
@@ -32,10 +32,9 @@
   },
   {
    "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
-   "passed": false,
+   "passed": true,
    "details": [
-    "原始資料沒有 USD/TRY 匯率",
-    "原始資料沒有 EUR/TRY 匯率"
+    "token 皆已替換，數字已寫入"
    ]
   },
   {
@@ -49,22 +48,67 @@
  "warnings": {},
  "number_trace": [
   {
-   "field": "summary",
-   "token": "5",
-   "unit_mult": 1.0,
+   "field": "today_take",
+   "token": "200",
+   "unit_mult": 10000.0,
    "matched": [
-    "新聞「Hindistan’da çatı GES programı」（Yeşil Haber）",
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）"
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）"
    ],
    "note": ""
   },
   {
    "field": "summary",
-   "token": "2,148.30",
+   "token": "7",
+   "unit_mult": 1000000000000.0,
+   "matched": [
+    "新聞「Hindistan’da çatı GES programı」（Yeşil Haber）",
+    "新聞「Yatırımlarda sanayinin payı ye」（Bloomberg HT）",
+    "新聞「Bankacılık sektöründe son tabl」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "7,450",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Yatırımlarda sanayinin payı ye」（Bloomberg HT）",
+    "新聞「Yatırımlarda sanayinin payı ye」（Bloomberg HT）",
+    "新聞「TÜİK açıkladı: Şirketler 2025'」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "99.7",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
+    "新聞「Türkiye'deki girişimlerin yüzd」（Bloomberg HT）",
+    "新聞「Türkiye'deki girişimlerin yüzd」（Bloomberg HT）",
+    "新聞「KOBİ'lerin istihdamdaki ağırlı」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "70.9",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「KOBİ'lerin istihdamdaki ağırlı」（Dünya）",
+    "新聞「Türkiye ekonomisinde KOBİ'leri」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "900",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Bankacılık sektörünün kredi ha」（Sözcü Ekonomi）",
+    "新聞「Bankacılık sektörünün kredi ha」（Sözcü Ekonomi）",
+    "新聞「KOBİ'lerin istihdamdaki ağırlı」（Dünya）"
    ],
    "note": ""
   },
@@ -112,34 +156,79 @@
    "note": ""
   },
   {
-   "field": "key_events[2].headline",
-   "token": "35",
-   "unit_mult": 100000000.0,
+   "field": "summary",
+   "token": "10",
+   "unit_mult": 10000.0,
    "matched": [
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Ekonomi）",
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）",
+    "新聞「Kulombik verimlilik nedir? Bat」（Yeşil Haber）"
    ],
    "note": ""
   },
   {
-   "field": "key_events[2].summary",
-   "token": "12",
+   "field": "summary",
+   "token": "100",
    "unit_mult": 100000000.0,
    "matched": [
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）"
    ],
    "note": ""
   },
   {
-   "field": "key_events[2].summary",
-   "token": "35",
+   "field": "key_events[0].headline",
+   "token": "200",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "200",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].headline",
+   "token": "100",
    "unit_mult": 100000000.0,
    "matched": [
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
-    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "50",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "payload.macro.trade_imports:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "100",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）"
    ],
    "note": ""
   },
@@ -176,43 +265,69 @@
   },
   {
    "field": "key_events[4].headline",
-   "token": "4.8",
-   "unit_mult": 1.0,
+   "token": "7",
+   "unit_mult": 1000000000000.0,
    "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）",
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）"
    ],
    "note": ""
   },
   {
    "field": "key_events[4].headline",
-   "token": "3,630",
-   "unit_mult": 10000.0,
+   "token": "7,450",
+   "unit_mult": 100000000.0,
    "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）",
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）"
    ],
    "note": ""
   },
   {
    "field": "key_events[4].summary",
-   "token": "4.8",
+   "token": "7",
+   "unit_mult": 1000000000000.0,
+   "matched": [
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）",
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "7,450",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）",
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "50",
    "unit_mult": 1.0,
    "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）"
    ],
    "note": ""
   },
   {
    "field": "key_events[4].summary",
-   "token": "3,630",
+   "token": "45.4",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye'de yatırım harcamaları」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].headline",
+   "token": "10",
    "unit_mult": 10000.0,
    "matched": [
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
-    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）",
+    "payload.fx.rates.JPY.unit"
    ],
    "note": ""
   },
@@ -221,67 +336,137 @@
    "token": "10",
    "unit_mult": 10000.0,
    "matched": [
-    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）"
+    "新聞「İlk arabasını alacaklara daha 」（Sözcü Otomotiv）",
+    "payload.fx.rates.JPY.unit"
    ],
    "note": ""
   },
   {
    "field": "industry_items[1].headline",
-   "token": "51",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
-    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[1].body",
-   "token": "51",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
-    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "industry_items[2].body",
-   "token": "32.7",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Kardemir Çelik’in Muş’taki 8 M」（Yeşil Haber）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "trade_implications[1].body",
-   "token": "5",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Hindistan’da çatı GES programı」（Yeşil Haber）",
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）",
-    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "trade_implications[1].body",
-   "token": "2,148.30",
-   "unit_mult": 1.0,
-   "matched": [
-    "新聞「Sanayiciye 5 puanlık SGK prim 」（Dünya）"
-   ],
-   "note": ""
-  },
-  {
-   "field": "trade_implications[2].body",
    "token": "35",
    "unit_mult": 100000000.0,
    "matched": [
     "新聞「Türkiye's energy storage secto」（Daily Sabah）",
     "新聞「Türkiye's energy storage secto」（Daily Sabah）",
     "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].body",
+   "token": "12",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].body",
+   "token": "35",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].headline",
+   "token": "4.8",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].headline",
+   "token": "3,630",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "3,630",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "4.8",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）",
+    "新聞「Türkiye’s crude steel output r」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].headline",
+   "token": "51",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
+    "payload.fx.rates.USD.forex_buying"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[3].body",
+   "token": "51",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
+    "新聞「Türkiye’s Aksa agrees to acqui」（Hürriyet Daily News）",
+    "payload.fx.rates.USD.forex_buying"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "200",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）",
+    "新聞「Otomotivde yeni dönem! Bakan K」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "35",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）",
+    "新聞「Türkiye's energy storage secto」（Daily Sabah）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[2].body",
+   "token": "5",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye ile Özbekistan arasınd」（Dünya）",
+    "新聞「Hindistan’da çatı GES programı」（Yeşil Haber）",
+    "新聞「Van’da Erciş-5 depolamalı GES 」（Yeşil Haber）"
    ],
    "note": ""
   }
