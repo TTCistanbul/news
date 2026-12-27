@@ -1,0 +1,2313 @@
+{
+  "generated_at": "2026-12-27T07:26:17.471361+03:00",
+  "generated_at_label": "2026-12-27 07:26 TRT",
+  "fx": {
+    "date": "2026-12-25",
+    "date_raw": "25.12.2026",
+    "bulletin": "2026/244",
+    "rates": {
+      "USD": {
+        "unit": 1.0,
+        "forex_buying": 51.4565,
+        "forex_selling": 51.5492,
+        "banknote_selling": 51.6265,
+        "per_unit_buying": 51.4565,
+        "per_unit_selling": 51.5492
+      },
+      "EUR": {
+        "unit": 1.0,
+        "forex_buying": 55.073,
+        "forex_selling": 55.1722,
+        "banknote_selling": 55.255,
+        "per_unit_buying": 55.073,
+        "per_unit_selling": 55.1722
+      },
+      "GBP": {
+        "unit": 1.0,
+        "forex_buying": 65.7278,
+        "forex_selling": 66.0705,
+        "banknote_selling": 66.1696,
+        "per_unit_buying": 65.7278,
+        "per_unit_selling": 66.0705
+      },
+      "JPY": {
+        "unit": 100.0,
+        "forex_buying": 31.7176,
+        "forex_selling": 31.9277,
+        "banknote_selling": 32.049,
+        "per_unit_buying": 0.317176,
+        "per_unit_selling": 0.31927700000000003
+      },
+      "CNY": {
+        "unit": 1.0,
+        "forex_buying": 7.6573,
+        "forex_selling": 7.7575,
+        "banknote_selling": null,
+        "per_unit_buying": 7.6573,
+        "per_unit_selling": 7.7575
+      }
+    },
+    "age_days": 2,
+    "stale": false,
+    "twd_try_cross": {
+      "try_per_twd": 1.5604735098018632,
+      "usd_twd": 33.034332,
+      "usd_try_selling_used": 51.5492,
+      "source": "open.er-api.com（交叉匯率，非央行官方報價）",
+      "fetched_at_source": "Sun, 27 Dec 2026 00:02:31 +0000"
+    }
+  },
+  "macro": {
+    "funding_cost": [
+      {
+        "date": "2026-12-08 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-09 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-10 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-11 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-14 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-15 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-16 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-17 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-18 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-21 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-22 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-23 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-24 00:00:00",
+        "value": 39.0
+      },
+      {
+        "date": "2026-12-25 00:00:00",
+        "value": 39.0
+      }
+    ],
+    "cpi": [
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 108.48
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 109.42
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 110.39
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 115.73
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 119.16
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 121.47
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 126.55
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 128.72
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 129.99
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 132.31
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 134.75
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 137.23
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 140.77
+      },
+      {
+        "date": "2026-11-01 00:00:00",
+        "value": 142.33
+      }
+    ],
+    "trade_exports": [
+      {
+        "date": "2025-09-01 00:00:00",
+        "value": 22126.0
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 23490.0
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 22146.0
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 25850.0
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 19769.0
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 20638.0
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 21707.0
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 24739.0
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 21811.0
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 24391.0
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 25150.0
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 23292.0
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 25736.0
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 25642.0
+      }
+    ],
+    "trade_imports": [
+      {
+        "date": "2025-09-01 00:00:00",
+        "value": 27480.0
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 29401.0
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 28509.0
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 33332.0
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 26660.0
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 28148.0
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 31190.0
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 31691.0
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 26309.0
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 33002.0
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 30819.0
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 27098.0
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 29400.0
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 30862.0
+      }
+    ],
+    "gdp_growth": [
+      {
+        "date": "2023-10-01 00:00:00",
+        "value": 617274297.88
+      },
+      {
+        "date": "2024-01-01 00:00:00",
+        "value": 525475817.31
+      },
+      {
+        "date": "2024-04-01 00:00:00",
+        "value": 552501309.35
+      },
+      {
+        "date": "2024-07-01 00:00:00",
+        "value": 624730298.07
+      },
+      {
+        "date": "2024-10-01 00:00:00",
+        "value": 637781908.62
+      },
+      {
+        "date": "2025-01-01 00:00:00",
+        "value": 539021478.12
+      },
+      {
+        "date": "2025-04-01 00:00:00",
+        "value": 579269266.57
+      },
+      {
+        "date": "2025-07-01 00:00:00",
+        "value": 649308679.54
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 660365686.68
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 553012661.19
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 592226175.65
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 668469654.71
+      }
+    ],
+    "gdp_growth_sa": [
+      {
+        "date": "2023-10-01 00:00:00",
+        "value": 227.36
+      },
+      {
+        "date": "2024-01-01 00:00:00",
+        "value": 229.68
+      },
+      {
+        "date": "2024-04-01 00:00:00",
+        "value": 229.21
+      },
+      {
+        "date": "2024-07-01 00:00:00",
+        "value": 230.5
+      },
+      {
+        "date": "2024-10-01 00:00:00",
+        "value": 234.18
+      },
+      {
+        "date": "2025-01-01 00:00:00",
+        "value": 236.35
+      },
+      {
+        "date": "2025-04-01 00:00:00",
+        "value": 239.07
+      },
+      {
+        "date": "2025-07-01 00:00:00",
+        "value": 241.08
+      },
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 241.72
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 242.32
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 244.86
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 246.35
+      }
+    ],
+    "core_cpi_b": [
+      {
+        "date": "2025-10-01 00:00:00",
+        "value": 108.53
+      },
+      {
+        "date": "2025-11-01 00:00:00",
+        "value": 109.9
+      },
+      {
+        "date": "2025-12-01 00:00:00",
+        "value": 110.76
+      },
+      {
+        "date": "2026-01-01 00:00:00",
+        "value": 115.44
+      },
+      {
+        "date": "2026-02-01 00:00:00",
+        "value": 117.93
+      },
+      {
+        "date": "2026-03-01 00:00:00",
+        "value": 119.65
+      },
+      {
+        "date": "2026-04-01 00:00:00",
+        "value": 123.74
+      },
+      {
+        "date": "2026-05-01 00:00:00",
+        "value": 127.29
+      },
+      {
+        "date": "2026-06-01 00:00:00",
+        "value": 129.41
+      },
+      {
+        "date": "2026-07-01 00:00:00",
+        "value": 131.56
+      },
+      {
+        "date": "2026-08-01 00:00:00",
+        "value": 133.99
+      },
+      {
+        "date": "2026-09-01 00:00:00",
+        "value": 136.67
+      },
+      {
+        "date": "2026-10-01 00:00:00",
+        "value": 139.41
+      },
+      {
+        "date": "2026-11-01 00:00:00",
+        "value": 140.86
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "Yeşil Haber",
+      "title": "Çin’de güneş ve rüzgârın kurulu güçteki payı yüzde 49,18’e çıktı",
+      "url": "https://yesilhaber.net/cin-gunes-ruzgar-kurulu-guc-kasim-2026/",
+      "published": "2026-12-27T03:15:01+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Çin’de güneş ve rüzgâr santrallerinin kurulu gücü Kasım 2026’da 32,83 GW artarak 2.066,97 GW’a ulaştı ve toplam net artışın yüzde 77,6’sını oluşturdu.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "ruzgar santral*"
+      ],
+      "tw_sectors": [
+        "綠能、儲能與回收"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Üsküdar’da ambalaj ve cam atıkları için 19 milyon 284 bin TL’lik satış ihalesi",
+      "url": "https://yesilhaber.net/uskudar-ambalaj-cam-atigi-satis-ihalesi/",
+      "published": "2026-12-26T23:52:06+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Üsküdar Belediyesi, altı aylık karışık ambalaj ve cam atığı satışı için 19 milyon 284 bin TL artı KDV muhammen bedel belirledi.",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "ambalaj*"
+      ],
+      "tw_sectors": [
+        "塑膠與包裝機械"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "2027’de şarj ağı işletmeci lisansının bedeli 2 milyon 447 bin TL",
+      "url": "https://yesilhaber.net/2027-sarj-agi-isletmeci-lisansi-bedeli/",
+      "published": "2026-12-26T23:12:52+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "EPDK, 2027 için şarj ağı işletmeci lisansı alma bedelini 2 milyon 447 bin TL, lisans tadil bedelini ise 116 bin TL olarak belirledi.",
+      "scope": "domestic",
+      "tr_markers": [
+        "epdk",
+        "tl"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "sarj agi"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Lisanssız GES’te 10 yıl dolunca yüzde 10 kuralı neden uygulanmıyor?",
+      "url": "https://yesilhaber.net/epdk-2027-lisans-bedeli-lisanssiz-ges/",
+      "published": "2026-12-26T21:56:58+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "EPDK, 2027 tarifesinde on yıllık süresini tamamlayan lisanssız tesislerin lisans başvurularını yüzde 10 uygulamasının dışında tuttu.",
+      "scope": "domestic",
+      "tr_markers": [
+        "epdk"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade"
+      ],
+      "matched": [
+        "tarife*"
+      ],
+      "tw_sectors": [
+        "綠能、儲能與回收"
+      ]
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Elektrikten akaryakıta EPDK belirledi: Yeni yılda uygulanacak bedeller açıklandı",
+      "url": "https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031",
+      "published": "2026-12-26T21:16:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında elektrikte uygulanacak serbest tüketici limitini, BOTAŞ&amp;#039;ın gelir tavanını, doğal gaz iletim bedellerini ve elektrik, doğal gaz, petrol, LPG ile şarj ağı işletmeciliğine ilişkin lisans ücretlerini belirledi.",
+      "scope": "domestic",
+      "tr_markers": [
+        "epdk"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "enerji*",
+        "petrol*",
+        "piyasa*"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "plastonline",
+      "title": "Plastx’ten PVC doğrama makine seçimi için teknik rehber",
+      "url": "https://plastonline.com/pvc-dograma-makine-secimi/",
+      "published": "2026-12-26T20:30:26+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Bursa’da PVC ve alüminyum pencere ve kapı üretim makineleri imal eden Plastx Makina, doğrama üreticilerinin makine yatırımlarına yönelik karar süreçlerine yardımcı olmak amacıyla teknik rehberler hazırladı. Firma, yeni atölye kuran veya mevcut üretim kapasitesini geliştirmek isteyen işletmelere ücretsiz atölye yerleşim planı desteği de sunuyor. PVC pencere ve kapı üretiminde makine seçimi, işletme",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "kapasite*",
+        "makine*",
+        "uretim*",
+        "yatirim*"
+      ],
+      "tw_sectors": [
+        "塑膠與包裝機械"
+      ]
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Borsada 63 hisse için hedef fiyat açıklandı: Aselsan, Tüpraş, Astor, THY ve BİM de listede",
+      "url": "https://www.ekonomim.com/finans/haberler/borsa/borsada-63-hisse-icin-hedef-fiyat-aciklandi-aselsan-tupras-astor-thy-ve-bim-de-listede-haberi-940025",
+      "published": "2026-12-26T19:30:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Borsa İstanbul&amp;#039;da yılın son işlem haftası öncesinde aracı kurumlar 63 farklı hisse senedine ilişkin hedef fiyat ve yatırım tavsiyelerini paylaştı. Aselsan, Tüpraş, Astor Enerji, Ford Otosan ve Türk Hava Yolları&amp;#039;nın da aralarında bulunduğu şirketler için açıklanan yeni fiyat beklentileri belli oldu.",
+      "scope": "domestic",
+      "tr_markers": [
+        "aselsan",
+        "borsa istanbul",
+        "ford otosan",
+        "istanbul",
+        "turk*"
+      ],
+      "primary_topic": "defense",
+      "topics": [
+        "macro",
+        "industry",
+        "defense"
+      ],
+      "matched": [
+        "aselsan",
+        "borsa*",
+        "enerji*",
+        "hisse senedi*",
+        "yatirim*"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Bursa’da mart ayına kadar 75 elektrikli araç bekleniyor",
+      "url": "https://yesilhaber.net/bursa-75-elektrikli-arac-mart/",
+      "published": "2026-12-26T19:10:08+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Bursa Büyükşehir Belediye Başkan Vekili Şahin Biba, yeni anlaşmayla mart ayına kadar 75 elektrikli araç beklediklerini söyledi.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "elektrikli arac*"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Hindistan’da yeni yenilenebilir gücün yüzde 86,5’i güneşten",
+      "url": "https://yesilhaber.net/hindistan-yeni-yenilenebilir-guc-gunes-payi/",
+      "published": "2026-12-26T17:13:38+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Hindistan, 2026’nın ilk 11 ayında 51,69 GW yenilenebilir enerji kapasitesi ekledi ve bunun 44,73 GW’ını güneş santralleri sağladı.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "enerji*",
+        "kapasite*"
+      ],
+      "tw_sectors": [
+        "綠能、儲能與回收"
+      ]
+    },
+    {
+      "source": "Dünya",
+      "title": "Genç iş insanlarından AB'ye 'Made with Europe' çağrısı: Türkiye'yi dışlamak iki tarafa da kaybettirir",
+      "url": "https://www.dunya.com/ekonomi/genc-is-insanlarindan-abye-made-with-europe-cagrisi-turkiyeyi-dislamak-iki-tarafa-da-kaybettirir-haberi-852285",
+      "published": "2026-12-26T12:21:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Türkiye Genç İş İnsanları Derneği (TÜGİAD) Genel Başkanı Aykut Çakmaklı, Avrupa Birliği&amp;#039;nin (AB) &amp;quot;Made in Europe&amp;quot; yerine ticaret ortaklarıyla ortak üretimi destekleyen &amp;quot;Made with Europe&amp;quot; stratejisini benimsemesi gerektiğini söyledi. Türkiye&amp;#039;deki otomotiv üretiminin yüzde 70&amp;#039;inden fazlasının Avrupalı yatırımcılar tarafından gerçekleştir",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "otomotiv*",
+        "sanayi*",
+        "uretim*",
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Esan’ın Aksaray güneş projesinde hedef yılda 110 GWh",
+      "url": "https://yesilhaber.net/esan-aksaray-gunes-projesi-110-gwh/",
+      "published": "2026-12-26T12:08:26+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Esan, Aksaray’ın Dorukini köyünde 50 MWe’lik güneş santrali planlıyor. ÇED başvuru dosyasında 1,66 milyar TL yatırım ve yılda 110 GWh üretim öngörülüyor.",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "uretim*",
+        "yatirim*"
+      ],
+      "tw_sectors": [
+        "綠能、儲能與回收"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "AB’de geri dönüştürülen plastik ne zaman atık sayılmayacak?",
+      "url": "https://yesilhaber.net/ab-plastik-atik-statusu-2027/",
+      "published": "2026-12-26T10:12:16+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "AB’de 1 Temmuz 2027’den itibaren geri dönüştürülen plastiğin atık statüsünden çıkması için yabancı madde oranının yüzde 1,9’un altında kalması gerekecek.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "plastik*"
+      ],
+      "tw_sectors": [
+        "塑膠與包裝機械"
+      ]
+    },
+    {
+      "source": "Hürriyet Daily News",
+      "title": "‘Made in EU’ dispute looms over Türkiye-EU trade in 2027",
+      "url": "https://www.hurriyetdailynews.com/made-in-eu-dispute-looms-over-turkiye-eu-trade-in-2027-231039",
+      "published": "2026-12-26T07:58:36+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "The European Union’s proposed “Made in EU” rules could hurt Türkiye’s automotive exports and deter new investment, with commercial vehicle manufacturers particularly exposed, the head of the Economic Development Foundation (İKV) has warned.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade",
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "automotive",
+        "economic",
+        "export*",
+        "investment*",
+        "manufactur*",
+        "trade"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Doluluk faktörü nedir? Güneş panelinde yüzde 75 FF hesabı",
+      "url": "https://yesilhaber.net/doluluk-faktoru-nedir/",
+      "published": "2026-12-26T07:08:52+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Doluluk faktörü, bir güneş hücresinin veya panelinin maksimum elektriksel gücünü, açık devre gerilimi ile kısa devre akımının çarpımına oranlayan boyutsuz göstergedir. İngilizcesi fill factor, kısaltması FF olarak kullanılır. Akım-gerilim eğrisinin ne kadar dikdörtgene benzediğini ifade eder; panelin ışığı elektriğe dönüştürme verimiyle aynı yüzde değildir. Doluluk faktörü nasıl hesaplanır? Ölçüm ",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "gunes panel*"
+      ],
+      "tw_sectors": [
+        "綠能、儲能與回收"
+      ]
+    },
+    {
+      "source": "Bloomberg HT",
+      "title": "Türk şirketlerinin 2027 refinansman sınavı",
+      "url": "https://www.bloomberght.com/turk-sirketlerinin-2027-refinansman-sinavi-3798985",
+      "published": null,
+      "no_date": true,
+      "late": false,
+      "summary": "2028 yılında yoğunlaşan Eurobond itfaları, Türk şirketlerinin dış borçlanma maliyetlerini yeniden gündeme taşıyor. Mevcut borçların hangi faizlerle yenileneceği, şirketlerin borç servisine ve yeni yatırımlara ayırabilecekleri kaynakları etkileyecek.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "faiz*",
+        "yatirim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Bloomberg HT",
+      "title": "Borsada geri alımlar son dört yılın toplamına ulaştı",
+      "url": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
+      "published": null,
+      "no_date": true,
+      "late": false,
+      "summary": "Borsa İstanbul'da fon kriziyle birlikte yaşanan yüzde 30'a yakın düşüş şirketleri harekete geçirdi. Borsada oluşan piyasa değerlerinin gerçeği yansıtmadığını düşünen şirketler hem hisselerini desteklemek hem de yatırımcılarına güven vermek için hisse geri alımlarına yöneldi.",
+      "scope": "domestic",
+      "tr_markers": [
+        "borsa istanbul",
+        "istanbul"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "borsa*",
+        "piyasa*",
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Dolar kaç TL oldu, Euro ne kadar? (27 Aralık Pazar Döviz Kurları)",
+      "url": "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-27-aralik-pazar-doviz-kurlari-haberi-852307",
+      "published": "2026-12-27T04:25:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "27 ARALIK DÖVİZ KURU: Döviz kurlarında hareketlilik devam ediyor. Yeni günde Dolar 51,26 liradan, euro 55,09 TL seviyelerinden işlem görüyor. İşte güncel döviz kurları ve piyasalardaki son durum…",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "doviz",
+        "doviz kur*",
+        "piyasa*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "ALTINDA SON DURUM: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (27 Aralık 2026)",
+      "url": "https://www.dunya.com/finans/altin/altinda-son-durum-gram-ve-ceyrek-altin-kac-tl-oldu-altin-fiyatlari-ne-kadar-27-aralik-2026-haberi-852306",
+      "published": "2026-12-27T04:21:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Altın ve döviz kurlarında iç ve dış piyasalarda yaşanan hareketlilik yakından izlenirken, vatandaşlar günün ilk saatlerinden itibaren “Gram altın, çeyrek altın ve ons altın bugün kaç lira?” sorularına yanıt arıyor. İşte 27 Aralık 2026 çeyrek, ons, gram ve yarım altın satış fiyatları...",
+      "scope": "domestic",
+      "tr_markers": [
+        "lira",
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "doviz",
+        "doviz kur*",
+        "piyasa*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Dolar/TL bugün ne kadar? (27 Aralık 2026 dolar - Euro fiyatları)",
+      "url": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038",
+      "published": "2026-12-27T04:15:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları ne? İşte 27 Aralık 2026 Pazar gününe ilişkin döviz kuru fiyatları...",
+      "scope": "domestic",
+      "tr_markers": [
+        "lira",
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "dolar/tl",
+        "doviz",
+        "doviz kur*",
+        "piyasa*",
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (27 Aralık 2026 güncel altın satış fiyatları)",
+      "url": "https://www.ekonomim.com/finans/haberler/altin/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-27-aralik-2026-guncel-altin-satis-fiyatlari-haberi-940037",
+      "published": "2026-12-27T04:10:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 27 Aralık 2026 çeyrek, ons, gram ve yarım altın satış fiyatları...",
+      "scope": "domestic",
+      "tr_markers": [
+        "lira"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Konya ve Manisa OSB’de 2027 dağıtım bedeli farkı 100 bin kWh için 21.524 TL",
+      "url": "https://yesilhaber.net/epdk-2027-osb-elektrik-dagitim-bedelleri/",
+      "published": "2026-12-26T22:32:27+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "2027’de 100 bin kWh tüketen bir sanayi tesisinin tek terimli orta gerilim dağıtım bedeli Konya OSB’de 9.674 TL, Manisa OSB’de 31.198 TL olacak.",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "sanayi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Japonya’nın atık ihracatı denetiminde 22 şüpheli sevkiyat",
+      "url": "https://yesilhaber.net/japonya-atik-ihracati-22-sevkiyat/",
+      "published": "2026-12-26T22:12:51+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Japonya’da kasım ayındaki gümrük denetimlerinde alüminyum hurdası olarak beyan edilen bir yükün içinde atık elektronik devre kartları bulundu.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "trade",
+      "topics": [
+        "trade",
+        "industry"
+      ],
+      "matched": [
+        "elektronik*",
+        "gumruk*",
+        "ihracat*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Halil el Hayya'ya suikast iddiası: Türkiye harekete geçti, İstanbul'da korumaya alındı",
+      "url": "https://www.ekonomim.com/dunya/halil-el-hayyaya-suikast-iddiasi-turkiye-onlem-aldi-korumaya-alindi-haberi-940027",
+      "published": "2026-12-26T20:22:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "BBC, Türkiye&amp;#039;nin İsrail&amp;#039;in olası bir suikast girişimine ilişkin istihbarat elde etmesinin ardından Hamas lideri Halil el Hayya&amp;#039;yı İstanbul&amp;#039;da sıkı güvenlik önlemleri altında korumaya aldığını öne sürdü.",
+      "scope": "domestic",
+      "tr_markers": [
+        "istanbul",
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "girisim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Atıktan türetilmiş yakıt nedir? 1 tonla 15 GJ enerji hesabı",
+      "url": "https://yesilhaber.net/atiktan-turetilmis-yakit-nedir/",
+      "published": "2026-12-26T19:07:26+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Atıktan türetilmiş yakıt, atıkların yanabilir bölümlerinin ayrıştırma, parçalama ve gerektiğinde kurutma gibi işlemlerden geçirilerek yakıt kullanımına hazırlanmasıyla elde edilen malzemedir. Türkçede ATY, İngilizcede refuse-derived fuel veya RDF olarak anılır. Karışık çöpün işlenmeden yakılmasıyla aynı şey değildir. ATY nasıl hazırlanır ve nerede kullanılır? Birleşik Krallık Çevre Bakanlığı Defra",
+      "scope": "domestic",
+      "tr_markers": [
+        "bakanligi",
+        "turk*"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "enerji*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "Borsa İstanbul'da 9 hissenin işlem kısıtlaması kalkıyor",
+      "url": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbulda-9-hissenin-islem-kisitlamasi-kalkiyor-haberi-940024",
+      "published": "2026-12-26T19:02:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Borsa İstanbul&amp;#039;da yılın son işlem haftasında 9 hisseye yönelik uygulanan kredili işlem yasağı, brüt takas ve emir paketi tedbirleri sona erecek.",
+      "scope": "domestic",
+      "tr_markers": [
+        "borsa istanbul",
+        "istanbul"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "borsa*",
+        "kredi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Brezilya’da karbon kredisi projeleri için görüş süresi uzadı",
+      "url": "https://yesilhaber.net/brezilya-karbon-kredisi-gorus-suresi/",
+      "published": "2026-12-26T18:07:04+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Brezilya’da korunan alanlardaki karbon kredisi projelerine ilişkin taslak için ek süre, katılım platformu yeniden açılınca başlayacak.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "kredi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Emekli promosyonunda yılın son fırsatı: Bankalar avantajları sundu, limit 1 milyon TL'ye ulaştı",
+      "url": "https://www.dunya.com/foto-galeri/ekonomi/emekli-promosyonunda-yilin-son-firsati-bankalar-avantajlari-sundu-limit-1-milyon-tlye-ulasti-galeri-852300",
+      "published": "2026-12-26T18:07:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Aralık ayının son günlerine girilirken bankaların emekli maaşı promosyonları ve kredi kampanyaları öne çıktı. Ek ödüllerle birlikte emeklilere sağlanan avantajlar 35 bin TL&amp;#039;ye ulaşırken, faizsiz finansman ve ihtiyaç kredisi seçeneklerinde de farklı limitler sunuluyor. İşte banka banka güncel kampanyalar...",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*",
+        "faiz*",
+        "finans*",
+        "kredi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Ekonomim",
+      "title": "10 yıl önce 40 TL'ydi, şimdi 5 bin TL'ye dayandı: Alkol gitti, zeytinyağı ve avokado sosu geldi",
+      "url": "https://www.ekonomim.com/ekonomi/10-yil-once-40-tlydi-simdi-5-bin-tlye-dayandi-alkol-gitti-zeytinyagi-ve-avokado-sosu-geldi-s1-haberi-940018",
+      "published": "2026-12-26T17:50:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Bir dönem rakı, viski ve şarabın da yer aldığı yılbaşı sepetleri, yıllar içinde hem fiyatları hem de içerikleriyle büyük değişim geçirdi. Geçmiş yılların market katalogları, değişen ürün çeşitliliğinin yanı sıra tüketicilerin alım gücündeki gerilemeyi de ortaya koyuyor.",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "market"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Japonya’da pencere yalıtımı için 78 milyar yen önerildi",
+      "url": "https://yesilhaber.net/japonya-pencere-yalitimi-78-milyar-yen/",
+      "published": "2026-12-26T15:07:34+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Japonya’nın 2027 mali yılı bütçe teklifi, mevcut binalarda cam değişiminden ikinci bir pencere takılmasına kadar farklı yalıtım işlerine destek öngörüyor.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "butce*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Cumhurbaşkanı Erdoğan'dan 2027 mesajı: Rüzgar yatırım ve ihracat yapanın arkasından esecek",
+      "url": "https://www.dunya.com/gundem/cumhurbaskani-erdogandan-2027-mesaji-ruzgar-yatirim-ve-ihracat-yapanin-arkasindan-esecek-haberi-852295",
+      "published": "2026-12-26T14:57:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir İş Dünyası Toplantısı&amp;#039;nda yaptığı konuşmada, reel sektörün finansmana erişimde ve dış pazarlarda yaşadığı sıkıntıların farkında olduklarını belirterek, sorunların çözümü için kapsamlı çalışmalar yürüttüklerini söyledi. İş dünyasına yeni yıl mesajı veren Erdoğan, &amp;quot;2026&amp;#039;da şoklara karşı direncimizi ispat ettik. 2027&amp;#039;de rüz",
+      "scope": "domestic",
+      "tr_markers": [
+        "cumhurbaskan*",
+        "erdogan"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade",
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "finans*",
+        "ihracat*",
+        "yatirim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Erdoğan launches Izmir drive, unveils $1.9B urban renewal plan",
+      "url": "https://www.dailysabah.com/politics//news",
+      "published": "2026-12-26T14:49:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "President Recep Tayyip Erdoğan on Saturday announced a new investment drive for Izmir, unveiling plans for a second ring road, a 1,800-bed city hospital, urban renewal incentives a...",
+      "scope": "domestic",
+      "tr_markers": [
+        "erdogan"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "investment*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "MİT yasa dışı ödeme ağını deşifre etti! 100'den fazla bahis sitesine hizmet veriyordu",
+      "url": "https://www.dunya.com/gundem/mit-yasa-disi-odeme-agini-desifre-etti-100den-fazla-bahis-sitesine-hizmet-veriyordu-haberi-852293",
+      "published": "2026-12-26T14:16:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Milli İstihbarat Teşkilatı (MİT), yasa dışı bahis, kumar ve dolandırıcılıktan elde edilen suç gelirlerinin transferinde kullanılan 10&amp;#039;dan fazla ödeme altyapısını deşifre etti. İstanbul ve Muğla&amp;#039;da düzenlenen eş zamanlı operasyonlarda sistemin yazılımcısı ve yöneticisi V.Ç. ile eşi Y.Ç. yakalandı. V.Ç. tutuklanırken eşi hakkında adli kontrol kararı verildi.",
+      "scope": "domestic",
+      "tr_markers": [
+        "istanbul"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "yazilim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Brezilya’da elektrik faturalarında yeşil bayrak ocakta da sürecek",
+      "url": "https://yesilhaber.net/brezilya-elektrik-faturasi-yesil-bayrak-ocak/",
+      "published": "2026-12-26T14:04:04+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Brezilya’da yağışlar ve barajlardaki su seviyeleri sayesinde ocak 2027’de de elektrik faturalarına üretim maliyeti için ek bedel gelmeyecek.",
+      "scope": "domestic",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "uretim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Bakan Bolat açıkladı: Esnafa kullandırılan kredi 210 milyar TL'yi aşacak",
+      "url": "https://www.dunya.com/ekonomi/bakan-bolat-acikladi-esnafa-kullandirilan-kredi-210-milyar-tlyi-asacak-haberi-852292",
+      "published": "2026-12-26T13:58:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Ticaret Bakanı Ömer Bolat, Halkbank&amp;#039;ın 2026 yılının 11 ayında esnafa 194 milyar TL tutarında 211 bin kredi kullandırdığını açıkladı. Aralık ayında bekleyen kredi dosyalarının da işleme alındığını belirten Bolat, yıl sonunda kredi hacminin 210 milyar TL&amp;#039;yi aşacağını söyledi. Esnaf kredilerinin yüzde 20 maliyetle kullandırıldığını belirten Bolat, işletme kredisi limitinin 1,5 milyo",
+      "scope": "domestic",
+      "tr_markers": [
+        "bolat",
+        "ticaret bakan*",
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "kredi*",
+        "yatirim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "İzmir'de Yarısı Bizden kampanyasının detayları belli oldu: Kimler yararlanabilecek?",
+      "url": "https://www.dunya.com/sektorler/emlak/izmirde-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-kimler-yararlanabilecek-haberi-852289",
+      "published": "2026-12-26T12:43:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, İzmir&amp;#039;de başlatılan Yarısı Bizden kampanyasının şartlarını açıkladı. Kampanya kapsamında konutlar için 1 milyon 875 bin TL, iş yerleri için 1 milyon TL destek sağlanacak. Kredi geri ödemelerinde 24 ay geri ödemesiz dönem ve 120 aya kadar vade uygulanırken, hak sahiplerinin gelir durumuna ve kredi puanına bakılmayacak.",
+      "scope": "domestic",
+      "tr_markers": [
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "kredi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Kömürün payı düşecek. Peki kömür azalacak mı?",
+      "url": "https://yesilhaber.net/turkiye-iklim-azaltim-plani-komur-payi/",
+      "published": "2026-12-26T11:42:25+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Türkiye’nin iklim planı kömürden elektrik üretimini kademeli azaltmayı hedefliyor. Ne kadar ve ne zaman sorusunu ise açık bırakıyor.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "uretim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Erdoğan, İzmir yatırımlarını açıkladı: 26 Aralık tarihini not edin",
+      "url": "https://www.dunya.com/gundem/erdogan-izmir-yatirimlarini-acikladi-26-aralik-tarihini-not-edin-haberi-852284",
+      "published": "2026-12-26T11:30:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir&amp;#039;de eğitimden sağlığa, ulaşımdan kentsel dönüşüme kadar birçok alanda hayata geçirilecek yatırımları açıkladı. Buca&amp;#039;ya 1.800 yataklı şehir hastanesi, Menemen ile Buca arasına 51 kilometrelik çevre otoyolu ve Karşıyaka&amp;#039;ya 15 bin kişilik stat yapılacağını belirten Erdoğan, 11 ilçede 21 bin sosyal konut inşa edileceğini duyurdu. İzmi",
+      "scope": "domestic",
+      "tr_markers": [
+        "cumhurbaskan*",
+        "erdogan"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "yatirim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Erdoğan touts $58B in investments, pledges new era for Izmir, KAAN",
+      "url": "https://www.dailysabah.com/politics/diplomacy/erdogan-touts-58b-in-investments-pledges-new-era-for-izmir-kaan",
+      "published": "2026-12-26T11:23:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "President Recep Tayyip Erdogan said Türkiye had invested nearly TL 2 trillion ($58 billion) in Izmir over the past 24 years, insisting that his government had never judged the west...",
+      "scope": "domestic",
+      "tr_markers": [
+        "erdogan",
+        "tl",
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "investment*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Türkiye's MKE targets major leap with $1.5B investments in 2027",
+      "url": "https://www.dailysabah.com/business/defense/turkiyes-mke-targets-major-leap-with-15b-investments-in-2027",
+      "published": "2026-12-26T10:33:11+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Türkiye’s state-owned Mechanical and Chemical Industry (MKE) is preparing for a major expansion in 2027, backed by $1.5 billion in investments, increased production capacity and pl...",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "industry",
+        "investment*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Anadolu Ajansı (EN)",
+      "title": "Türkiye’s defense manufacturer MKE eyes breakthrough year in 2027",
+      "url": "https://www.aa.com.tr/en/economy/turkiye-s-defense-manufacturer-mke-eyes-breakthrough-year-in-2027/4171596",
+      "published": "2026-12-26T08:58:18+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "MKE establishing 13 facilities across 10 countries, plans further international expansion, says General Manager Ilhami Keles",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkiye"
+      ],
+      "primary_topic": "defense",
+      "topics": [
+        "industry",
+        "defense"
+      ],
+      "matched": [
+        "defense",
+        "manufactur*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Hürriyet Daily News",
+      "title": "Türkiye eyes bigger role in global trade with Iraq corridor",
+      "url": "https://www.hurriyetdailynews.com/turkiye-eyes-bigger-role-in-global-trade-with-iraq-corridor-231038",
+      "published": "2026-12-26T07:55:29+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Turkish contractors are expected to build a 1,200-kilometer railway linking Iraq’s Gulf coast to the Turkish border under a preliminary agreement that would finance construction through Iraqi oil revenues.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*",
+        "turkish",
+        "turkiye"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade",
+        "industry"
+      ],
+      "matched": [
+        "oil",
+        "trade"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Yeşil Haber",
+      "title": "Britanya’nın sınırda karbon vergisi Türk ihracatçısını nasıl etkileyecek?",
+      "url": "https://yesilhaber.net/britanya-karbon-vergisi-turk-ihracatcisi/",
+      "published": "2026-12-26T07:41:53+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Birleşik Krallık’ta 1 Ocak 2027’de başlayacak karbon vergisinde ithalatçı, varsayılan değerle verdiği beyanı sonradan gerçek emisyon verisiyle değiştiremeyecek.",
+      "scope": "domestic",
+      "tr_markers": [
+        "turk*"
+      ],
+      "primary_topic": "trade",
+      "topics": [
+        "trade"
+      ],
+      "matched": [
+        "ihracat*",
+        "ithalat*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Ne borsa ne döviz... Bu hafta parasını oraya yatıranlar herkesten çok kazandı",
+      "url": "https://www.sozcu.com.tr/ne-borsa-ne-doviz-bu-hafta-parasini-oraya-yatiranlar-herkesten-cok-kazandi-p393775",
+      "published": "2026-12-26T06:11:14+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 0,58, dolar/TL yüzde 0,39, avro/TL yüzde 0,54 ve altı...",
+      "scope": "domestic",
+      "tr_markers": [
+        "borsa istanbul",
+        "istanbul",
+        "tl"
+      ],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "borsa*",
+        "dolar/tl",
+        "doviz"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Palamut bitti, fiyatlar değişti: İşte tezgahın en ucuz ve en pahalı balığı",
+      "url": "https://www.sozcu.com.tr/palamut-bitti-fiyatlar-degisti-iste-tezgahin-en-ucuz-ve-en-pahali-baligi-p393869",
+      "published": "2026-12-26T12:24:09+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Karadeniz’de palamut sezonunun sonuna yaklaşılmasıyla birlikte tezgahların hakimiyeti hamsi, istavrit ve çinekop gibi kü...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "tezgah*"
+      ],
+      "tw_sectors": [
+        "工具機與金屬加工"
+      ]
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Yılbaşı sofralarının vazgeçilmezi kuru yemişte fiyatlar belli oldu",
+      "url": "https://www.sozcu.com.tr/yilbasi-sofralarinin-vazgecilmezi-kuru-yemiste-fiyatlar-belli-oldu-p393818",
+      "published": "2026-12-26T08:40:22+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yeni yıla sayılı günler kala kuru yemiş tezgahlarında hareketlilik hız kazandı. Sektör temsilcilerinin açıklamalarına gö...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "tezgah*"
+      ],
+      "tw_sectors": [
+        "工具機與金屬加工"
+      ]
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Otomotiv devi seri üretim fabrikasını kapatıyor: 12 milyon araç üretmişti",
+      "url": "https://www.sozcu.com.tr/otomotiv-devi-seri-uretim-fabrikasini-kapatiyor-12-milyon-arac-uretmisti-p393797",
+      "published": "2026-12-26T07:12:44+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Japon otomotiv devi Toyota, şimdiye kadar 12 milyon araç ürettiği tarihi Motomachi fabrikasını 2029 yılında kapatacak. 4...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "fabrika*",
+        "otomotiv*",
+        "uretim*"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "Sözcü Otomotiv",
+      "title": "Otomotiv devi seri üretim fabrikasını kapatıyor: 12 milyon araç üretmişti",
+      "url": "https://www.sozcu.com.tr/otomotiv-devi-seri-uretim-fabrikasini-kapatiyor-12-milyon-arac-uretmisti-p393797",
+      "published": "2026-12-26T07:12:44+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Japon otomotiv devi Toyota, şimdiye kadar 12 milyon araç ürettiği tarihi Motomachi fabrikasını 2029 yılında kapatacak. 4...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "fabrika*",
+        "otomotiv*",
+        "uretim*"
+      ],
+      "tw_sectors": [
+        "汽車零組件與EV供應鏈"
+      ]
+    },
+    {
+      "source": "Bloomberg HT",
+      "title": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
+      "url": "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
+      "published": null,
+      "no_date": true,
+      "late": false,
+      "summary": "İran Dışişleri Bakanı Abbas Erakçi, ateşkes konusunda ABD'den ciddi bir girişim görülmediği belirtti.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "girisim*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Bloomberg HT",
+      "title": "7 başlıkla geçen hafta",
+      "url": "https://www.bloomberght.com/7-baslikla-gecen-hafta-3798981",
+      "published": null,
+      "no_date": true,
+      "late": false,
+      "summary": "Küresel piyasalarda geçen hafta tatil atmosferinde geçerken yurt içinde asgari ücret ve S-400 başlıkları öne çıktı.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "piyasa*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Bloomberg HT",
+      "title": "Çin'de yapay zeka ile ilgili dikkat çeken hazırlık",
+      "url": "https://www.bloomberght.com/cin-de-yapay-zeka-ile-ilgili-dikkat-ceken-hazirlik-3798980",
+      "published": null,
+      "no_date": true,
+      "late": false,
+      "summary": "Devlet televizyonu CCTV'nin haberine göre Çin, yapay zeka eğitimi ve çıkarımı için yasal yollarla elde edilen verilerin kullanımını destekleyecek kuralları hızla hayata geçirmeyi planlıyor.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "yapay zeka"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Altını olanları ilgilendiriyor: Bankalar tek tek açıkladı",
+      "url": "https://www.sozcu.com.tr/altini-olanlari-ilgilendiriyor-bankalar-tek-tek-acikladi-p393949",
+      "published": "2026-12-27T04:28:26+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "2026'da ABD’de yükselen faizlerin baskısıyla değer kaybederek 2013’ten bu yana en kötü yıllık performansına hazırlanan a...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*",
+        "faiz*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "İsrail basınından Eisenkot iddiası: İran'ın kimyasal silah programı öncelikli tehdit değil",
+      "url": "https://www.dunya.com/dunya/israil-basinindan-eisenkot-iddiasi-iranin-kimyasal-silah-programi-oncelikli-tehdit-degil-haberi-852302",
+      "published": "2026-12-26T20:05:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "İsrail devlet televizyonu KAN, Başbakan Gadi Eisenkot’un İran’a yönelik sert açıklamalarına rağmen Tahran’ın sahip olduğu öne sürülen kimyasal silah programını öncelikli tehdit olarak değerlendirmediğini bildirdi. İsrail ile ABD arasında İran konusunda diplomatik temasların sürdüğü belirtildi.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "kimya*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Zenginliğin sırrı miras mı, çalışmak mı? Milyonerlerin serveti mercek altına alındı",
+      "url": "https://www.dunya.com/ekonomi/zenginligin-sirri-miras-mi-calismak-mi-milyonerlerin-serveti-mercek-altina-alindi-haberi-852301",
+      "published": "2026-12-26T19:13:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Milyonerlerin servetlerini nasıl elde ettiklerine ilişkin yapılan araştırma, aileden kalan mirasın zenginleşme üzerindeki etkisini ortaya koydu. ABD Merkez Bankası&amp;#039;nın verileri üzerinden gerçekleştirilen analizde, milyonlarca ailenin servetinin kaynağı incelenirken, kendi çabalarıyla zengin olduğunu söyleyenlerin oranı ile araştırmalardan elde edilen sonuçlar arasındaki fark dikkat çekti.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*",
+        "merkez bankasi*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Avrupa'nın doğal gaz depolarında tarihi dipten dönüş! Kriz riski sürüyor",
+      "url": "https://www.dunya.com/enerji/avrupanin-dogal-gaz-depolarinda-tarihi-dipten-donus-kriz-riski-suruyor-haberi-852299",
+      "published": "2026-12-26T17:45:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Kışa rekor düşük doğal gaz stoklarıyla giren Avrupa&amp;#039;da, ılıman hava koşulları ve artan LNG sevkiyatları rezervlerdeki erimeyi yavaşlattı. Depolardaki doluluk oranı 2021 seviyelerini aşarken, Almanya&amp;#039;daki kritik tablo ve Rus gazına yönelik yeni kısıtlamalar piyasadaki endişeleri canlı tutuyor.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "piyasa*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "2008 krizini bilen yatırımcıdan Netflix'e uyarı: Büyük ve aptalca bir anlaşma...",
+      "url": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/2008-krizini-bilen-yatirimcidan-netflixe-uyari-buyuk-ve-aptalca-bir-anlasma-haberi-852297",
+      "published": "2026-12-26T16:12:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "ABD&amp;#039;de 2008 küresel finans krizini önceden tahmin etmesiyle tanınan ünlü yatırımcı Michael Burry, hisseleri yılbaşından bu yana yüzde 30 değer kaybeden Netflix&amp;#039;e ilişkin dikkat çeken değerlendirmelerde bulundu. Dijital yayın devinin milyarlarca dolarlık yeni bir satın alma girişiminde bulunabileceğini öne süren Burry, teknoloji sektöründe ise yatırım için radarına aldığı şirketi ",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "finans*",
+        "girisim*",
+        "hisseleri",
+        "teknoloji*",
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Altın biriktirenleri üzen tablo! Yılbaşı öncesi kritik 3 gün",
+      "url": "https://www.sozcu.com.tr/altin-biriktirenleri-uzen-tablo-yilbasi-oncesi-kritik-3-gun-p393898",
+      "published": "2026-12-26T15:11:45+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Birikimini altında değerlendirenlerin merak ettiği senaryo netleşiyor. Yıl boyunca altında yaşanan dalgalanma yatırımcıs...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "US warship spotted off Cuba as fears of military intervention grow",
+      "url": "https://www.dailysabah.com/world/americas/us-warship-spotted-off-cuba-as-fears-of-military-intervention-grow",
+      "published": "2026-12-26T14:00:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "A U.S. Navy warship spotted off the coast of Cuba on Christmas Eve has heightened concerns about a possible American military intervention as tensions between Washington and Havana...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "defense",
+      "topics": [
+        "macro",
+        "defense"
+      ],
+      "matched": [
+        "grow*",
+        "military"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Russian strikes leave 3,000 Kyiv apartment buildings without heating",
+      "url": "https://www.dailysabah.com/world/europe/russian-strikes-leave-3000-kyiv-apartment-buildings-without-heating",
+      "published": "2026-12-26T13:52:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Russian missile strikes disrupted heating to more than 3,000 apartment buildings in Ukraine's capital, Kyiv, in what President Volodymyr Zelenskyy described as a \"despicable\" attac...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "capital"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "'Korku' unutulmaya yüz tutan iki sektörü canlandırdı: Hisseler yüzde 138 yükseldi",
+      "url": "https://www.dunya.com/finans/haberler/korku-unutulmaya-yuz-tutan-iki-sektoru-canlandirdi-hisseler-yuzde-138-yukseldi-haberi-852291",
+      "published": "2026-12-26T12:53:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yapay zeka destekli siber saldırılar ve sistem kesintileri, şirketleri önemli belgelerin basılı kopyalarını saklamaya yöneltti. Kodak mikrofilm üretimine dönme kararı alırken, ABD borsalarında Xerox hisseleri aralık ayındaki dip seviyesine göre yüzde 138 yükseldi.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "borsa*",
+        "hisseleri",
+        "uretim*",
+        "yapay zeka"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Yapay zekanın su ve elektrik faturası büyüyor: 2027 için dikkat çeken tahmin",
+      "url": "https://www.dunya.com/ekonomi/yapay-zekanin-su-ve-elektrik-faturasi-buyuyor-2027-icin-dikkat-ceken-tahmin-haberi-852290",
+      "published": "2026-12-26T12:47:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Yapay zeka teknolojilerine yönelik artan talep, veri merkezlerinin elektrik ve su ihtiyacını hızla artırıyor. ABD&amp;#039;de veri merkezlerinin toplam elektrik tüketimindeki payının 2030&amp;#039;da yüzde 11,8&amp;#039;e ulaşması beklenirken, soğutma ve enerji üretimiyle bağlantılı su çekim miktarının 2027&amp;#039;de 6,6 trilyon litreyi bulabileceği öngörülüyor.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "enerji*",
+        "teknoloji*",
+        "uretim*",
+        "yapay zeka"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Israel changes names of 59 West Bank settlement sites in 3 years",
+      "url": "https://www.dailysabah.com/world/mid-east/israel-changes-names-of-59-west-bank-settlement-sites-in-3-years",
+      "published": "2026-12-26T12:43:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Israel has renamed 59 illegal settlements, outposts and settlement projects in the occupied West Bank since the beginning of 2023, increasingly using biblical and political referen...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "bank"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "İran'dan ABD ile müzakere açıklaması: Anlaşma ihtimali ortadan kalktı",
+      "url": "https://www.dunya.com/dunya/irandan-abd-ile-muzakere-aciklamasi-anlasma-ihtimali-ortadan-kalkti-haberi-852286",
+      "published": "2026-12-26T12:26:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "İran Ordusu Sözcüsü Tuğgeneral Muhammed Ekreminiya, ABD ile yakın zamanda müzakere yürütülmesi ve anlaşmaya varılması ihtimalinin ortadan kalktığını düşündüklerini açıkladı. Öte yandan İran, Hürmüz Boğazı&amp;#039;nda üç petrol tankerinin deniz mayınlarına çarparak patladığını duyurdu.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "industry",
+      "topics": [
+        "industry"
+      ],
+      "matched": [
+        "petrol*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Dünya",
+      "title": "Warren Buffett'ın yatırım sırrıyla... Ayda 200 dolar yıllar içinde ne kadar büyür?",
+      "url": "https://www.dunya.com/foto-galeri/ekonomi/warren-buffettin-yatirim-sirriyla-ayda-200-dolar-yillar-icinde-ne-kadar-buyur-galeri-852288",
+      "published": "2026-12-26T12:16:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Geçtiğimiz günlerde hayatını kaybeden, dünyanın en başarılı yatırımcılarından Warren Buffett&amp;#039;ın bireysel yatırımcılara yıllarca önerdiği strateji yeniden gündem oldu. The Motley Fool, Buffett&amp;#039;ın önerdiği yöntemden hareketle her ay 200 ve 500 dolar yatırım yapanların birikimlerinin 5, 10, 20 ve 34 yıl sonunda ne kadar büyüyebileceğini hesapladı. Ortaya dikkat çeken rakamlar çıktı.",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia",
+      "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia",
+      "published": "2026-12-26T09:54:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Drone strikes killed three people Friday in Sudan’s eastern city of Gedaref, as the army accused paramilitary Rapid Support Forces (RSF) fighters of crossing the border from neighb...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "defense",
+      "topics": [
+        "defense"
+      ],
+      "matched": [
+        "drone*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Mahkemelerdeki gider avansı ve tanıklık ücretleri belli oldu",
+      "url": "https://www.sozcu.com.tr/mahkemelerdeki-gider-avansi-ve-taniklik-ucretleri-belli-oldu-p393836",
+      "published": "2026-12-26T09:50:41+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Hukuk Muhakemeleri Kanunu kapsamındaki yargılamalara ilişkin Gider Avansı Tarifesi ve Tanık Ücret Tarifesi tebliğleri Re...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "trade",
+      "topics": [
+        "trade"
+      ],
+      "matched": [
+        "tarife*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Russia resumes attacks on Kyiv hours after Christmas cease-fire ends",
+      "url": "https://www.dailysabah.com/world/europe/russia-resumes-attacks-on-kyiv-hours-after-christmas-cease-fire-ends",
+      "published": "2026-12-26T09:42:00+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Russia launched a missile and drone attack on Ukraine’s capital, Kyiv, shortly after a 48-hour Christmas cease-fire expired, killing one person, injuring 13 others and disrupting e...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "defense",
+      "topics": [
+        "macro",
+        "defense"
+      ],
+      "matched": [
+        "capital",
+        "drone*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "Boko Haram kills 56 Chadian soldiers in deadly Lake Chad attack",
+      "url": "https://www.dailysabah.com/world/africa/boko-haram-kills-56-chadian-soldiers-in-deadly-lake-chad-attack",
+      "published": "2026-12-26T09:35:49+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Boko Haram terrorists killed 56 Chadian soldiers and wounded 145 others in an attack on a military patrol in the Lake Chad region, the Chadian army said Friday, in one of the deadl...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "defense",
+      "topics": [
+        "defense"
+      ],
+      "matched": [
+        "military"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Anadolu Ajansı (EN)",
+      "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
+      "url": "https://www.aa.com.tr/en/economy/persistent-inflation-keeps-fed-on-track-for-further-rate-hikes-in-2027/4171606",
+      "published": "2026-12-26T09:16:49+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Following 2 quarter-point hikes in late 2026, strong demand and rapid AI investment keep further US tightening on table next year",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "inflation",
+        "investment*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "ATM'den bu saatte işlem yapanın parası içeride kalıyor: Hesaptan düşüyor ama nakit vermiyor",
+      "url": "https://www.sozcu.com.tr/atm-den-bu-saatte-islem-yapanin-parasi-iceride-kaliyor-hesaptan-dusuyor-ama-nakit-vermiyor-p393781",
+      "published": "2026-12-26T08:52:01+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "Bankamatiklerden nakit çekme ve yatırma işlemi yapan kullanıcılar, belirli zaman aralıklarında yaşanan sistem senkroniza...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro"
+      ],
+      "matched": [
+        "banka*"
+      ],
+      "tw_sectors": []
+    },
+    {
+      "source": "Sözcü Ekonomi",
+      "title": "Altını bile sollayacak: Dev bankalar 2027'nin en çok kazandıracak yatırımını açıkladı",
+      "url": "https://www.sozcu.com.tr/altini-bile-sollayacak-dev-bankalar-2027-nin-en-cok-kazandiracak-yatirimini-acikladi-p393804",
+      "published": "2026-12-26T07:55:06+00:00",
+      "no_date": false,
+      "late": false,
+      "summary": "2026'da sert dalgalanmalarla sarsılan değerli metallerde 2027 bilmecesi kızışıyor. Yatırımcı anketinde altın önde görüns...",
+      "scope": "global",
+      "tr_markers": [],
+      "primary_topic": "macro",
+      "topics": [
+        "macro",
+        "industry"
+      ],
+      "matched": [
+        "banka*",
+        "yatirim*",
+        "yatirimci*"
+      ],
+      "tw_sectors": []
+    }
+  ],
+  "news_diagnostics": {
+    "Anadolu Ajansı (EN)": {
+      "total": 30,
+      "recent": 2,
+      "kept": 2,
+      "domestic": 1,
+      "window_hours": 24,
+      "newest": "2026-12-26T09:16:49+00:00",
+      "oldest": "2026-12-24T11:03:53+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 0,
+      "no_topic_samples": [],
+      "error": null
+    },
+    "Daily Sabah": {
+      "total": 46,
+      "recent": 18,
+      "kept": 9,
+      "domestic": 3,
+      "window_hours": 24,
+      "newest": "2026-12-26T14:49:00+00:00",
+      "oldest": "2026-12-25T09:44:00+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 0,
+      "no_topic_samples": [
+        "Türkiye's MIT cuts off cash flow to illegal betting, fraud networks",
+        "Netanyahu’s exit from office could ease path to ICC arrest: Experts",
+        "Gaza records more than 6,500 miscarriages in 1st 9 months of 2026",
+        "Congo’s Ebola outbreak reaches grim milestone with 7,021 deaths",
+        "Israeli attacks kill 7 Palestinians across Gaza despite cease-fire"
+      ],
+      "error": null
+    },
+    "Hürriyet Daily News": {
+      "total": 100,
+      "recent": 3,
+      "kept": 2,
+      "domestic": 2,
+      "window_hours": 24,
+      "newest": "2026-12-26T07:58:36+00:00",
+      "oldest": "2026-08-12T07:03:43+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 1,
+      "no_topic_samples": [
+        "Analysts see 2027 rebound as gold heads for worst year since 2013"
+      ],
+      "error": null
+    },
+    "Dünya": {
+      "total": 25,
+      "recent": 25,
+      "kept": 17,
+      "domestic": 9,
+      "window_hours": 24,
+      "newest": "2026-12-27T04:25:00+00:00",
+      "oldest": "2026-12-26T11:14:00+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 1,
+      "no_topic_samples": [
+        "27 ARALIK 2026 PAZAR YAYIN AKIŞI: Bu akşam hangi diziler var?",
+        "Formula 1'de şampiyonluğun bedeli ağır oldu: Mercedes 7 milyon doları aşan ödeme yapacak",
+        "Lübnan'da Hizbullah destekçileri havalimanı yollarını kapattı",
+        "Dünyada sandık maratonu sürüyor: 2027'de hangi ülkeler seçime gidecek?",
+        "Bir iyilikle hayatı değişti, milyarder oldu! 50 yıldır o kadını arıyor"
+      ],
+      "error": null
+    },
+    "Ekonomim": {
+      "total": 25,
+      "recent": 25,
+      "kept": 7,
+      "domestic": 7,
+      "window_hours": 24,
+      "newest": "2026-12-27T04:15:00+00:00",
+      "oldest": "2026-12-26T16:59:00+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 2,
+      "no_topic_samples": [
+        "Pendik'te 5 katlı binanın ön cephesi çöktü: Patlama anı kamerada!",
+        "Kar yağışı yayılacak, sıcaklıklar 6 derece düşecek! Meteoroloji gün gün açıklayıp uyardı",
+        "Erol Büyükburç tüm mirasını tek kızına bırakmıştı: Mahkemeden 10 milyon TL'lik karar",
+        "A101 AKTÜEL ÜRÜNLER KATALOĞU: PERŞEMBE GÜNÜ RAFLARA GELİYOR (A101 31 ARALIK – 6 OCAK)",
+        "KPSS'den 55 ve üzeri puan alanlar dikkat: Üç kamu kurumundan personel alımı ilanı"
+      ],
+      "error": null
+    },
+    "Bloomberg HT": {
+      "total": 48,
+      "recent": 48,
+      "kept": 5,
+      "domestic": 2,
+      "window_hours": 24,
+      "newest": null,
+      "oldest": null,
+      "no_date": 48,
+      "dedup_skipped": 19,
+      "tw_sector": 0,
+      "no_topic_samples": [
+        "TÜGİAD'dan AB'ye \"Made with Europe\" çağrısı",
+        "Orta Doğu'da gerilim sürüyor",
+        "2026'nın en çok kaybeden milyarderleri",
+        "Reuters: Endonezya Türkiye'den S-400'leri alacağı yönündeki haberleri yalanladı",
+        "Yiyecek ve içecek sektörüne rekabet soruşturması"
+      ],
+      "error": null
+    },
+    "Hürriyet Ekonomi": {
+      "total": 100,
+      "recent": 2,
+      "kept": 0,
+      "domestic": 0,
+      "window_hours": 120,
+      "newest": "2026-12-25T09:09:00+00:00",
+      "oldest": "2024-10-03T10:06:00+00:00",
+      "no_date": 0,
+      "dedup_skipped": 1,
+      "tw_sector": 0,
+      "no_topic_samples": [
+        "TÜGİAD Ege’de hedefler büyük"
+      ],
+      "error": null
+    },
+    "Sözcü Ekonomi": {
+      "total": 50,
+      "recent": 17,
+      "kept": 9,
+      "domestic": 1,
+      "window_hours": 24,
+      "newest": "2026-12-27T04:28:26+00:00",
+      "oldest": "2026-12-25T06:03:37+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 3,
+      "no_topic_samples": [
+        "Toyota'nın yeni gözdesi Türkiye'ye geldi: Lansmana özel fiyatları belli oldu",
+        "Uludağ'da oteller yüzde 100 doldu: 4 kişilik ailenin yılbaşı faturası dudak uçuklattı",
+        "Cumhuriyet tarihinin en kapsamlı tarım sayımı tamamlandı: Tarım sayımı nedir, sonuçlar ne zaman açıklanacak?",
+        "Şartları taşıyan tapu sahiplerinin arazisini alıp yerine hazine arazisi verecekler",
+        "Memur ve emeklilere çifte zam hesabı: En düşük maaşta 76 bin lira barajı aşılıyor"
+      ],
+      "error": null
+    },
+    "Webrazzi": {
+      "total": 20,
+      "recent": 0,
+      "kept": 0,
+      "domestic": 0,
+      "window_hours": 24,
+      "newest": "2026-12-25T14:30:00+00:00",
+      "oldest": "2026-12-23T10:30:00+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 0,
+      "no_topic_samples": [],
+      "error": null
+    },
+    "ST Endüstri": {
+      "total": 40,
+      "recent": 0,
+      "kept": 0,
+      "domestic": 0,
+      "window_hours": 24,
+      "newest": "2026-12-25T12:30:00+00:00",
+      "oldest": "2020-06-22T15:02:15+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 0,
+      "no_topic_samples": [],
+      "error": null
+    },
+    "MİB（機械製造商協會）": {
+      "total": 0,
+      "recent": 0,
+      "kept": 0,
+      "domestic": 0,
+      "window_hours": 336,
+      "newest": null,
+      "oldest": null,
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 0,
+      "no_topic_samples": [],
+      "error": "HTTPSConnectionPool(host='mib.org.tr', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='mib.org.t"
+    },
+    "plastonline": {
+      "total": 10,
+      "recent": 5,
+      "kept": 1,
+      "domestic": 1,
+      "window_hours": 168,
+      "newest": "2026-12-26T20:30:26+00:00",
+      "oldest": "2026-12-17T19:32:31+00:00",
+      "no_date": 0,
+      "dedup_skipped": 4,
+      "tw_sector": 1,
+      "no_topic_samples": [],
+      "error": null
+    },
+    "Yeşil Haber": {
+      "total": 40,
+      "recent": 40,
+      "kept": 17,
+      "domestic": 17,
+      "window_hours": 24,
+      "newest": "2026-12-27T04:08:40+00:00",
+      "oldest": "2026-12-26T06:35:49+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 9,
+      "no_topic_samples": [
+        "İngiltere’de dört nehir rotasına 4,4 milyon sterlin ayrıldı",
+        "İngiltere tozlayıcıları korumak için 33 eylem belirledi",
+        "Kumamoto’da iki atık sahasının havasında asbest saptandı",
+        "EPİAŞ’ın aylık elektrik bildirimi için son gün ayın 20’sine çekildi",
+        "Elektrikte serbest tüketici limiti 300 kWh’ye iniyor, kimler tedarikçi seçebilir?"
+      ],
+      "error": null
+    },
+    "Sözcü Otomotiv": {
+      "total": 50,
+      "recent": 2,
+      "kept": 1,
+      "domestic": 0,
+      "window_hours": 24,
+      "newest": "2026-12-26T13:47:18+00:00",
+      "oldest": "2026-12-15T13:33:58+00:00",
+      "no_date": 0,
+      "dedup_skipped": 0,
+      "tw_sector": 1,
+      "no_topic_samples": [
+        "Toyota'nın yeni gözdesi Türkiye'ye geldi: Lansmana özel fiyatları belli oldu"
+      ],
+      "error": null
+    },
+    "OSD（汽車製造商協會）": {
+      "total": 226,
+      "recent": 1,
+      "kept": 0,
+      "domestic": 0,
+      "window_hours": 336,
+      "newest": "2026-12-14T00:00:00+00:00",
+      "oldest": "2017-09-30T00:00:00+00:00",
+      "no_date": 0,
+      "dedup_skipped": 1,
+      "tw_sector": 0,
+      "no_topic_samples": [],
+      "error": null
+    },
+    "TAYSAD（汽車零組件供應商協會）": {
+      "total": 18,
+      "recent": 1,
+      "kept": 0,
+      "domestic": 0,
+      "window_hours": 336,
+      "newest": "2026-12-16T00:00:00+00:00",
+      "oldest": "2026-01-15T00:00:00+00:00",
+      "no_date": 0,
+      "dedup_skipped": 1,
+      "tw_sector": 0,
+      "no_topic_samples": [],
+      "error": null
+    }
+  },
+  "errors": [],
+  "brent_oil": {
+    "date": "2026-12-25",
+    "usd_per_barrel": 90.83,
+    "previous_date": "2026-12-24",
+    "previous_usd_per_barrel": 90.52,
+    "change_pct": 0.34,
+    "changes": {
+      "week": {
+        "pct": 0.45,
+        "base_date": "2026-12-18",
+        "base_price": 90.42
+      },
+      "month": {
+        "pct": 0.04,
+        "base_date": "2026-11-25",
+        "base_price": 90.79
+      },
+      "ytd": {
+        "pct": 49.02,
+        "base_date": "2025-12-31",
+        "base_price": 60.95
+      }
+    },
+    "changes_anchor_date": "2026-12-25",
+    "age_days": 2,
+    "stale": false,
+    "source": "canlidoviz.com（經 borsapy FX('BRENT')）",
+    "source_kind": "borsapy_canlidoviz",
+    "basis": "market",
+    "observations_used": 287,
+    "fallback_reasons": []
+  },
+  "eximclub_turkey_report": null
+}
