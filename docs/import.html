@@ -54,7 +54,7 @@ footer{font-size:13px;color:var(--muted)}footer p{margin:2px 0}
     <h1>土耳其進口：從哪裡買、買什麼</h1>
     <p class="lede" id="lede">資料載入中…</p>
     <p class="note" id="dataNote"></p>
-    <p class="note"><a href="./">← 回 Türkiye 經濟情報簡報</a>　<span id="health"></span></p>
+    <p class="note"><span id="health"></span></p>
   </header>
 
   <div class="controls">
@@ -98,8 +98,8 @@ footer{font-size:13px;color:var(--muted)}footer p{margin:2px 0}
   <section class="card" id="chapDetail" hidden></section>
 
   <section class="card">
-    <h2>哪個城市哪些產業強（找買主）<span class="src">TİM・貿易部</span></h2>
-    <p class="sub">左邊：各省出口排行（貿易部，依<b>實際生產地</b>）。右邊：點省看它的出口商集中在哪些產業（TİM，依<b>公司登記地</b>）；或選產業看哪些省最強。有產業聚落的城市，就是會買台灣機械、零組件、原料的工廠所在。</p>
+    <h2>各省出口產業分布 <span class="src">TİM・貿易部</span></h2>
+    <p class="sub">左邊：各省出口排行（貿易部，依<b>實際生產地</b>）。右邊：點省看它的出口商集中在哪些產業（TİM，依<b>公司登記地</b>）；或選產業看哪些省最強。</p>
     <div class="two">
       <div class="card" style="margin:0"><h3 id="provTitle">各省出口排行</h3><div id="provList"></div></div>
       <div class="card" style="margin:0"><div class="chips" id="provMode"></div><div id="provDetail"></div></div>
@@ -244,7 +244,7 @@ function drawTW(){
   kpi('台灣賣最多的產品',T[0]?T[0].name:'—',T[0]?'占台灣對土出口 '+pct(T[0].tw,tw):'');
   // 篩選
   const C=$('oppChips'); C.replaceChildren();
-  [['all','全部產品'],['tw','台灣有在賣的'],['opp','機會：土耳其買很多、台灣占比 < 1%'],['up','台灣在成長的']].forEach(([k,t])=>{const b=el('button',oppFilter===k?'on':null,t);b.onclick=()=>{oppFilter=k;drawTW();};C.append(b);});
+  [['all','全部產品'],['tw','台灣有在賣的'],['opp','進口逾 50 億美元、台灣占比低於 1%（不含能源、貴金屬）'],['up','台灣在成長的']].forEach(([k,t])=>{const b=el('button',oppFilter===k?'on':null,t);b.onclick=()=>{oppFilter=k;drawTW();};C.append(b);});
   let rows=chapterTable();
   if(oppFilter==='tw') rows=rows.filter(r=>r.tw>0.5);
   if(oppFilter==='opp') rows=rows.filter(r=>r.world>=5000*ids.length/12 && r.share<0.01 && !['27','71'].includes(r.code));
@@ -278,7 +278,6 @@ function openChapter(code,scroll){
   const n=CT.months.length, rng=d3.range(Math.max(0,n-24),n);
   const s=rng.map(i=>({m:CT.months[i],w:ctv(i,'0',code),t:ctv(i,'490',code)}));
   setTimeout(()=>line(c,s),0);
-  box.append(el('div','box','怎麼用：找台灣占比低、但土耳其買很多的產品，看主要供應國是誰（台灣廠商的競爭對手），再到下面「哪個城市哪些產業強」找這類產品的使用者（工廠聚落）邀請買主。'));
   if(scroll) box.scrollIntoView({behavior:'smooth',block:'start'});
   drawTW();
 }
