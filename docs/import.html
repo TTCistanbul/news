@@ -60,7 +60,7 @@ footer{font-size:13px;color:var(--muted)}footer p{margin:2px 0}
   <div class="controls">
     <label>月份 <select id="month"></select></label>
     <label>看 <select id="span"><option value="m">當月</option><option value="ytd">今年累計</option></select></label>
-    <button class="btn" id="briefBtn" type="button">📝 產生商情段落</button>
+    <button class="btn" id="briefBtn" type="button" hidden>📝 產生商情段落</button>
   </div>
 
   <div class="kpis" id="kpis"></div>
@@ -119,6 +119,9 @@ const HS={"1": "活動物", "2": "肉類", "3": "水產品", "4": "乳品、蛋�
 {
 'use strict';
 const BASES=['import-data/'];
+// 內部功能（商情段落、展覽配對）只在網址加 ?staff 時顯示；這只是不顯示，不是保密
+const STAFF=new URLSearchParams(location.search).has('staff');
+document.getElementById('briefBtn').hidden=!STAFF;
 const fmt=d3.format(',.1f');
 const amt=v=>Math.abs(v)>=99.95?fmt(v/100)+' 億':(Math.abs(v)>=0.005?d3.format(',.0f')(v*100)+' 萬':'0');
 const pct=(a,b)=>b>0?fmt(a/b*100)+'%':'—';
@@ -263,7 +266,7 @@ function openChapter(code,scroll){
   const close=el('button','btn','✕ 關閉'); close.style.float='right'; close.onclick=()=>{selCh=null;box.hidden=true;drawTW();};
   box.append(close,el('h2',null,'第 '+code+' 章 '+(HS[code]||'')+'：土耳其從哪些國家買'));
   box.append(el('p','note','最近 '+ids.length+' 個月合計 '+amt(w)+'美元'+(wp?'，比前一年 '+yoyTxt(w,wp):'')+'（聯合國 Comtrade）。橘框是台灣。'));
-  const sh=CH_SHOWS[code]; if(sh){ const d=el('div','shows'); d.append(el('b',null,'相關台灣專業展（參考）：')); sh.forEach(s=>d.append(el('span',null,s))); box.append(d); }
+  const sh=CH_SHOWS[code]; if(STAFF&&sh){ const d=el('div','shows'); d.append(el('b',null,'相關台灣專業展（參考）：')); sh.forEach(s=>d.append(el('span',null,s))); box.append(d); }
   const two=el('div','two'); box.append(two);
   const left=el('div'), right=el('div'); two.append(left,right);
   const sup=CT.partners.map(p=>({name:p.zh,code:p.code,v:ctSum(ids,p.code,code),p:pids.length?ctSum(pids,p.code,code):null})).filter(d=>d.v>0).sort((a,b)=>b.v-a.v);
@@ -317,7 +320,7 @@ function drawProvDetail(){
   if(provSector!=null){
     const s=PR.sectors[provSector]; const rows=PR.provinces.map(p=>({name:pzh(p.tr),tr:p.tr,v:pSum(ids,p.key,provSector)})).filter(d=>d.v>0).sort((a,b)=>b.v-a.v);
     box.append(el('h3',null,s.zh+'：哪些省的出口商最多'));
-    const sh=SEC_SHOWS[s.zh]; if(sh){const d=el('div','shows');d.append(el('b',null,'相關台灣展：'));sh.forEach(x=>d.append(el('span',null,x)));box.append(d);}
+    const sh=SEC_SHOWS[s.zh]; if(STAFF&&sh){const d=el('div','shows');d.append(el('b',null,'相關台灣展：'));sh.forEach(x=>d.append(el('span',null,x)));box.append(d);}
     bars(box, rows.slice(0,12), d3.sum(rows,d=>d.v), d=>{provSel=d.tr;provSector=null;drawProvDetail();});
     return;
   }
@@ -329,7 +332,7 @@ function drawProvDetail(){
   const rows=PR.sectors.map((s,i)=>({name:s.zh,tr:s.tr,v:pSum(ids,p.key,i),si:i})).filter(d=>d.v>0).sort((a,b)=>b.v-a.v);
   bars(box, rows.slice(0,12), tot, d=>{provSector=d.si;provSel=null;drawProvDetail();});
   const shows=[...new Set(rows.slice(0,5).flatMap(r=>SEC_SHOWS[r.name]||[]))];
-  if(shows.length){ const d=el('div','shows'); d.append(el('b',null,'可以推的台灣展：')); shows.forEach(x=>d.append(el('span',null,x))); box.append(d); }
+  if(STAFF&&shows.length){ const d=el('div','shows'); d.append(el('b',null,'可以推的台灣展：')); shows.forEach(x=>d.append(el('span',null,x))); box.append(d); }
   box.append(el('div','box','TİM 依出口商「公司登記地」分省；總公司在伊斯坦堡的大企業會讓伊斯坦堡偏高。'));
 }
 
