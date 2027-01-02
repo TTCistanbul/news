@@ -1,0 +1,384 @@
+{
+ "date": "2027-01-02",
+ "passed": true,
+ "checks": [
+  {
+   "name": "1. 資料與分析是今天的",
+   "passed": true,
+   "details": [
+    "原始資料與分析皆為 2027-01-02"
+   ]
+  },
+  {
+   "name": "2. AI 寫的數字都能對回原始 JSON",
+   "passed": true,
+   "details": [
+    "共檢查 34 個數字，全部找得到來源"
+   ]
+  },
+  {
+   "name": "3. 每個事件都有來源連結（且連結、日期對得上原始新聞）",
+   "passed": true,
+   "details": [
+    "共 9 則事件，連結皆可對回原始新聞"
+   ]
+  },
+  {
+   "name": "4. 沒有簡體字或大陸用語（OpenCC）",
+   "passed": true,
+   "details": [
+    "掃描整頁可見文字，沒有簡體字"
+   ]
+  },
+  {
+   "name": "5. 頁面完整（無殘留 token、匯率與融資成本已寫入）",
+   "passed": true,
+   "details": [
+    "token 皆已替換，數字已寫入"
+   ]
+  },
+  {
+   "name": "6. 表 02 人工數字（只提醒，不擋發布）",
+   "passed": true,
+   "details": [
+    "人工指標與新聞內文一致、沒有落後"
+   ]
+  }
+ ],
+ "warnings": {},
+ "number_trace": [
+  {
+   "field": "today_take",
+   "token": "41",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "230",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）",
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）",
+    "新聞「Ulaştırma bütçesinde demiryolu」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "100",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "新聞「Yılbaşında 25 bini aşkın kişi 」（Yeşil Haber）",
+    "新聞「Altın ve gümüşü solladı! 2026 」（Sözcü Ekonomi）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "5",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）",
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "新聞「Çevre cezalarında 2027 gelir t」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "10",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "新聞「A101’DE BÜTÇE DOSTU HAFTA: GID」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "41",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "2,190.00",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "61,222",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye yollarında 150 binden 」（Dünya）",
+    "新聞「Türkiye produces 61,222 Togg v」（Hürriyet Daily News）",
+    "新聞「Türkiye produces 61,222 Togg v」（Hürriyet Daily News）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "summary",
+   "token": "613,000",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）",
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].headline",
+   "token": "41",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "41",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].summary",
+   "token": "2,190.00",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[0].business_impact",
+   "token": "41",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "250",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "230",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）",
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）",
+    "payload.macro.gdp_growth_sa[1].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "137",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）",
+    "payload.macro.cpi[11].value",
+    "payload.macro.core_cpi_b[11].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[1].summary",
+   "token": "1.3",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].headline",
+   "token": "6.12",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türkiye yollarında 150 binden 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "61,222",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye yollarında 150 binden 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "150,052",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türkiye yollarında 150 binden 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[3].summary",
+   "token": "2,500",
+   "unit_mult": 100000000.0,
+   "matched": [
+    "新聞「Türkiye yollarında 150 binden 」（Dünya）",
+    "新聞「Türkiye yollarında 150 binden 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].headline",
+   "token": "61.3",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）",
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）",
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "613,000",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）",
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "3,520",
+   "unit_mult": 10000.0,
+   "matched": [
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "key_events[4].summary",
+   "token": "68",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].body",
+   "token": "120",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Elektrikli araç şarj istasyonl」（Yeşil Haber）",
+    "payload.macro.core_cpi_b[5].value"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[0].body",
+   "token": "400",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Elektrikli araç şarj istasyonl」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].body",
+   "token": "5",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "payload.macro.trade_imports:相鄰漲跌幅%",
+    "payload.macro.trade_imports:對12期前%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].body",
+   "token": "100",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "payload.fx.rates.JPY.unit"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[1].body",
+   "token": "10",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "新聞「Rüzgar türbininde ilave vergi 」（Yeşil Haber）",
+    "payload.macro.trade_exports:相鄰漲跌幅%"
+   ],
+   "note": ""
+  },
+  {
+   "field": "industry_items[2].body",
+   "token": "68",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Türk Telekom’un fiber ağı 613 」（Dünya）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[0].body",
+   "token": "230",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）",
+    "新聞「İthalat listesinde araç batary」（Yeşil Haber）",
+    "新聞「Ulaştırma bütçesinde demiryolu」（Yeşil Haber）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].title",
+   "token": "41",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  },
+  {
+   "field": "trade_implications[1].body",
+   "token": "41",
+   "unit_mult": 1.0,
+   "matched": [
+    "新聞「Ticari borcunu geç ödeyenlere 」（Ekonomim）"
+   ],
+   "note": ""
+  }
+ ]
+}
